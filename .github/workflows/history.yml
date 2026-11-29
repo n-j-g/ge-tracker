@@ -4,8 +4,9 @@
 # Actions tab), and whenever this file or the download script changes; each run
 # adds only the hours not yet stored.
 #
-# The databases carry over between runs in the Actions cache, and every run also
-# publishes them as a downloadable artifact named "price-history".
+# The databases carry over between runs in the Actions cache. Every run publishes
+# them as a downloadable artifact named "price-history", and as daily CSV files on
+# the repository's `price-history` branch (replaced each run, so it stays small).
 name: Price history
 
 on:
@@ -19,7 +20,7 @@ on:
       - research/backfill_history.py
 
 permissions:
-  contents: read
+  contents: write   # to update the price-history branch
 
 concurrency:
   group: price-history
@@ -72,3 +73,32 @@ jobs:
           name: price-history
           path: data/history/*.sqlite
           retention-days: 30
+
+      - name: Export daily files
+        if: always()
+        run: |
+          python research/export_history.py data/history/hc_prices_1h.sqlite export/hc
+          python research/export_history.py data/history/main_since_hc.sqlite export/main
+
+      - name: Publish the daily files to the price-history branch
+        if: always()
+        working-directory: export
+        run: |
+          cat > README.md <<'EOF'
+          # Price history (generated)
+
+          Hourly Grand Exchange prices from the OSRS Wiki real-time price API, written by
+          `.github/workflows/history.yml` on `main`. This branch is replaced on every run.
+
+          - `hc/`: Hardcore Worlds, every hour since launch (data from 9 Nov 2026)
+          - `main/`: the main game over the same dates, for comparison
+
+          In each folder: one `YYYY-MM-DD.csv.gz` per UTC day
+          (`ts,item_id,avg_high,high_vol,avg_low,low_vol`), `hours.csv` and `items.csv`.
+          See `research/export_history.py`.
+          EOF
+          git init -q -b price-history
+          git add -A
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "Price history as of $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" price-history
