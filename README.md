@@ -86,6 +86,8 @@ and boosts you pick. Patch counts are editable and remembered in your browser.
   module's own formulas; crops with a fixed harvest (fruit trees, flowers) use that number.
 - Prices are conservative like the main table: seeds and compost at instant-buy,
   crops at instant-sell less GE tax. Disease, gardener payments and travel aren't counted.
+- Crops traded fewer than 10 times in the last hour are hidden by default (their prices
+  are stale); the filter is on the page.
 - Trees grown for logs aren't listed: their profit is the XP, not the harvest.
 
 `farming/wiki_farming.py` downloads crop data from the Wiki (`data/wiki_farming.json`,

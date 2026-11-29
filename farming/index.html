@@ -84,6 +84,7 @@
     <label><input type="checkbox" id="attas"> Attas plant</label>
     <label><input type="checkbox" id="growable" checked> Only crops I can grow</label>
     <label>Patch type <select id="ptype"><option value="">All</option></select></label>
+    <label title="Crops that barely trade have unreliable prices">Min crop traded / hr <input type="number" id="minvol" min="0" value="10"></label>
   </div>
   <details class="patches">
     <summary>Your patches (sets the profit per run; change these to match your account)</summary>
@@ -167,7 +168,7 @@
   const settings = () => ({
     level: Math.min(99, Math.max(1, Number($("level").value) || 1)), compost: $("compost").value,
     secateurs: $("secateurs").checked, cape: $("cape").checked, attas: $("attas").checked,
-    growable: $("growable").checked, ptype: $("ptype").value });
+    growable: $("growable").checked, ptype: $("ptype").value, minvol: Math.max(0, Number($("minvol").value) || 0) });
   const patchCounts = () => Object.fromEntries([...document.querySelectorAll("#patch-grid input")].map((i) => [i.dataset.type, Math.max(0, Number(i.value) || 0)]));
 
   function restore() {
@@ -175,12 +176,14 @@
     if (!s) return;
     if (s.level) $("level").value = s.level;
     if (s.compost) $("compost").value = s.compost;
+    if (s.minvol != null) $("minvol").value = s.minvol;
     ["secateurs", "cape", "attas", "growable"].forEach((k) => { if (k in s) $(k).checked = !!s[k]; });
   }
 
   function rowsFor(s) {
     const counts = patchCounts();
-    return D.crops.filter((c) => (!s.growable || c.level <= s.level) && (!s.ptype || c.patch === s.ptype)).map((c) => {
+    return D.crops.filter((c) => (!s.growable || c.level <= s.level) && (!s.ptype || c.patch === s.ptype) &&
+                                 (c.crop_vol == null || c.crop_vol >= s.minvol)).map((c) => {
       const y = avgYield(c, s);
       const compostCost = c.model === "cts" && s.compost !== "none" ? (D.compost[s.compost] || 0) : 0;
       const cost = c.seeds * c.seed_price + compostCost;
@@ -241,7 +244,7 @@
     sort = sort.key === b.dataset.key ? { key: sort.key, dir: -sort.dir } : { key: b.dataset.key, dir: ["name", "patch", "level", "minutes"].includes(b.dataset.key) ? 1 : -1 };
     store.set("sort", sort); render();
   }));
-  ["level", "compost", "secateurs", "cape", "attas", "growable", "ptype"].forEach((id) => $(id).addEventListener("input", render));
+  ["level", "compost", "secateurs", "cape", "attas", "growable", "ptype", "minvol"].forEach((id) => $(id).addEventListener("input", render));
 
   // ---------------- load
   restore();
