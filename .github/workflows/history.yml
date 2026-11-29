@@ -18,6 +18,8 @@ on:
     paths:
       - .github/workflows/history.yml
       - research/backfill_history.py
+      - research/export_history.py
+      - research/mmg_download.py
 
 permissions:
   contents: write   # to update the price-history branch
@@ -80,6 +82,12 @@ jobs:
           python research/export_history.py data/history/hc_prices_1h.sqlite export/hc
           python research/export_history.py data/history/main_since_hc.sqlite export/main
 
+      # The Wiki's money making guides (inputs, outputs, rates), for repricing on each world.
+      - name: Download the Wiki's money making guides
+        if: always()
+        continue-on-error: true
+        run: python research/mmg_download.py export/money_making_guides.json
+
       - name: Publish the daily files to the price-history branch
         if: always()
         working-directory: export
@@ -92,6 +100,7 @@ jobs:
 
           - `hc/`: Hardcore Worlds, every hour since launch (data from 9 Nov 2026)
           - `main/`: the main game over the same dates, for comparison
+          - `money_making_guides.json`: the Wiki's money making guides (bucket rows)
 
           In each folder: one `YYYY-MM-DD.csv.gz` per UTC day
           (`ts,item_id,avg_high,high_vol,avg_low,low_vol`), `hours.csv` and `items.csv`.
