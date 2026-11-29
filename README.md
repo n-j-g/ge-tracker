@@ -78,6 +78,9 @@ cd chain && python3 -m http.server             # then open http://localhost:8000
 allotments, flowers, hops, bushes, fruit trees, cactus, seaweed, coral, special
 patches) and works out profit per patch and per run for the Farming level, compost
 and boosts you pick. Patch counts are editable and remembered in your browser.
+"All patches / hr" is profit per patch per hour grown × patches: what a crop earns
+while it grows if you replant as soon as it's ready. The line above the table adds up
+the best crop in each patch type.
 
 - Average harvest follows the Wiki's yield calculator (`Module:Farming yield calculator`):
   harvest lives (3, plus 1 per compost tier) divided by the chance of using one up,

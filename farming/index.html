@@ -90,6 +90,7 @@
     <summary>Your patches (sets the profit per run; change these to match your account)</summary>
     <div class="patch-grid" id="patch-grid"></div>
   </details>
+  <p class="note" id="total"></p>
   <div class="wrap-table">
     <table>
       <thead><tr>
@@ -97,14 +98,15 @@
         <th class="l"><button data-key="patch">Patch</button></th>
         <th><button data-key="level">Level</button></th>
         <th><button data-key="yield">Avg harvest</button></th>
-        <th><button data-key="cost">Seeds + compost</button></th>
+        <th><button data-key="cost" title="Seeds, plus compost where it raises the harvest">Cost</button></th>
         <th><button data-key="crop_net">Crop price</button></th>
         <th><button data-key="profit">Profit / patch</button></th>
         <th><button data-key="minutes">Grows in</button></th>
-        <th><button data-key="perHour" title="Profit per patch for each hour the crop takes to grow">Profit / hour grown</button></th>
+        <th><button data-key="perHour" title="Profit per patch for each hour the crop takes to grow">Per patch / hr</button></th>
         <th><button data-key="patches">Patches</button></th>
         <th><button data-key="run">Profit / run</button></th>
-        <th><button data-key="crop_vol">Crop traded / hr</button></th>
+        <th><button data-key="allPerHour" title="Per patch / hr × patches: what all your patches of this crop earn each hour while they grow, if you replant as soon as they're ready">All patches / hr</button></th>
+        <th><button data-key="crop_vol" title="How many of the crop traded on the GE in the last hour">Traded / hr</button></th>
         <th class="l">Notes</th>
       </tr></thead>
       <tbody id="rows"></tbody>
@@ -195,7 +197,8 @@
       if (c.model === "limpwurt" || c.model === "nightshade") notes.push(["level-based", "Harvest depends on Farming level, not compost, so none is counted."]);
       if (c.crop_vol != null && y * patches > 0.25 * c.crop_vol) notes.push(["thin market", "One run's harvest is more than a quarter of what trades in an hour; selling it all may push the price down."]);
       return { ...c, yield: y, cost, profit, patches, run: profit * patches,
-               perHour: c.minutes ? profit / (c.minutes / 60) : null, notes };
+               perHour: c.minutes ? profit / (c.minutes / 60) : null,
+               allPerHour: c.minutes ? profit * patches / (c.minutes / 60) : null, notes };
     });
   }
 
@@ -232,13 +235,28 @@
       cell(tr, r.perHour == null ? "—" : nf.format(r.perHour), signCls(r.perHour));
       cell(tr, nf.format(r.patches));
       cell(tr, nf.format(r.run), signCls(r.run));
+      cell(tr, r.allPerHour == null ? "—" : nf.format(r.allPerHour), signCls(r.allPerHour));
       cell(tr, r.crop_vol == null ? "—" : nf.format(r.crop_vol), "muted");
       const nt = cell(tr, "", "l flag");
       r.notes.forEach(([label, why], i) => { if (i) nt.append(", "); const sp = document.createElement("span"); sp.textContent = label; sp.title = why; nt.append(sp); });
       body.append(tr);
     }
-    if (!rows.length) { const tr = document.createElement("tr"); const td = cell(tr, "No crops match.", "l"); td.colSpan = 13; body.append(tr); }
+    if (!rows.length) { const tr = document.createElement("tr"); const td = cell(tr, "No crops match.", "l"); td.colSpan = 14; body.append(tr); }
+    total(rows);
   }
+
+  // The best crop (by all-patches gp/hr) in each patch type, added up across types.
+  function total(rows) {
+    const best = {};
+    for (const r of rows) if (r.patches > 0 && r.allPerHour > 0 && !(best[r.patch] && best[r.patch].allPerHour >= r.allPerHour)) best[r.patch] = r;
+    const picks = Object.values(best).sort((a, b) => b.allPerHour - a.allPerHour);
+    if (!picks.length) { $("total").textContent = ""; return; }
+    const sum = picks.reduce((t, r) => t + r.allPerHour, 0);
+    $("total").textContent = `Best crop in each patch type you have: ${picks.map((r) => `${r.name} (${gp(r.allPerHour)})`).join(", ")}. ` +
+      `Together about ${gp(sum)} gp an hour while growing, if you replant every patch as soon as it's ready; ` +
+      `half as many runs earns about half. Counts only the crops shown, so filters change it.`;
+  }
+  const gp = (v) => (Math.abs(v) >= 1e6 ? (v / 1e6).toFixed(2) + "m" : Math.abs(v) >= 1e3 ? Math.round(v / 1e3) + "k" : nf.format(v));
 
   document.querySelectorAll("th button").forEach((b) => b.addEventListener("click", () => {
     sort = sort.key === b.dataset.key ? { key: sort.key, dir: -sort.dir } : { key: b.dataset.key, dir: ["name", "patch", "level", "minutes"].includes(b.dataset.key) ? 1 : -1 };
