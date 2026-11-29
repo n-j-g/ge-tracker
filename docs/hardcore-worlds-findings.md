@@ -54,7 +54,7 @@ prices, the middle guide lands at 0.99x the Wiki's own figure, so the method mat
   of some item than the whole Hardcore market does in an hour (typical guide: about 3x the
   item's hourly Hardcore trading, against about 5% in the main game). 97 use items that
   haven't traded on Hardcore yet (mostly late-game boss drops); 27 rest mostly on drop
-  tables the Wiki prices at fixed main-game values. Only 4 of 84 processing guides fit.
+  tables the Wiki prices at fixed main-game values. Only 4 of 86 processing guides fit.
 - **Those that work earn about 1.3x the coins they would in the main game** (middle guide),
   about 9x at the bond rate. Collecting 1.7x, farming 1.6x, low-level combat 1.65x; skilling
   1.1x; processing about 0.6x (cannonballs 0.4x). 71% earn more coins on Hardcore.
