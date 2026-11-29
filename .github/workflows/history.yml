@@ -1,7 +1,8 @@
 # Collects hourly price history on GitHub's servers, which can reach the price API:
 # every hour of the Hardcore Worlds Grand Exchange since launch, plus the main game
 # over the same dates for comparison. Runs daily and on demand ("Run workflow" in the
-# Actions tab); each run adds only the hours not yet stored.
+# Actions tab), and whenever this file or the download script changes; each run
+# adds only the hours not yet stored.
 #
 # The databases carry over between runs in the Actions cache, and every run also
 # publishes them as a downloadable artifact named "price-history".
@@ -11,6 +12,11 @@ on:
   schedule:
     - cron: "23 6 * * *"   # daily, 06:23 UTC
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/history.yml
+      - research/backfill_history.py
 
 permissions:
   contents: read
