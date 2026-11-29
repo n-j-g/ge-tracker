@@ -24,7 +24,14 @@ except ModuleNotFoundError:  # older Pythons (e.g. macOS's built-in 3.9): bundle
     sys.path.insert(0, str(Path(__file__).with_name("vendor")))
     import tomli as tomllib
 
-API_BASE = "https://prices.runescape.wiki/api/v1/osrs"
+# Each game world with its own Grand Exchange: price API, folder for saved fetches,
+# and how pages name it. Hardcore Worlds (launched 4 Nov 2026) have a separate economy.
+GAMES = {
+    "main": {"api": "https://prices.runescape.wiki/api/v1/osrs", "data": "data", "label": "Main game"},
+    "hc": {"api": "https://prices.runescape.wiki/api/v2/osrs-hc", "data": "data/hc", "label": "Hardcore Worlds"},
+}
+DEFAULT_GAME = "main"
+API_BASE = GAMES[DEFAULT_GAME]["api"]
 # The Wiki asks for a descriptive User-Agent with a way to contact you. The hosted
 # version sets GE_PROFIT_USER_AGENT to include the GitHub repository's address.
 USER_AGENT = os.environ.get("GE_PROFIT_USER_AGENT",
@@ -401,9 +408,18 @@ def fetch_prices_raw(source: str = DEFAULT_SOURCE) -> dict:
 LAST_FETCH_DIR = Path(__file__).with_name("data")
 
 
+def use_game(game: str) -> None:
+    """Point price fetching and saved fetches at one game world's Grand Exchange."""
+    global API_BASE, LAST_FETCH_DIR
+    if game not in GAMES:
+        raise ValueError(f"unknown game '{game}' (choose from {', '.join(GAMES)})")
+    API_BASE = GAMES[game]["api"]
+    LAST_FETCH_DIR = Path(__file__).parent / GAMES[game]["data"]
+
+
 def save_last_fetch(name: str, raw) -> None:
     """Keep a copy of the most recent API data so results can be re-run offline."""
-    LAST_FETCH_DIR.mkdir(exist_ok=True)
+    LAST_FETCH_DIR.mkdir(parents=True, exist_ok=True)
     (LAST_FETCH_DIR / name).write_text(json.dumps(raw), encoding="utf-8")
 
 
@@ -594,6 +610,9 @@ def to_json(results: list[Result], refs: dict[str, dict] | None = None) -> str:
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description="Find profitable OSRS production activities (gp/xp).")
     ap.add_argument("--recipes", type=Path, default=DEFAULT_RECIPES, help="recipe TOML file")
+    ap.add_argument("--game", choices=sorted(GAMES), default=DEFAULT_GAME,
+                    help="which Grand Exchange: main (default) or hc (Hardcore Worlds); "
+                         "hc fetches save to data/hc/")
     ap.add_argument("--mode", choices=MODES, default="conservative",
                     help="which GE price to use for buying/selling (default: conservative)")
     ap.add_argument("--source", choices=SOURCES, default=DEFAULT_SOURCE,
@@ -618,6 +637,7 @@ def main(argv=None) -> int:
                     help="saved /latest JSON used to fill gaps in --prices-file")
     ap.add_argument("--prices-file", type=Path, help="use a saved /1h, /5m or /latest JSON instead of the API")
     args = ap.parse_args(argv)
+    use_game(args.game)
 
     recipes = load_recipes(args.recipes)
     if not args.no_wiki:
@@ -668,7 +688,7 @@ def main(argv=None) -> int:
         if args.json:
             print(to_json(results, reference_rates(results, load_normal_training(args.recipes))))
         else:
-            print(f"\n{time.strftime('%Y-%m-%d %H:%M:%S')}  source={args.prices_file or args.source}  mode={args.mode}  "
+            print(f"\n{time.strftime('%Y-%m-%d %H:%M:%S')}  game={args.game}  source={args.prices_file or args.source}  mode={args.mode}  "
                   f"tax={'off' if args.no_tax else 'on'}  {len(results)} recipes")
             print(render_table(results))
         if errors:
@@ -683,7 +703,7 @@ def main(argv=None) -> int:
             from web import render_html
             meta = {"generated": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
                     "source": str(args.prices_file or args.source), "mode": args.mode,
-                    "tax": not args.no_tax, "skipped": len(errors),
+                    "game": args.game, "tax": not args.no_tax, "skipped": len(errors),
                     "min_volume": args.min_volume, "market_share": DEFAULT_MARKET_SHARE,
                     "references": refs}
             args.html.write_text(render_html(results, meta), encoding="utf-8")

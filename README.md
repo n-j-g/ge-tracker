@@ -3,6 +3,7 @@
 bankstand profitably
 
 **Live page (updated hourly): https://n-j-g.github.io/ge-tracker/**
+**Hardcore Worlds version: https://n-j-g.github.io/ge-tracker/hc/**
 
 Finds the OSRS skilling/production methods you can do by buying inputs and
 selling outputs on the Grand Exchange, and ranks them by feasible gp/hr, XP/hr,
@@ -25,6 +26,7 @@ python3 ge_profit.py --skill Fletching     # filter by skill (repeatable)
 python3 ge_profit.py --mode mid            # conservative | mid | optimistic
 python3 ge_profit.py --source latest       # 1h (default) | 5m | latest
 python3 ge_profit.py --json                # machine-readable output
+python3 ge_profit.py --game hc             # Hardcore Worlds' separate Grand Exchange
 python3 -m unittest                        # run tests
 ```
 
@@ -43,6 +45,19 @@ tests, downloads Wiki recipes (at most once a day), fetches prices, builds the
 page and publishes it with GitHub Pages. It also runs on every push to `main`
 and on demand from the Actions tab. Pages must be enabled once under
 Settings → Pages → Source: GitHub Actions (free for public repositories).
+
+## Hardcore Worlds
+
+Hardcore Worlds (launched 4 November 2026) have their own Grand Exchange and prices.
+`--game hc` prices everything from that market (the Wiki's `api/v2/osrs-hc` route;
+its data starts 9 November 2026) and saves fetches to `data/hc/`. The hourly job
+publishes the Hardcore versions of the table and supply-chain map at `/hc/` and
+`/hc/chain/`. The GE tax is applied there too, since Jagex hasn't said it's waived;
+add `--no-tax` to the Hardcore build lines in `update.yml` if it turns out not to apply.
+
+`.github/workflows/history.yml` collects hourly history daily on GitHub's servers:
+every Hardcore Worlds hour since launch, and the main game over the same dates. Each
+run publishes the databases as a downloadable "price-history" artifact.
 
 ## Supply-chain map
 

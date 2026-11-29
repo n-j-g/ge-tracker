@@ -1,0 +1,68 @@
+# Collects hourly price history on GitHub's servers, which can reach the price API:
+# every hour of the Hardcore Worlds Grand Exchange since launch, plus the main game
+# over the same dates for comparison. Runs daily and on demand ("Run workflow" in the
+# Actions tab); each run adds only the hours not yet stored.
+#
+# The databases carry over between runs in the Actions cache, and every run also
+# publishes them as a downloadable artifact named "price-history".
+name: Price history
+
+on:
+  schedule:
+    - cron: "23 6 * * *"   # daily, 06:23 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: price-history
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Restore the databases from the last run
+        uses: actions/cache/restore@v4
+        with:
+          path: data/history
+          key: price-history-${{ github.run_id }}
+          restore-keys: price-history-
+
+      # One request per hour of history, at most one a second (see the script).
+      - name: Hardcore Worlds, every hour since launch
+        continue-on-error: true
+        run: python research/backfill_history.py --game hc
+
+      - name: Main game since Hardcore Worlds launched (for comparison)
+        continue-on-error: true
+        run: python research/backfill_history.py --since 2026-11-04 --db data/history/main_since_hc.sqlite
+
+      - name: What's stored
+        if: always()
+        run: |
+          python research/backfill_history.py --game hc --status
+          python research/backfill_history.py --db data/history/main_since_hc.sqlite --status
+
+      - name: Keep the databases for the next run
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: data/history
+          key: price-history-${{ github.run_id }}
+
+      - name: Publish the databases
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: price-history
+          path: data/history/*.sqlite
+          retention-days: 30

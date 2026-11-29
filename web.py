@@ -52,9 +52,24 @@ def render_html(results, meta: dict) -> str:
     skipped = meta.get("skipped") or 0
     skipped_note = (f"<p class='note'>{skipped:,} more recipes not shown: an item isn't on the GE "
                     "or has no recent price.</p>" if skipped else "")
+    hc = meta.get("game") == "hc"
+    # Each world's page links to the other: the main page lives at the site root, Hardcore at hc/.
+    world_title = " — Hardcore Worlds" if hc else ""
+    world_nav = ('<a class="navbtn" href="../" title="Prices from the main game\'s Grand Exchange">Main game</a>'
+                 if hc else
+                 '<a class="navbtn" href="hc/" title="Prices from the separate Hardcore Worlds Grand Exchange">'
+                 'Hardcore Worlds</a>')
+    world_note = ("<p class='note world'>Hardcore Worlds: a separate Grand Exchange with its own prices "
+                  "(price history from 9 November 2026). Buy limits and XP are the same as the main game. "
+                  + ("Profits assume the usual GE tax; Jagex hasn't said whether it applies here, so check "
+                     "the tax line on an in-game sell offer." if meta.get("tax", True) else
+                     "Profits assume no GE tax on these worlds.")
+                  + "</p>") if hc else ""
     info = (f"Prices: {html.escape(meta.get('source', ''))} · mode: {html.escape(meta.get('mode', ''))}"
             f" · GE tax {'on' if meta.get('tax', True) else 'off'} · updated <time id='gen' datetime='{html.escape(meta.get('generated', ''))}'>{html.escape(meta.get('generated', ''))}</time>")
     return TEMPLATE.replace("__DATA__", data).replace("__INFO__", info) \
+                   .replace("__WORLD_TITLE__", world_title).replace("__WORLD_NAV__", world_nav) \
+                   .replace("__WORLD_NOTE__", world_note) \
                    .replace("__SKIPPED__", skipped_note + ref_note).replace("__PAGE_SIZE__", str(PAGE_SIZE)) \
                    .replace("__MIN_VOL__", str(int(meta.get("min_volume", 100)))) \
                    .replace("__SHARE__", f"{100 * meta.get('market_share', 0.1):g}")
@@ -65,7 +80,7 @@ TEMPLATE = """<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GE Production Profits</title>
+<title>GE Production Profits__WORLD_TITLE__</title>
 <style>
   /* Light: OSRS Wiki parchment. Dark: in-game interface (brown stone, orange text). */
   :root { color-scheme: light dark;
@@ -139,11 +154,11 @@ TEMPLATE = """<!doctype html>
 </style>
 </head>
 <body>
-<div class="top"><h1>GE production profits</h1>
-<span><a class="navbtn" href="chain/">Supply chains</a>
+<div class="top"><h1>GE production profits__WORLD_TITLE__</h1>
+<span>__WORLD_NAV__ <a class="navbtn" href="chain/">Supply chains</a>
 <button id="font" type="button" title="Switch text font">Aa Mono</button>
 <button id="theme" type="button" title="Switch light/dark">☾ Dark</button></span></div>
-<p class="note">__INFO__</p>
+__WORLD_NOTE__<p class="note">__INFO__</p>
 <p class="note">Click GP/hr, XP/hr, GP/action, GP/XP or GP/4h to sort. GP/hr = profit over the next hour: actions are limited by production speed (Wiki ticks + a bank trip per inventory; S), one full buy limit (L) or your market share of an hour's volume (V). Recipes without usable timing data (e.g. runecrafting) show — unless a speed is set in recipes.toml. GP/4h = GP/action × actions per 4-hour buy-limit window, where actions are capped by the inputs' buy limits and by your market share of each item's trading volume (* = volume is the tighter cap). Min vol/hr = trades in the last hour of the recipe's least-traded item; thinly traded items have unreliable prices.</p>
 __SKIPPED__
 <p><label>Skill: <select id="skill"><option value="">All</option></select></label>

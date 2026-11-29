@@ -50,6 +50,16 @@ jobs:
           mkdir -p site
           python ge_profit.py --html site/index.html > /dev/null
 
+      # Hardcore Worlds have their own Grand Exchange: the same page and map, built from
+      # that market's prices (saved to data/hc/). If this fails, the main pages still publish.
+      - name: Build the Hardcore Worlds pages
+        continue-on-error: true
+        run: |
+          mkdir -p site/hc/chain
+          python ge_profit.py --game hc --html site/hc/index.html > /dev/null
+          cp chain/index.html site/hc/chain/
+          python chain/build_graph.py --game hc --offline --out site/hc/chain/graph.json
+
       # Same prices as the page above (saved by that run), so the two pages agree.
       - name: Build the supply-chain map
         run: |

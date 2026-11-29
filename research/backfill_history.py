@@ -7,6 +7,9 @@ hour in a single request (the bulk-friendly way the Wiki recommends).
 
     python3 research/backfill_history.py            # run / resume the backfill
     python3 research/backfill_history.py --status   # show progress only
+    python3 research/backfill_history.py --game hc  # Hardcore Worlds (since 4 Nov 2026)
+    python3 research/backfill_history.py --since 2026-11-04 --db data/history/main_recent.sqlite
+                                                    # main game, only from a date on
 
 Keep a Mac awake while it runs with:  caffeinate -i python3 research/backfill_history.py
 
@@ -28,6 +31,15 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 API = "https://prices.runescape.wiki/api/v1/osrs"
+# Each game world with its own Grand Exchange: (price API, default database, first hour
+# to fetch, or None to search for where the API's history begins).
+GAMES = {
+    "main": (API, "prices_1h.sqlite", None),
+    # Hardcore Worlds opened 4 Nov 2026 11:00 UTC. Every hour from then is fetched (the API
+    # only has data from 9 Nov; earlier hours are stored as empty), so no search is needed.
+    "hc": ("https://prices.runescape.wiki/api/v2/osrs-hc", "hc_prices_1h.sqlite",
+           int(datetime(2026, 11, 4, 11, tzinfo=timezone.utc).timestamp())),
+}
 USER_AGENT = ("ge-tracker history backfill, one request/second "
               "(+https://github.com/n-j-g/ge-tracker)")
 HOUR = 3600
@@ -71,9 +83,9 @@ def get_json(url: str, timeout: float = 60):
         return json.load(resp)
 
 
-def fetch_hour(ts: int, getter=get_json) -> dict:
+def fetch_hour(ts: int, getter=get_json, api: str = API) -> dict:
     """{item_id: row} for the hour starting at ts."""
-    data = getter(f"{API}/1h?timestamp={ts}")
+    data = getter(f"{api}/1h?timestamp={ts}")
     if "data" not in data:
         raise ApiError(f"unexpected response for {ts}: {str(data)[:200]}")
     return data["data"]
@@ -163,22 +175,27 @@ def status(con: sqlite3.Connection, db: Path) -> None:
 
 
 def run(db: Path, delay: float, max_failures: int, limit: int | None, getter=get_json,
-        sleep=time.sleep, now=time.time) -> int:
+        sleep=time.sleep, now=time.time, api: str = API, start: int | None = None) -> int:
+    """start: first hour to fetch (skips searching for where the history begins)."""
     con = connect(db)
+    with con:
+        con.execute("INSERT OR REPLACE INTO meta VALUES ('api', ?)", (api,))
     try:
-        store_mapping(con, getter(f"{API}/mapping"))
+        store_mapping(con, getter(f"{api}/mapping"))
     except (urllib.error.URLError, OSError, ValueError) as e:
         print(f"warning: couldn't refresh item names ({e}); continuing", file=sys.stderr)
 
     last = latest_complete_hour(now())
     known = con.execute("SELECT value FROM meta WHERE key = 'history_start'").fetchone()
-    if known:
+    if start is not None:
+        first = start // HOUR * HOUR
+    elif known:
         first = int(known[0])
     else:
         print("Finding where the API's history begins...")
 
         def has_data(ts: int) -> bool:
-            found = bool(fetch_hour(ts, getter))
+            found = bool(fetch_hour(ts, getter, api))
             sleep(delay)
             return found
 
@@ -193,12 +210,12 @@ def run(db: Path, delay: float, max_failures: int, limit: int | None, getter=get
     print(f"{total:,} hours to download ({fmt_ts(first)} to {fmt_ts(last)}), "
           f"about {fmt_duration(total * max(delay, 0.5))} at this pace. Ctrl+C to stop; rerun to resume.")
 
-    failures, start, done = 0, now(), 0
+    failures, t_start, done = 0, now(), 0
     for ts in todo:
         t0 = now()
         while True:  # retry this hour (with growing waits) until it works or we give up
             try:
-                n = store_hour(con, ts, fetch_hour(ts, getter))
+                n = store_hour(con, ts, fetch_hour(ts, getter, api))
                 failures = 0
                 break
             except (urllib.error.URLError, OSError, ValueError, ApiError) as e:
@@ -213,7 +230,7 @@ def run(db: Path, delay: float, max_failures: int, limit: int | None, getter=get
                 t0 = now()
         done += 1
         if done % 100 == 0 or done == total:
-            rate = done / max(now() - start, 1e-9)
+            rate = done / max(now() - t_start, 1e-9)
             print(f"  {done:,}/{total:,} hours  (now at {fmt_ts(ts)}, {n:,} items)  "
                   f"~{fmt_duration((total - done) / rate) if rate else '?'} left")
         elapsed = now() - t0
@@ -225,13 +242,22 @@ def run(db: Path, delay: float, max_failures: int, limit: int | None, getter=get
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description="Backfill hourly GE price history into SQLite.")
-    ap.add_argument("--db", type=Path, default=DEFAULT_DB, help=f"database file (default {DEFAULT_DB})")
+    ap.add_argument("--game", choices=sorted(GAMES), default="main",
+                    help="which Grand Exchange: main (default) or hc (Hardcore Worlds)")
+    ap.add_argument("--db", type=Path, help=f"database file (default {DEFAULT_DB.parent}/prices_1h.sqlite, "
+                                             "or hc_prices_1h.sqlite for --game hc)")
+    ap.add_argument("--since", metavar="YYYY-MM-DD",
+                    help="only fetch hours from this date (UTC) on, instead of all history")
     ap.add_argument("--delay", type=float, default=1.0,
                     help="minimum seconds between requests (default 1.0; please don't go lower)")
     ap.add_argument("--max-failures", type=int, default=8, help="stop after this many errors in a row")
     ap.add_argument("--limit", type=int, help="only fetch this many hours (for a trial run)")
     ap.add_argument("--status", action="store_true", help="show what's stored and exit")
     args = ap.parse_args(argv)
+    api, db_name, start = GAMES[args.game]
+    args.db = args.db or DEFAULT_DB.with_name(db_name)
+    if args.since:
+        start = int(datetime.strptime(args.since, "%Y-%m-%d").replace(tzinfo=timezone.utc).timestamp())
     if args.status:
         status(connect(args.db), args.db)
         return 0
@@ -239,7 +265,7 @@ def main(argv=None) -> int:
         print("note: keeping at least 1 second between requests, as a courtesy to the Wiki", file=sys.stderr)
         args.delay = 1.0
     try:
-        return run(args.db, args.delay, args.max_failures, args.limit)
+        return run(args.db, args.delay, args.max_failures, args.limit, api=api, start=start)
     except KeyboardInterrupt:
         print("\nStopped. Everything downloaded so far is saved; rerun to resume.")
         return 130

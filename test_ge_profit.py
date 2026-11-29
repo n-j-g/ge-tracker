@@ -179,6 +179,42 @@ class TestWeb(unittest.TestCase):
         self.assertIn("GE production profits", page)
         self.assertNotIn("</script><b>", page)
 
+    def test_world_pages_link_to_each_other(self):
+        from web import render_html
+        rows = [evaluate(STRING_YEW, IDS, PRICES)]
+        main = render_html(rows, {"source": "1h", "mode": "conservative", "game": "main"})
+        hc = render_html(rows, {"source": "1h", "mode": "conservative", "game": "hc", "tax": True})
+        self.assertIn('href="hc/"', main)
+        self.assertNotIn("Hardcore Worlds:", main)
+        self.assertIn("<title>GE Production Profits — Hardcore Worlds</title>", hc)
+        self.assertIn('href="../"', hc)
+        self.assertIn("check the tax line", hc)
+        self.assertNotIn("__WORLD", main + hc)
+
+
+class TestGames(unittest.TestCase):
+    def tearDown(self):
+        import ge_profit
+        ge_profit.use_game("main")
+
+    def test_use_game_switches_api_and_saved_data(self):
+        import ge_profit
+        ge_profit.use_game("hc")
+        self.assertTrue(ge_profit.API_BASE.endswith("/api/v2/osrs-hc"))
+        self.assertEqual(ge_profit.LAST_FETCH_DIR.parts[-2:], ("data", "hc"))
+        ge_profit.use_game("main")
+        self.assertTrue(ge_profit.API_BASE.endswith("/api/v1/osrs"))
+        self.assertEqual(ge_profit.LAST_FETCH_DIR.name, "data")
+        with self.assertRaises(ValueError):
+            ge_profit.use_game("leagues")
+
+    def test_v2_decimal_averages_parse(self):
+        raw = {"data": {"2": {"avgHighPrice": 248.8, "highPriceVolume": 45162,
+                              "avgLowPrice": 243.23, "lowPriceVolume": 26013}}}
+        p = parse_prices(raw)[2]
+        self.assertAlmostEqual(p.high, 248.8)
+        self.assertEqual(p.low_volume, 26013)
+
 
 class TestWiki(unittest.TestCase):
     ROW = {"page_name": "Bronze bar", "source_template": "recipe", "production_json": json.dumps({

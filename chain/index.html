@@ -212,6 +212,8 @@
   const unslug = (s) => decodeURIComponent(s).replace(/_/g, " ");
   const REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+  let WORLD = "";
+
   let G, ITEMS, RECIPES, madeBy, usedIn, byName;
   const state = { item: null, trail: [], up: { sort: "gph", skill: null, all: false }, down: { sort: "gph", skill: null, all: false } };
   const SHOW = 8;
@@ -240,13 +242,14 @@
   // ---------------- load
   fetch("graph.json").then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((g) => {
     G = g; ITEMS = g.items; RECIPES = g.recipes;
+    if (g.game === "hc") { document.querySelector("h1").textContent = "Supply chains — Hardcore Worlds"; WORLD = " · Hardcore Worlds"; }
     madeBy = ITEMS.map(() => []); usedIn = ITEMS.map(() => []); byName = new Map();
     RECIPES.forEach((r, k) => { r.o.forEach(([i]) => madeBy[i].push(k)); r.i.forEach(([i]) => usedIn[i].push(k)); });
     ITEMS.forEach((it, i) => byName.set(it.n.toLowerCase(), i));
     $("status").hidden = true; $("stage").hidden = false;
     const when = new Date(g.prices_at * 1000);
     $("foot").textContent = `Prices: GE 1-hour averages as of ${when.toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" })}. ` +
-      `Profit buys inputs and sells outputs instantly, after GE tax. GP/hr is capped by speed, one buy limit, or ${Math.round(g.market_share * 100)}% of an hour's trading. ` +
+      `Profit buys inputs and sells outputs instantly, ${g.tax === false ? "with no GE tax" : "after GE tax"}. GP/hr is capped by speed, one buy limit, or ${Math.round(g.market_share * 100)}% of an hour's trading. ` +
       `Recipes from the OSRS Wiki; ${nf.format(RECIPES.length)} recipes, ${nf.format(ITEMS.length)} items.`;
     route();
   }).catch((e) => { $("status").textContent = "Couldn't load the recipe data (" + e.message + "). Try reloading."; });
@@ -285,7 +288,7 @@
     state.item = i;
     if (prev !== i) { state.up = { ...state.up, skill: null, all: false }; state.down = { ...state.down, skill: null, all: false }; }
     const t = state.trail.filter((x) => x !== i); t.push(i); state.trail = t.slice(-8);
-    document.title = ITEMS[i].n + " · GE Supply Chains";
+    document.title = ITEMS[i].n + " · GE Supply Chains" + WORLD;
     renderTrail(); renderCenter(); renderSide("up"); renderSide("down");
     requestAnimationFrame(() => { drawLinks(true); flyIn(); });
   };

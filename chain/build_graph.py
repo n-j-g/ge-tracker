@@ -4,6 +4,7 @@ plus current GE prices, as one compact JSON file the page loads.
 
     python3 chain/build_graph.py                       # live prices -> chain/graph.json
     python3 chain/build_graph.py --offline --out x.json # use data/last_*.json instead
+    python3 chain/build_graph.py --game hc --offline    # Hardcore Worlds (data/hc/last_*.json)
 
 Items are listed once and referred to by position; recipes carry profit, GP/hr
 and XP/hr from the same model as the main page (conservative pricing, GE tax,
@@ -28,10 +29,11 @@ DATA = ROOT / "data"
 
 def load_market(offline: bool):
     if offline:
-        mapping = json.loads((DATA / "last_mapping.json").read_text())
-        prices = g.fill_missing(g.parse_prices(json.loads((DATA / "last_1h.json").read_text())),
-                                g.parse_prices(json.loads((DATA / "last_latest.json").read_text())))
-        stamp = int((DATA / "last_1h.json").stat().st_mtime)
+        data = g.LAST_FETCH_DIR  # data/ for the main game, data/hc/ for Hardcore Worlds (see g.use_game)
+        mapping = json.loads((data / "last_mapping.json").read_text())
+        prices = g.fill_missing(g.parse_prices(json.loads((data / "last_1h.json").read_text())),
+                                g.parse_prices(json.loads((data / "last_latest.json").read_text())))
+        stamp = int((data / "last_1h.json").stat().st_mtime)
     else:
         mapping = g.fetch_mapping_raw()
         prices = g.fill_missing(g.fetch_prices("1h"), g.fetch_prices("latest"))
@@ -39,7 +41,7 @@ def load_market(offline: bool):
     return mapping, prices, stamp
 
 
-def build(offline: bool = False) -> dict:
+def build(offline: bool = False, tax: bool = True) -> dict:
     rows = load_cache()
     if rows is None:
         raise SystemExit("No Wiki recipe cache: run python3 wiki_recipes.py first")
@@ -97,7 +99,7 @@ def build(offline: bool = False) -> dict:
         if r.members is not None:
             rec["m"] = bool(r.members)
         try:
-            res = g.evaluate(r, ids, prices, "conservative", True, limits)
+            res = g.evaluate(r, ids, prices, "conservative", tax, limits)
         except g.PricingError:
             res = None
         if res is not None:
@@ -111,6 +113,7 @@ def build(offline: bool = False) -> dict:
                 rec["mv"] = res.min_volume
         out_recipes.append(rec)
     return {"generated": int(time.time()), "prices_at": stamp, "market_share": g.DEFAULT_MARKET_SHARE,
+            "tax": tax, "game": "hc" if g.API_BASE == g.GAMES["hc"]["api"] else "main",
             "items": items, "recipes": out_recipes}
 
 
@@ -118,8 +121,12 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--out", type=Path, default=Path(__file__).with_name("graph.json"))
     ap.add_argument("--offline", action="store_true", help="use data/last_*.json instead of the API")
+    ap.add_argument("--game", choices=sorted(g.GAMES), default=g.DEFAULT_GAME,
+                    help="which Grand Exchange: main (default) or hc (Hardcore Worlds)")
+    ap.add_argument("--no-tax", action="store_true", help="ignore the GE sale tax")
     args = ap.parse_args(argv)
-    graph = build(args.offline)
+    g.use_game(args.game)
+    graph = build(args.offline, tax=not args.no_tax)
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(json.dumps(graph, separators=(",", ":")), encoding="utf-8")
     priced = sum("p" in r for r in graph["recipes"])

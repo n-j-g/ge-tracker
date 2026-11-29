@@ -89,6 +89,15 @@ class TestBackfill(unittest.TestCase):
         self.assertEqual(self.run_bf(api, max_failures=3), 1)
         self.assertEqual(sum("timestamp=" in u for u in api.calls), 3)
 
+    def test_given_start_and_api_skip_the_search(self):
+        api = FakeApi()
+        start = START + 4 * H
+        self.assertEqual(bf.run(self.db, 1.0, 8, None, getter=api, sleep=lambda s: None, now=lambda: NOW,
+                                api="https://example.test/osrs-hc", start=start + 1234), 0)
+        self.assertTrue(all(u.startswith("https://example.test/osrs-hc/") for u in api.calls))
+        hours = sorted(int(u.split("=")[1]) for u in api.calls if "timestamp=" in u)
+        self.assertEqual(hours, list(range(start, bf.latest_complete_hour(NOW) + 1, H)))  # no search
+
     def test_find_first_hour(self):
         first = bf.find_first_hour(bf.SEARCH_FROM, bf.latest_complete_hour(NOW), lambda ts: ts >= START)
         self.assertEqual(first, START)
