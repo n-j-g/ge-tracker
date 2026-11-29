@@ -18,6 +18,9 @@ in ways that change the numbers they see; small fixes and UI tweaks are fine.
 - `web.py`: renders the results page (`render_html(results, meta)`): one
   self-contained HTML file; the template is a Python string, so JavaScript
   escapes need doubling (`"\\n"`, not `"\n"`).
+- `farming/`: farming runs page (`index.html`, reads `farming.json`); `wiki_farming.py` downloads
+  crop data from the Wiki, `build_farming.py` adds prices. Yield maths lives in the page's
+  JavaScript and mirrors the Wiki's `Module:Farming yield calculator`.
 - `recipes.toml`: user-editable data (exclusions, speed overrides, fees,
   normal training methods, manual recipes). TOML: top-level keys and tables
   must come before the `[[recipe]]` array.

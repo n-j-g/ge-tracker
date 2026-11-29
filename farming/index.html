@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GE Farming Runs</title>
+<style>
+  /* Same tokens as the other pages: Wiki parchment (light), in-game stone (dark). */
+  :root { color-scheme: light;
+    --bg: #d8ccb4; --panel: #e2dbc8; --panel-2: #ebe4d3; --fg: #3a2f1e; --muted: #6e5f47;
+    --line: #b8a888; --frame: #94866d; --title: #6b3f1c; --accent: #936039; --focus: #6b3f1c;
+    --pos: #1d6b16; --neg: #a8221a; --input: #f3eee2; --head: #c0a886;
+    --font-text: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+    --font-num: ui-monospace, Menlo, Consolas, monospace;
+    --font-title: Georgia, "Times New Roman", serif; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { color-scheme: dark;
+      --bg: #2b241b; --panel: #3e3529; --panel-2: #463c2f; --fg: #e6d6b0; --muted: #a8977a;
+      --line: #574b3b; --frame: #1e1912; --title: #ff981f; --accent: #ffff00; --focus: #ff981f;
+      --pos: #30d030; --neg: #ff5a4d; --input: #2b241b; --head: #4a3f31; }
+  }
+  :root[data-theme="dark"] { color-scheme: dark;
+    --bg: #2b241b; --panel: #3e3529; --panel-2: #463c2f; --fg: #e6d6b0; --muted: #a8977a;
+    --line: #574b3b; --frame: #1e1912; --title: #ff981f; --accent: #ffff00; --focus: #ff981f;
+    --pos: #30d030; --neg: #ff5a4d; --input: #2b241b; --head: #4a3f31; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { background: var(--bg); color: var(--fg); font: 14px/1.45 var(--font-text); padding: 20px 16px 48px; }
+  a { color: inherit; }
+  .wrap { max-width: 1320px; margin-inline: auto; display: grid; gap: 14px; }
+  .top { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
+  .top h1 { font: 700 22px/1.2 var(--font-title); color: var(--title); margin: 0; }
+  .spacer { flex: 1; }
+  .btn { font: inherit; color: var(--title); background: var(--panel); border: 2px solid var(--frame);
+         border-radius: 4px; padding: 4px 12px; cursor: pointer; text-decoration: none; white-space: nowrap; }
+  .btn:hover { background: var(--panel-2); }
+  :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+  .note { color: var(--muted); margin: 0; max-width: 100ch; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px 22px; align-items: center; background: var(--panel);
+              border: 2px solid var(--frame); border-radius: 4px; padding: 10px 14px; }
+  .controls label { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+  input, select { font: inherit; color: var(--fg); background: var(--input); border: 1px solid var(--frame);
+                  border-radius: 3px; padding: 2px 6px; }
+  input[type="number"] { width: 4.5em; font-family: var(--font-num); }
+  details.patches { background: var(--panel); border: 2px solid var(--frame); border-radius: 4px; padding: 8px 14px; }
+  details.patches summary { cursor: pointer; color: var(--title); }
+  .patch-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 6px 18px; margin-top: 8px; }
+  .patch-grid label { display: flex; justify-content: space-between; gap: 8px; }
+  .wrap-table { overflow-x: auto; border: 2px solid var(--frame); border-radius: 4px; background: var(--panel); }
+  table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+  th, td { padding: 5px 9px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; vertical-align: middle; }
+  th { background: var(--head); position: sticky; top: 0; font-weight: 600; vertical-align: bottom; }
+  th button { all: unset; cursor: pointer; text-decoration: underline dotted; }
+  th[aria-sort] button { text-decoration: underline; color: var(--accent); }
+  th.l, td.l { text-align: left; }
+  td { font-family: var(--font-num); font-size: 13px; }
+  td.l { font-family: var(--font-text); font-size: 14px; }
+  tr:nth-child(even) td { background: var(--panel-2); }
+  .pos { color: var(--pos); } .neg { color: var(--neg); } .muted { color: var(--muted); }
+  td.flag { font-family: var(--font-text); font-size: 12px; color: var(--muted); }
+  td.flag span { cursor: help; text-decoration: underline dotted; }
+  .crop { display: inline-flex; align-items: center; gap: 6px; vertical-align: middle; }
+  .crop img { width: 20px; height: 20px; object-fit: contain; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <h1 id="title">Farming runs</h1>
+    <span class="spacer"></span>
+    <a class="btn" href="../">Profit table</a>
+    <a class="btn" id="other-world" href="../hc/farming/">Hardcore Worlds</a>
+    <button class="btn" id="theme" type="button">☾ Dark</button>
+  </div>
+  <p class="note" id="status">Loading crops and prices…</p>
+  <p class="note">Profit per patch = average harvest × the crop's instant-sell price (after GE tax) − seeds and compost at instant-buy prices. Average harvests follow the Wiki's yield calculator: for most crops, harvest lives (3, plus 1–3 for compost) ÷ the chance of using one up, which falls as your Farming level rises. Disease, gardener payments and travel time aren't counted.</p>
+  <div class="controls">
+    <label>Farming level <input type="number" id="level" min="1" max="99" value="75"></label>
+    <label>Compost <select id="compost">
+      <option value="none">None</option><option value="compost">Compost</option>
+      <option value="super">Supercompost</option><option value="ultra" selected>Ultracompost</option></select></label>
+    <label><input type="checkbox" id="secateurs" checked> Magic secateurs</label>
+    <label><input type="checkbox" id="cape"> Farming cape</label>
+    <label><input type="checkbox" id="attas"> Attas plant</label>
+    <label><input type="checkbox" id="growable" checked> Only crops I can grow</label>
+    <label>Patch type <select id="ptype"><option value="">All</option></select></label>
+  </div>
+  <details class="patches">
+    <summary>Your patches (sets the profit per run; change these to match your account)</summary>
+    <div class="patch-grid" id="patch-grid"></div>
+  </details>
+  <div class="wrap-table">
+    <table>
+      <thead><tr>
+        <th class="l"><button data-key="name">Crop</button></th>
+        <th class="l"><button data-key="patch">Patch</button></th>
+        <th><button data-key="level">Level</button></th>
+        <th><button data-key="yield">Avg harvest</button></th>
+        <th><button data-key="cost">Seeds + compost</button></th>
+        <th><button data-key="crop_net">Crop price</button></th>
+        <th><button data-key="profit">Profit / patch</button></th>
+        <th><button data-key="minutes">Grows in</button></th>
+        <th><button data-key="perHour" title="Profit per patch for each hour the crop takes to grow">Profit / hour grown</button></th>
+        <th><button data-key="patches">Patches</button></th>
+        <th><button data-key="run">Profit / run</button></th>
+        <th><button data-key="crop_vol">Crop traded / hr</button></th>
+        <th class="l">Notes</th>
+      </tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  <p class="note" id="foot"></p>
+</div>
+<script>
+(function () {
+  "use strict";
+  const $ = (id) => document.getElementById(id);
+  const nf = new Intl.NumberFormat("en-US", { maximumFractionDigits: 0 });
+  const nf1 = new Intl.NumberFormat("en-US", { maximumFractionDigits: 1 });
+  const store = { get(k, d) { try { const v = localStorage.getItem("ge-farm-" + k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
+                  set(k, v) { try { localStorage.setItem("ge-farm-" + k, JSON.stringify(v)); } catch (e) {} } };
+
+  // ---------------- theme (shared with the other pages)
+  const root = document.documentElement, themeBtn = $("theme");
+  let theme = null;
+  try { theme = localStorage.getItem("ge-theme"); } catch (e) {}
+  function applyTheme() {
+    const t = theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    root.dataset.theme = t; themeBtn.textContent = t === "dark" ? "☀ Light" : "☾ Dark";
+  }
+  applyTheme();
+  themeBtn.onclick = () => { theme = root.dataset.theme === "dark" ? "light" : "dark";
+    try { localStorage.setItem("ge-theme", theme); } catch (e) {} applyTheme(); };
+
+  // Typical counts; readers set their own.
+  const PATCH_DEFAULTS = { Herb: 9, Allotment: 12, Flower: 6, Hops: 4, Bush: 4, "Fruit tree": 6, Cactus: 2,
+    Seaweed: 2, Coral: 3, Calquat: 1, Mushroom: 1, Belladonna: 1, Celastrus: 1, Vine: 12, "Crystal tree": 1 };
+  const LIVES = { none: 3, compost: 4, super: 5, ultra: 6 };
+
+  // ---------------- yield models (the Wiki's Module:Farming yield calculator)
+  function chanceToSave(low, high, level) {
+    const v = Math.floor(low * (99 - level) / 98 + high * (level - 1) / 98 + 0.5) + 1;
+    return Math.min(Math.max(v / 256, 0), 1);
+  }
+  function avgYield(c, s) {
+    if (c.model === "cts") {
+      const item = (c.secateurs && s.secateurs ? 0.1 : 0) + (c.herb && s.cape ? 0.05 : 0);
+      let low = Math.trunc(c.low * (1 + item)), high = Math.trunc(c.high * (1 + item));
+      if (s.attas) { low = Math.trunc(low * 1.05); high = Math.trunc(high * 1.05); }
+      const save = Math.min(chanceToSave(low, high, s.level), 0.999);
+      return LIVES[s.compost] / (1 - save);
+    }
+    if (c.model === "limpwurt") {
+      const boost = (s.cape ? 0.05 : 0) + (s.secateurs ? 0.1 : 0) + (s.attas ? 0.05 : 0);
+      const r = Math.floor(s.level * (1 + boost)) - 1, q = Math.floor(r / 10), rem = r % 10;
+      return (5 * (q - 1) * q + q + q * rem) / (r + 1) + 3;
+    }
+    if (c.model === "nightshade") {
+      const r = Math.floor(s.level * (1 + (s.attas ? 0.05 : 0))), q = Math.floor(r / 8), rem = r % 8;
+      return (4 * (q - 1) * q + q + q * rem) / (r + 1) + 6;
+    }
+    return c.yield;  // fixed or minimum
+  }
+
+  // ---------------- state
+  let D = null, sort = store.get("sort", { key: "profit", dir: -1 });
+  const settings = () => ({
+    level: Math.min(99, Math.max(1, Number($("level").value) || 1)), compost: $("compost").value,
+    secateurs: $("secateurs").checked, cape: $("cape").checked, attas: $("attas").checked,
+    growable: $("growable").checked, ptype: $("ptype").value });
+  const patchCounts = () => Object.fromEntries([...document.querySelectorAll("#patch-grid input")].map((i) => [i.dataset.type, Math.max(0, Number(i.value) || 0)]));
+
+  function restore() {
+    const s = store.get("settings", null);
+    if (!s) return;
+    if (s.level) $("level").value = s.level;
+    if (s.compost) $("compost").value = s.compost;
+    ["secateurs", "cape", "attas", "growable"].forEach((k) => { if (k in s) $(k).checked = !!s[k]; });
+  }
+
+  function rowsFor(s) {
+    const counts = patchCounts();
+    return D.crops.filter((c) => (!s.growable || c.level <= s.level) && (!s.ptype || c.patch === s.ptype)).map((c) => {
+      const y = avgYield(c, s);
+      const compostCost = c.model === "cts" && s.compost !== "none" ? (D.compost[s.compost] || 0) : 0;
+      const cost = c.seeds * c.seed_price + compostCost;
+      const profit = y * c.crop_net - cost;
+      const patches = counts[c.patch] ?? 0;
+      const notes = [];
+      if (c.model === "min") notes.push(["at least", "The Wiki gives only a minimum harvest for this crop, so the profit shown is a floor."]);
+      if (c.model === "fixed") notes.push(["fixed", "Always the same harvest; compost doesn't change it, so none is counted."]);
+      if (c.model === "limpwurt" || c.model === "nightshade") notes.push(["level-based", "Harvest depends on Farming level, not compost, so none is counted."]);
+      if (c.crop_vol != null && y * patches > 0.25 * c.crop_vol) notes.push(["thin market", "One run's harvest is more than a quarter of what trades in an hour; selling it all may push the price down."]);
+      return { ...c, yield: y, cost, profit, patches, run: profit * patches,
+               perHour: c.minutes ? profit / (c.minutes / 60) : null, notes };
+    });
+  }
+
+  function cell(tr, text, cls) { const td = document.createElement("td"); td.textContent = text; if (cls) td.className = cls; tr.append(td); return td; }
+  const signCls = (v) => (v > 0 ? "pos" : v < 0 ? "neg" : "");
+  function fmtTime(min) { if (min == null) return "—"; if (min < 120) return nf.format(min) + " min"; const h = min / 60; return (h < 24 ? nf1.format(h) + " h" : nf1.format(h / 24) + " d"); }
+
+  function render() {
+    if (!D) return;
+    const s = settings();
+    store.set("settings", s); store.set("patches", patchCounts());
+    const rows = rowsFor(s);
+    rows.sort((a, b) => {
+      const va = a[sort.key], vb = b[sort.key];
+      if (typeof va === "string" || typeof vb === "string") return sort.dir * String(va).localeCompare(String(vb));
+      return sort.dir * ((va ?? -Infinity) - (vb ?? -Infinity));
+    });
+    document.querySelectorAll("th button").forEach((b) => b.parentElement.toggleAttribute("aria-sort", b.dataset.key === sort.key));
+    const body = $("rows"); body.replaceChildren();
+    for (const r of rows) {
+      const tr = document.createElement("tr");
+      const name = document.createElement("td"); name.className = "l";
+      const span = document.createElement("span"); span.className = "crop";
+      if (r.crop_icon) { const img = document.createElement("img"); img.alt = ""; img.loading = "lazy";
+        img.src = "https://oldschool.runescape.wiki/images/" + encodeURIComponent(r.crop_icon.replace(/ /g, "_")); span.append(img); }
+      span.append(document.createTextNode(r.name)); name.append(span); tr.append(name);
+      cell(tr, r.patch, "l");
+      cell(tr, r.level, r.level > s.level ? "neg" : "");
+      cell(tr, nf1.format(r.yield) + (r.model === "min" ? "+" : ""));
+      cell(tr, nf.format(r.cost));
+      cell(tr, nf.format(r.crop_net));
+      cell(tr, nf.format(r.profit), signCls(r.profit));
+      cell(tr, fmtTime(r.minutes));
+      cell(tr, r.perHour == null ? "—" : nf.format(r.perHour), signCls(r.perHour));
+      cell(tr, nf.format(r.patches));
+      cell(tr, nf.format(r.run), signCls(r.run));
+      cell(tr, r.crop_vol == null ? "—" : nf.format(r.crop_vol), "muted");
+      const nt = cell(tr, "", "l flag");
+      r.notes.forEach(([label, why], i) => { if (i) nt.append(", "); const sp = document.createElement("span"); sp.textContent = label; sp.title = why; nt.append(sp); });
+      body.append(tr);
+    }
+    if (!rows.length) { const tr = document.createElement("tr"); const td = cell(tr, "No crops match.", "l"); td.colSpan = 13; body.append(tr); }
+  }
+
+  document.querySelectorAll("th button").forEach((b) => b.addEventListener("click", () => {
+    sort = sort.key === b.dataset.key ? { key: sort.key, dir: -sort.dir } : { key: b.dataset.key, dir: ["name", "patch", "level", "minutes"].includes(b.dataset.key) ? 1 : -1 };
+    store.set("sort", sort); render();
+  }));
+  ["level", "compost", "secateurs", "cape", "attas", "growable", "ptype"].forEach((id) => $(id).addEventListener("input", render));
+
+  // ---------------- load
+  restore();
+  fetch("farming.json").then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => {
+    D = d;
+    const hc = d.game === "hc";
+    if (hc) {
+      $("title").textContent = "Farming runs — Hardcore Worlds"; document.title = "GE Farming Runs — Hardcore Worlds";
+      const o = $("other-world"); o.textContent = "Main game"; o.href = "../../farming/";
+    }
+    const types = [...new Set(d.crops.map((c) => c.patch))].sort();
+    const sel = $("ptype"); types.forEach((t) => sel.append(new Option(t, t)));
+    const saved = store.get("patches", {});
+    const grid = $("patch-grid");
+    for (const t of types) {
+      const lab = document.createElement("label"); lab.textContent = t + " ";
+      const inp = document.createElement("input"); inp.type = "number"; inp.min = "0"; inp.max = "50";
+      inp.dataset.type = t; inp.value = saved[t] ?? PATCH_DEFAULTS[t] ?? 1;
+      inp.addEventListener("input", render); lab.append(inp); grid.append(lab);
+    }
+    $("status").hidden = true;
+    const when = new Date(d.prices_at * 1000);
+    const c = d.compost, fmt = (v) => (v == null ? "—" : nf.format(v));
+    $("foot").textContent = `Prices: GE 1-hour averages as of ${when.toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" })}` +
+      `${d.tax ? ", after GE tax" : ", no GE tax"}. Compost: ${fmt(c.compost)} / ${fmt(c.super)} / ${fmt(c.ultra)} gp (compost / super / ultra). ` +
+      `${nf.format(d.crops.length)} crops from the OSRS Wiki; trees aren't listed because their logs are chopped, not harvested.`;
+    render();
+  }).catch((e) => { $("status").textContent = "Couldn't load the farming data (" + e.message + "). Try reloading."; });
+})();
+</script>
+</body>
+</html>

@@ -155,7 +155,7 @@ TEMPLATE = """<!doctype html>
 </head>
 <body>
 <div class="top"><h1>GE production profits__WORLD_TITLE__</h1>
-<span>__WORLD_NAV__ <a class="navbtn" href="chain/">Supply chains</a>
+<span>__WORLD_NAV__ <a class="navbtn" href="chain/">Supply chains</a> <a class="navbtn" href="farming/">Farming runs</a>
 <button id="font" type="button" title="Switch text font">Aa Mono</button>
 <button id="theme" type="button" title="Switch light/dark">☾ Dark</button></span></div>
 __WORLD_NOTE__<p class="note">__INFO__</p>

@@ -51,8 +51,8 @@ Settings → Pages → Source: GitHub Actions (free for public repositories).
 Hardcore Worlds (launched 4 November 2026) have their own Grand Exchange and prices.
 `--game hc` prices everything from that market (the Wiki's `api/v2/osrs-hc` route;
 its data starts 9 November 2026) and saves fetches to `data/hc/`. The hourly job
-publishes the Hardcore versions of the table and supply-chain map at `/hc/` and
-`/hc/chain/`. The GE tax is applied there too, since Jagex hasn't said it's waived;
+publishes the Hardcore versions of the table, supply-chain map and farming runs at
+`/hc/`, `/hc/chain/` and `/hc/farming/`. The GE tax is applied there too, since Jagex hasn't said it's waived;
 add `--no-tax` to the Hardcore build lines in `update.yml` if it turns out not to apply.
 
 `.github/workflows/history.yml` collects hourly history daily on GitHub's servers:
@@ -70,6 +70,32 @@ it at `/chain/`. To try it locally:
 ```
 python3 chain/build_graph.py --offline        # after a normal run has saved data/last_*.json
 cd chain && python3 -m http.server             # then open http://localhost:8000
+```
+
+## Farming runs
+
+`farming/index.html` lists every crop with a GE-traded seed and harvest (herbs,
+allotments, flowers, hops, bushes, fruit trees, cactus, seaweed, coral, special
+patches) and works out profit per patch and per run for the Farming level, compost
+and boosts you pick. Patch counts are editable and remembered in your browser.
+
+- Average harvest follows the Wiki's yield calculator (`Module:Farming yield calculator`):
+  harvest lives (3, plus 1 per compost tier) divided by the chance of using one up,
+  which falls as Farming level rises; magic secateurs, the Farming cape and the Attas
+  plant raise the odds where the Wiki says they apply. Limpwurt and nightshade use the
+  module's own formulas; crops with a fixed harvest (fruit trees, flowers) use that number.
+- Prices are conservative like the main table: seeds and compost at instant-buy,
+  crops at instant-sell less GE tax. Disease, gardener payments and travel aren't counted.
+- Trees grown for logs aren't listed: their profit is the XP, not the harvest.
+
+`farming/wiki_farming.py` downloads crop data from the Wiki (`data/wiki_farming.json`,
+refreshed daily by the hourly job) and `farming/build_farming.py` adds prices. The job
+publishes `/farming/` and `/hc/farming/`. Locally:
+
+```
+python3 farming/wiki_farming.py                 # needs Wiki access
+python3 farming/build_farming.py --offline      # after a normal run has saved data/last_*.json
+cd farming && python3 -m http.server             # then open http://localhost:8000
 ```
 
 ## Transfer-trap paper trading

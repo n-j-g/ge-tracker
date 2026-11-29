@@ -190,6 +190,8 @@ class TestWeb(unittest.TestCase):
         self.assertIn('href="../"', hc)
         self.assertIn("check the tax line", hc)
         self.assertNotIn("__WORLD", main + hc)
+        self.assertIn('href="farming/"', main)
+        self.assertIn('href="farming/"', hc)
 
 
 class TestGames(unittest.TestCase):

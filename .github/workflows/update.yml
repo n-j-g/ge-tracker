@@ -34,16 +34,21 @@ jobs:
       - name: Run tests
         run: python -m unittest
 
-      # Recipes change rarely, so download them from the Wiki at most once a day.
+      # Recipes and crop data change rarely, so download them from the Wiki at most once a day.
       - name: Today's date
         id: day
         run: echo "day=$(date -u +%Y-%m-%d)" >> "$GITHUB_OUTPUT"
       - uses: actions/cache@v4
         with:
-          path: data/wiki_recipes.json
-          key: wiki-recipes-${{ steps.day.outputs.day }}
+          path: |
+            data/wiki_recipes.json
+            data/wiki_farming.json
+          key: wiki-data-${{ steps.day.outputs.day }}
       - name: Download Wiki recipes (if not cached today)
         run: test -f data/wiki_recipes.json || python wiki_recipes.py
+      - name: Download Wiki crop data (if not cached today)
+        continue-on-error: true
+        run: test -f data/wiki_farming.json || python farming/wiki_farming.py
 
       - name: Build the page
         run: |
@@ -66,6 +71,17 @@ jobs:
           mkdir -p site/chain
           cp chain/index.html site/chain/
           python chain/build_graph.py --offline --out site/chain/graph.json
+
+      # Farming runs for both worlds, from the prices the two builds above saved.
+      # If this fails, everything else still publishes.
+      - name: Build the farming pages
+        continue-on-error: true
+        run: |
+          mkdir -p site/farming site/hc/farming
+          cp farming/index.html site/farming/
+          python farming/build_farming.py --offline --out site/farming/farming.json
+          cp farming/index.html site/hc/farming/
+          python farming/build_farming.py --game hc --offline --out site/hc/farming/farming.json
 
       # The paper-trading page reads its numbers live from the ge-paper-data repo.
       - name: Add the transfer-trap page
