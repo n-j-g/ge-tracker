@@ -65,8 +65,10 @@ def net_of_tax(price: pd.Series, rate: pd.Series) -> pd.Series:
     return price - tax
 
 
-def chain_values(chain: Chain, p: dict[str, pd.DataFrame], how: str = "mid") -> pd.DataFrame:
-    """Hourly cost, revenue and margin per action for a chain."""
+def chain_values(chain: Chain, p: dict[str, pd.DataFrame], how: str = "mid",
+                 tax: float | None = None) -> pd.DataFrame:
+    """Hourly cost, revenue and margin per action for a chain.
+    tax: a fixed GE tax rate (e.g. 0 for none); default: the main game's rate at the time."""
     index = p["mid"].index
     if how == "mid":
         buy = sell = p["mid"]
@@ -76,7 +78,7 @@ def chain_values(chain: Chain, p: dict[str, pd.DataFrame], how: str = "mid") -> 
         sell = np.fmin(both["high"], both["low"])
     else:
         raise ValueError(how)
-    rate = tax_rate(index)
+    rate = tax_rate(index) if tax is None else pd.Series(float(tax), index=index)
     cost = pd.Series(chain.fee, index=index)
     for item, q in chain.inputs.items():
         cost = cost + q * buy[item]

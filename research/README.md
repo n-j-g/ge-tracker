@@ -26,6 +26,24 @@ python3 -m research.xp_price
 python3 -m research.export_findings
 ```
 
+## Hardcore Worlds
+
+Hardcore Worlds have a separate Grand Exchange (launched 4 Nov 2026; price data from
+9 Nov). `.github/workflows/history.yml` downloads its hourly history on GitHub every
+day, along with the main game over the same dates, and publishes both as daily CSV
+files on the `price-history` branch (`research/export_history.py`). To analyse:
+
+```
+git fetch --depth 1 origin price-history
+mkdir -p data/history/export && git archive origin/price-history | tar -x -C data/history/export
+python3 -m research.hc_study        # results in data/history/results/hc/
+```
+
+`hc_study.py`: market size and bond price, an everyday-goods price index, Hardcore
+prices against the main game's (also in "bond terms", valuing each world's gold by
+what a bond costs there), how quickly prices settle, and the margin and XP-price
+studies for both worlds over the same hours (Hardcore with and without GE tax).
+
 ## Files
 
 - `chains.py`: the chains and training methods studied (quantities and XP

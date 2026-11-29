@@ -35,7 +35,9 @@ Keep it standard-library only and Python 3.9 compatible
   Hardcore Worlds (`--game hc`): `https://prices.runescape.wiki/api/v2/osrs-hc/`, data
   from 2026-11-09; v2 averages can be decimals. Saved fetches go to `data/hc/`.
 - The price API is blocked from the cloud workspace and the Mac's sandboxed shell;
-  GitHub Actions can reach it (`history.yml` downloads history there as an artifact).
+  GitHub Actions can reach it: `history.yml` downloads history there daily and
+  publishes daily CSVs on the `price-history` branch (fetch it with git; Actions
+  artifacts download from storage the cloud workspace can't reach).
 - Recipes: `https://oldschool.runescape.wiki/api.php?action=bucket` (see `wiki_recipes.py`).
 - Both ask for a descriptive User-Agent; set via `GE_PROFIT_USER_AGENT`.
 - Sandboxed environments may block these hosts. Without network, use saved
