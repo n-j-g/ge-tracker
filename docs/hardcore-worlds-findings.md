@@ -44,6 +44,25 @@ launch" dashboard on claude.ai. "First days" = 10-12 Nov; "now" = the last 7 day
 - If the GE tax doesn't apply on Hardcore Worlds (unconfirmed), margins rise by about 2-3
   points of input cost.
 
+## The Wiki's money making guides on Hardcore
+
+All 653 guides repriced with each world's last-7-day prices, using each guide's own
+inputs, outputs and kills/trips per hour (`research/mmg_hc.py`). Repriced with main-game
+prices, the middle guide lands at 0.99x the Wiki's own figure, so the method matches.
+
+- **Only 191 work on Hardcore as written.** For 400, one hour of the guide would trade more
+  of some item than the whole Hardcore market does in an hour (typical guide: about 3x the
+  item's hourly Hardcore trading, against about 5% in the main game). 97 use items that
+  haven't traded on Hardcore yet (mostly late-game boss drops); 27 rest mostly on drop
+  tables the Wiki prices at fixed main-game values. Only 4 of 84 processing guides fit.
+- **Those that work earn about 1.3x the coins they would in the main game** (middle guide),
+  about 9x at the bond rate. Collecting 1.7x, farming 1.6x, low-level combat 1.65x; skilling
+  1.1x; processing about 0.6x (cannonballs 0.4x). 71% earn more coins on Hardcore.
+- Top Hardcore guides that work (HC gp/hr): Callisto and Artio (inflated by rare drops that
+  traded only a few times this week), double nature runes 5.5M, rune dragons 5.0M,
+  demonic gorillas 4.8M, Rogues' Castle chests 4.2M. Combat risks a one-life character,
+  which the numbers don't count.
+
 ## Caveats
 
 - No data for 4-9 Nov, so the opening rush isn't covered. One hour (24 Nov 10:00 UTC) is

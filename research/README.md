@@ -39,6 +39,10 @@ mkdir -p data/history/export && git archive origin/price-history | tar -x -C dat
 python3 -m research.hc_study        # results in data/history/results/hc/
 ```
 
+`mmg_hc.py` (`python3 -m research.mmg_hc`): every Wiki money making guide repriced on both
+worlds (the guides come from `mmg_download.py`, run by the same daily job), with flags for
+guides too big for the Hardcore market or missing Hardcore prices.
+
 `hc_study.py`: market size and bond price, an everyday-goods price index, Hardcore
 prices against the main game's (also in "bond terms", valuing each world's gold by
 what a bond costs there), how quickly prices settle, and the margin and XP-price
