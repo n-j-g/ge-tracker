@@ -1,0 +1,4683 @@
+item_id,name,buy_limit,members,value,highalch
+2,Steel cannonball,11000,1,5,3
+6,Cannon base,70,1,187500,112500
+8,Cannon stand,70,1,187500,112500
+10,Cannon barrels,70,1,187500,112500
+12,Cannon furnace,70,1,187500,112500
+28,Insect repellent,15,1,3,1
+30,Bucket of wax,15,1,6,3
+36,Candle,40,1,3,1
+39,Bronze arrowtips,10000,1,1,1
+40,Iron arrowtips,10000,1,2,1
+41,Steel arrowtips,10000,1,6,3
+42,Mithril arrowtips,10000,1,16,9
+43,Adamant arrowtips,10000,1,40,24
+44,Rune arrowtips,10000,1,200,120
+45,Opal bolt tips,11000,1,7,4
+46,Pearl bolt tips,11000,1,12,7
+47,Barb bolttips,11000,1,95,57
+48,Longbow (u),10000,1,60,36
+50,Shortbow (u),10000,1,23,13
+52,Arrow shaft,7000,1,1,1
+53,Headless arrow,11000,1,1,1
+54,Oak shortbow (u),10000,1,50,30
+56,Oak longbow (u),10000,1,80,48
+58,Willow longbow (u),10000,1,160,96
+60,Willow shortbow (u),10000,1,100,60
+62,Maple longbow (u),10000,1,320,192
+64,Maple shortbow (u),10000,1,200,120
+66,Yew longbow (u),10000,1,640,384
+68,Yew shortbow (u),10000,1,400,240
+70,Magic longbow (u),10000,1,1280,768
+72,Magic shortbow (u),10000,1,800,480
+91,Guam potion (unf),10000,1,3,1
+93,Marrentill potion (unf),10000,1,5,3
+95,Tarromin potion (unf),10000,1,11,6
+97,Harralander potion (unf),10000,1,20,12
+99,Ranarr potion (unf),10000,1,25,15
+101,Irit potion (unf),10000,1,40,24
+103,Avantoe potion (unf),10000,1,48,28
+105,Kwuarm potion (unf),10000,1,54,32
+107,Cadantine potion (unf),10000,1,65,39
+109,Dwarf weed potion (unf),10000,1,70,42
+111,Torstol potion (unf),10000,1,25,15
+113,Strength potion(4),2000,0,14,8
+115,Strength potion(3),2000,0,13,7
+117,Strength potion(2),2000,0,13,7
+119,Strength potion(1),2000,0,11,6
+121,Attack potion(3),2000,1,12,7
+123,Attack potion(2),2000,1,9,5
+125,Attack potion(1),2000,1,6,3
+127,Restore potion(3),2000,1,88,52
+129,Restore potion(2),2000,1,66,39
+131,Restore potion(1),2000,1,44,26
+133,Defence potion(3),2000,1,120,72
+135,Defence potion(2),2000,1,90,54
+137,Defence potion(1),2000,1,60,36
+139,Prayer potion(3),2000,1,152,91
+141,Prayer potion(2),2000,1,114,68
+143,Prayer potion(1),2000,1,76,45
+145,Super attack(3),2000,1,180,108
+147,Super attack(2),2000,1,135,81
+149,Super attack(1),2000,1,90,54
+151,Fishing potion(3),2000,1,200,120
+153,Fishing potion(2),2000,1,150,90
+155,Fishing potion(1),2000,1,100,60
+157,Super strength(3),2000,1,220,132
+159,Super strength(2),2000,1,165,99
+161,Super strength(1),2000,1,110,66
+163,Super defence(3),2000,1,264,158
+165,Super defence(2),2000,1,198,118
+167,Super defence(1),2000,1,132,79
+169,Ranging potion(3),2000,1,288,172
+171,Ranging potion(2),2000,1,216,129
+173,Ranging potion(1),2000,1,144,86
+175,Antipoison(3),2000,0,288,172
+177,Antipoison(2),2000,0,216,129
+179,Antipoison(1),2000,0,144,86
+181,Superantipoison(3),2000,1,288,172
+183,Superantipoison(2),2000,1,216,129
+185,Superantipoison(1),2000,1,144,86
+187,Weapon poison,2000,1,144,86
+189,Zamorak brew(3),2000,1,175,105
+191,Zamorak brew(2),2000,1,150,90
+193,Zamorak brew(1),2000,1,125,75
+197,Poison chalice,2000,1,20,12
+199,Grimy guam leaf,13000,1,13,7
+201,Grimy marrentill,13000,1,14,8
+203,Grimy tarromin,13000,1,15,9
+205,Grimy harralander,13000,1,16,9
+207,Grimy ranarr weed,11000,1,30,18
+209,Grimy irit leaf,13000,1,17,10
+211,Grimy avantoe,13000,1,18,10
+213,Grimy kwuarm,13000,1,20,12
+215,Grimy cadantine,11000,1,22,13
+217,Grimy dwarf weed,11000,1,24,14
+219,Grimy torstol,11000,1,25,15
+221,Eye of newt,13000,0,3,1
+223,Red spiders' eggs,13000,0,7,4
+225,Limpwurt root,13000,0,7,4
+227,Vial of water,13000,0,2,1
+229,Vial,13000,0,2,1
+231,Snape grass,13000,1,10,6
+233,Pestle and mortar,40,1,4,2
+235,Unicorn horn dust,13000,1,20,12
+237,Unicorn horn,13000,1,20,12
+239,White berries,13000,1,10,6
+241,Dragon scale dust,13000,1,52,31
+243,Blue dragon scale,13000,1,50,30
+245,Wine of Zamorak,11000,0,1,1
+247,Jangerberries,13000,1,1,1
+249,Guam leaf,13000,1,3,1
+251,Marrentill,13000,1,5,3
+253,Tarromin,13000,1,11,6
+255,Harralander,13000,1,20,12
+257,Ranarr weed,11000,1,25,15
+259,Irit leaf,13000,1,40,24
+261,Avantoe,13000,1,48,28
+263,Kwuarm,13000,1,54,32
+265,Cadantine,11000,1,65,39
+267,Dwarf weed,11000,1,70,42
+269,Torstol,11000,1,75,45
+272,Fish food,15,0,1,1
+273,Poison (item),15,0,1,1
+288,Goblin mail,15,0,40,24
+299,Mithril seeds,18000,1,200,120
+301,Lobster pot,40,0,20,12
+303,Small fishing net,40,0,5,3
+305,Big fishing net,40,1,20,12
+307,Fishing rod,40,0,5,3
+309,Fly fishing rod,40,0,5,3
+311,Harpoon,40,0,5,3
+313,Fishing bait,8000,0,3,1
+314,Feather,30000,0,2,1
+315,Shrimps,6000,0,5,3
+317,Raw shrimps,15000,0,5,3
+319,Anchovies,15000,0,15,9
+321,Raw anchovies,13000,0,15,9
+325,Sardine,6000,0,10,6
+327,Raw sardine,15000,0,10,6
+329,Salmon,6000,0,30,18
+331,Raw salmon,15000,0,30,18
+333,Trout,6000,0,10,6
+335,Raw trout,15000,0,10,6
+339,Cod,6000,1,10,6
+341,Raw cod,15000,1,10,6
+345,Raw herring,15000,0,10,6
+347,Herring,6000,0,10,6
+349,Raw pike,15000,0,20,12
+351,Pike,6000,0,20,12
+353,Raw mackerel,15000,1,15,9
+355,Mackerel,6000,1,15,9
+359,Raw tuna,15000,0,40,24
+361,Tuna,6000,0,40,24
+363,Raw bass,15000,1,40,24
+365,Bass,6000,1,40,24
+371,Raw swordfish,15000,0,80,48
+373,Swordfish,6000,0,80,48
+377,Raw lobster,15000,0,70,42
+379,Lobster,6000,0,70,42
+383,Raw shark,15000,1,170,102
+385,Shark,10000,1,170,102
+389,Raw manta ray,15000,1,200,120
+391,Manta ray,10000,1,200,120
+395,Raw sea turtle,15000,1,200,120
+397,Sea turtle,10000,1,200,120
+401,Seaweed,13000,1,2,1
+403,Edible seaweed,13000,1,2,1
+405,Casket,50,1,50,30
+407,Oyster,11000,1,200,120
+411,Oyster pearl,11000,1,112,67
+413,Oyster pearls,11000,1,1400,840
+426,Priest gown (top),150,0,5,3
+428,Priest gown (bottom),150,0,5,3
+434,Clay,13000,0,1,1
+436,Copper ore,13000,0,3,1
+438,Tin ore,13000,0,3,1
+440,Iron ore,13000,0,17,10
+442,Silver ore,13000,0,75,45
+444,Gold ore,30000,0,150,90
+447,Mithril ore,13000,0,162,97
+449,Adamantite ore,4500,0,400,240
+451,Runite ore,4500,0,3200,1920
+453,Coal,13000,0,45,27
+464,Strange fruit,2000,1,1,1
+526,Bones,3000,0,1,1
+528,Burnt bones,3000,0,1,1
+530,Bat bones,3000,1,1,1
+532,Big bones,3000,0,1,1
+534,Babydragon bones,3000,1,1,1
+536,Dragon bones,7500,1,160,96
+538,Druid's robe,125,1,30,18
+540,Druid's robe top,125,1,40,24
+542,Monk's robe,125,0,30,18
+544,Monk's robe top,125,0,40,24
+546,Shade robe top,125,0,40,24
+548,Shade robe,125,0,30,18
+554,Fire rune,50000,0,4,2
+555,Water rune,50000,0,4,2
+556,Air rune,50000,0,4,2
+557,Earth rune,50000,0,4,2
+558,Mind rune,18000,0,3,1
+559,Body rune,18000,0,3,1
+560,Death rune,25000,0,180,108
+561,Nature rune,18000,0,180,108
+562,Chaos rune,18000,0,90,54
+563,Law rune,18000,0,240,144
+564,Cosmic rune,18000,0,50,30
+565,Blood rune,25000,1,400,240
+566,Soul rune,25000,1,300,180
+567,Unpowered orb,10000,1,100,60
+569,Fire orb,11000,1,300,180
+571,Water orb,11000,1,300,180
+573,Air orb,11000,1,300,180
+575,Earth orb,11000,1,300,180
+577,Blue wizard robe,125,0,15,9
+579,Blue wizard hat,125,0,2,1
+581,Black robe,125,0,13,7
+590,Tinderbox,40,0,1,1
+592,Ashes,13000,0,2,1
+596,Unlit torch,40,1,4,2
+621,Ship ticket,18000,1,5,3
+626,Pink boots,150,1,200,120
+628,Green boots,150,1,200,120
+630,Blue boots,150,1,200,120
+632,Cream boots,150,1,200,120
+634,Turquoise boots,150,1,200,120
+636,Pink robe top,150,1,180,108
+638,Green robe top,150,1,180,108
+640,Blue robe top,150,1,180,108
+642,Cream robe top,150,1,180,108
+644,Turquoise robe top,150,1,180,108
+646,Pink robe bottoms,150,1,180,108
+648,Green robe bottoms,150,1,180,108
+650,Blue robe bottoms,150,1,180,108
+652,Cream robe bottoms,150,1,180,108
+654,Turquoise robe bottoms,150,1,180,108
+656,Pink hat,150,1,160,96
+658,Green hat,150,1,160,96
+660,Blue hat,150,1,160,96
+662,Cream hat,150,1,160,96
+664,Turquoise hat,150,1,160,96
+751,Gnomeball,150,1,1,1
+753,Cadava berries,600,0,1,1
+800,Bronze thrownaxe,7000,1,3,1
+801,Iron thrownaxe,7000,1,7,4
+802,Steel thrownaxe,7000,1,26,15
+803,Mithril thrownaxe,7000,1,70,42
+804,Adamant thrownaxe,11000,1,176,105
+805,Rune thrownaxe,11000,1,440,264
+806,Bronze dart,7000,1,1,1
+807,Iron dart,7000,1,2,1
+808,Steel dart,7000,1,10,6
+809,Mithril dart,7000,1,25,15
+810,Adamant dart,11000,1,65,39
+811,Rune dart,11000,1,350,210
+812,Bronze dart(p),7000,1,1,1
+813,Iron dart (p),7000,1,2,1
+814,Steel dart(p),7000,1,10,6
+815,Mithril dart(p),7000,1,25,15
+816,Adamant dart(p),11000,1,65,39
+817,Rune dart(p),11000,1,350,210
+819,Bronze dart tip,13000,1,1,1
+820,Iron dart tip,13000,1,3,1
+821,Steel dart tip,13000,1,5,3
+822,Mithril dart tip,20000,1,12,7
+823,Adamant dart tip,20000,1,36,21
+824,Rune dart tip,11000,1,175,105
+825,Bronze javelin,7000,1,4,2
+826,Iron javelin,7000,1,6,3
+827,Steel javelin,7000,1,24,14
+828,Mithril javelin,7000,1,64,38
+829,Adamant javelin,11000,1,160,96
+830,Rune javelin,11000,1,400,240
+831,Bronze javelin(p),7000,1,4,2
+832,Iron javelin(p),7000,1,6,3
+833,Steel javelin(p),7000,1,24,14
+834,Mithril javelin(p),7000,1,64,38
+835,Adamant javelin(p),11000,1,160,96
+836,Rune javelin(p),7000,1,400,240
+837,Crossbow,125,0,70,42
+839,Longbow,18000,0,80,48
+841,Shortbow,18000,0,50,30
+843,Oak shortbow,18000,0,100,60
+845,Oak longbow,18000,0,160,96
+847,Willow longbow,18000,0,320,192
+849,Willow shortbow,18000,0,200,120
+851,Maple longbow,18000,0,640,384
+853,Maple shortbow,18000,0,400,240
+855,Yew longbow,18000,1,1280,768
+857,Yew shortbow,18000,1,800,480
+859,Magic longbow,18000,1,2560,1536
+861,Magic shortbow,18000,1,1600,960
+863,Iron knife,7000,1,3,1
+864,Bronze knife,7000,1,1,1
+865,Steel knife,7000,1,11,6
+866,Mithril knife,7000,1,27,16
+867,Adamant knife,11000,1,66,39
+868,Rune knife,11000,1,167,100
+869,Black knife,7000,1,19,11
+870,Bronze knife(p),7000,1,1,1
+871,Iron knife(p),7000,1,3,1
+872,Steel knife(p),7000,1,10,6
+873,Mithril knife(p),7000,1,27,16
+874,Black knife(p),7000,1,18,10
+875,Adamant knife(p),11000,1,66,39
+876,Rune knife(p),7000,1,166,99
+877,Bronze bolts,7000,0,0,1
+878,Bronze bolts (p),11000,1,0,1
+879,Opal bolts,11000,1,7,4
+880,Pearl bolts,11000,1,13,7
+881,Barbed bolts,7000,1,200,120
+882,Bronze arrow,7000,0,1,1
+883,Bronze arrow(p),7000,1,1,1
+884,Iron arrow,7000,0,3,1
+885,Iron arrow(p),7000,1,3,1
+886,Steel arrow,7000,0,12,7
+887,Steel arrow(p),7000,1,12,7
+888,Mithril arrow,7000,0,32,19
+889,Mithril arrow(p),7000,1,32,19
+890,Adamant arrow,11000,0,80,48
+891,Adamant arrow(p),11000,1,80,48
+892,Rune arrow,11000,1,400,240
+893,Rune arrow(p),11000,1,400,240
+946,Knife,40,0,6,3
+948,Bear fur,18000,0,10,6
+950,Silk,18000,0,30,18
+952,Spade,40,0,3,1
+954,Rope,250,0,18,10
+958,Grey wolf fur,18000,1,50,30
+960,Plank,13000,0,1,1
+962,Christmas cracker,4,0,1,1
+970,Papyrus,13000,1,10,6
+973,Charcoal,13000,0,45,27
+975,Machete,15,1,40,24
+981,Disk of Returning,50,0,120,72
+983,Brass key,15,0,1,1
+985,Tooth half of key,11000,1,100,60
+987,Loop half of key,11000,1,100,60
+989,Crystal key,11000,1,150,90
+991,Muddy key,11000,0,80,48
+993,Sinister key,11000,1,80,48
+1005,White apron,150,0,2,1
+1007,Red cape,150,0,2,1
+1009,Brass necklace,150,0,30,18
+1011,Blue skirt,150,0,2,1
+1013,Pink skirt,150,0,2,1
+1015,Black skirt,150,0,2,1
+1017,Wizard hat,125,0,2,1
+1019,Black cape,150,0,7,4
+1021,Blue cape,150,0,32,19
+1023,Yellow cape,150,0,32,19
+1025,Right eye patch,150,1,2,1
+1027,Green cape,150,0,32,19
+1029,Purple cape,150,0,32,19
+1031,Orange cape,150,0,32,19
+1033,Zamorak monk bottom,15,0,30,18
+1035,Zamorak monk top,15,0,40,24
+1038,Red partyhat,5,0,1,1
+1040,Yellow partyhat,5,0,1,1
+1042,Blue partyhat,5,0,1,1
+1044,Green partyhat,5,0,1,1
+1046,Purple partyhat,5,0,1,1
+1048,White partyhat,5,0,1,1
+1050,Santa hat,5,0,160,96
+1053,Green halloween mask,5,0,15,9
+1055,Blue halloween mask,5,0,15,9
+1057,Red halloween mask,5,0,15,9
+1059,Leather gloves,125,0,6,3
+1061,Leather boots,125,0,6,3
+1063,Leather vambraces,125,0,18,10
+1065,Green d'hide vambraces,125,0,2500,1500
+1067,Iron platelegs,125,0,280,168
+1069,Steel platelegs,125,0,1000,600
+1071,Mithril platelegs,125,0,2600,1560
+1073,Adamant platelegs,125,0,6400,3840
+1075,Bronze platelegs,125,0,80,48
+1077,Black platelegs,125,0,1920,1152
+1079,Rune platelegs,70,0,64000,38400
+1081,Iron plateskirt,125,0,280,168
+1083,Steel plateskirt,125,0,1000,600
+1085,Mithril plateskirt,125,0,2600,1560
+1087,Bronze plateskirt,125,0,80,48
+1089,Black plateskirt,125,0,1920,1152
+1091,Adamant plateskirt,125,0,6400,3840
+1093,Rune plateskirt,70,0,64000,38400
+1095,Leather chaps,125,0,20,12
+1097,Studded chaps,125,0,750,450
+1099,Green d'hide chaps,125,0,3900,2340
+1101,Iron chainbody,125,0,210,126
+1103,Bronze chainbody,125,0,60,36
+1105,Steel chainbody,125,0,750,450
+1107,Black chainbody,125,0,1440,864
+1109,Mithril chainbody,125,0,1950,1170
+1111,Adamant chainbody,125,0,4800,2880
+1113,Rune chainbody,70,0,50000,30000
+1115,Iron platebody,125,0,560,336
+1117,Bronze platebody,125,0,160,96
+1119,Steel platebody,125,0,2000,1200
+1121,Mithril platebody,125,0,5200,3120
+1123,Adamant platebody,125,0,16640,9984
+1125,Black platebody,125,0,3840,2304
+1127,Rune platebody,70,0,65000,39000
+1129,Leather body,125,0,21,12
+1131,Hardleather body,125,0,170,102
+1133,Studded body,125,0,850,510
+1135,Green d'hide body,125,0,7800,4680
+1137,Iron med helm,125,0,84,50
+1139,Bronze med helm,125,0,24,14
+1141,Steel med helm,125,0,300,180
+1143,Mithril med helm,125,0,780,468
+1145,Adamant med helm,125,0,1920,1152
+1147,Rune med helm,70,0,19200,11520
+1149,Dragon med helm,8,1,100000,60000
+1151,Black med helm,125,0,576,345
+1153,Iron full helm,125,0,154,92
+1155,Bronze full helm,125,0,44,26
+1157,Steel full helm,125,0,550,330
+1159,Mithril full helm,125,0,1430,858
+1161,Adamant full helm,125,0,3520,2112
+1163,Rune full helm,70,0,35200,21120
+1165,Black full helm,125,0,1056,633
+1167,Leather cowl,125,0,24,14
+1169,Coif,125,0,200,120
+1171,Wooden shield,125,0,20,12
+1173,Bronze sq shield,125,0,48,28
+1175,Iron sq shield,125,0,168,100
+1177,Steel sq shield,125,0,600,360
+1179,Black sq shield,125,0,1152,691
+1181,Mithril sq shield,125,0,1560,936
+1183,Adamant sq shield,125,0,3840,2304
+1185,Rune sq shield,70,0,38400,23040
+1187,Dragon sq shield,70,1,500000,300000
+1189,Bronze kiteshield,125,0,68,40
+1191,Iron kiteshield,125,0,238,142
+1193,Steel kiteshield,125,0,850,510
+1195,Black kiteshield,125,0,1632,979
+1197,Mithril kiteshield,125,0,2210,1326
+1199,Adamant kiteshield,125,0,5440,3264
+1201,Rune kiteshield,70,0,54400,32640
+1203,Iron dagger,125,0,35,21
+1205,Bronze dagger,125,0,10,6
+1207,Steel dagger,125,0,125,75
+1209,Mithril dagger,125,0,325,195
+1211,Adamant dagger,125,0,800,480
+1213,Rune dagger,70,0,8000,4800
+1215,Dragon dagger,70,1,30000,18000
+1217,Black dagger,125,0,240,144
+1219,Iron dagger(p),125,1,35,21
+1221,Bronze dagger(p),125,1,10,6
+1223,Steel dagger(p),125,1,125,75
+1225,Mithril dagger(p),125,1,325,195
+1227,Adamant dagger(p),125,1,800,480
+1229,Rune dagger(p),70,1,8000,4800
+1231,Dragon dagger(p),70,1,24000,14400
+1233,Black dagger(p),125,1,240,144
+1237,Bronze spear,125,1,26,15
+1239,Iron spear,125,1,91,54
+1241,Steel spear,125,1,325,195
+1243,Mithril spear,125,1,845,507
+1245,Adamant spear,125,1,2080,1248
+1247,Rune spear,70,1,20800,12480
+1249,Dragon spear,70,1,62400,37440
+1251,Bronze spear(p),125,1,26,15
+1253,Iron spear(p),125,1,91,54
+1255,Steel spear(p),125,1,325,195
+1257,Mithril spear(p),125,1,845,507
+1259,Adamant spear(p),125,1,2080,1248
+1261,Rune spear(p),70,1,20800,12480
+1263,Dragon spear(p),70,1,62400,37440
+1265,Bronze pickaxe,40,0,1,1
+1267,Iron pickaxe,40,0,140,84
+1269,Steel pickaxe,40,0,500,300
+1271,Adamant pickaxe,40,0,3200,1920
+1273,Mithril pickaxe,40,0,1300,780
+1275,Rune pickaxe,40,0,32000,19200
+1277,Bronze shortsword,125,0,26,15
+1279,Iron shortsword,125,0,91,54
+1281,Steel shortsword,125,0,325,195
+1283,Black shortsword,125,0,624,374
+1285,Mithril shortsword,125,0,845,507
+1287,Adamant shortsword,125,0,2080,1248
+1289,Rune shortsword,70,0,20800,12480
+1291,Bronze longsword,125,0,40,24
+1293,Iron longsword,125,0,140,84
+1295,Steel longsword,125,0,500,300
+1297,Black longsword,125,0,960,576
+1299,Mithril longsword,125,0,1300,780
+1301,Adamant longsword,125,0,3200,1920
+1303,Rune longsword,70,0,32000,19200
+1305,Dragon longsword,70,1,100000,60000
+1307,Bronze 2h sword,125,0,80,48
+1309,Iron 2h sword,125,0,280,168
+1311,Steel 2h sword,125,0,1000,600
+1313,Black 2h sword,125,0,1920,1152
+1315,Mithril 2h sword,125,0,2600,1560
+1317,Adamant 2h sword,125,0,6400,3840
+1319,Rune 2h sword,70,0,64000,38400
+1321,Bronze scimitar,125,0,32,19
+1323,Iron scimitar,125,0,112,67
+1325,Steel scimitar,125,0,400,240
+1327,Black scimitar,125,0,768,460
+1329,Mithril scimitar,125,0,1040,624
+1331,Adamant scimitar,125,0,2560,1536
+1333,Rune scimitar,70,0,25600,15360
+1335,Iron warhammer,125,0,173,103
+1337,Bronze warhammer,125,0,47,28
+1339,Steel warhammer,125,0,640,384
+1341,Black warhammer,125,0,980,588
+1343,Mithril warhammer,125,0,1660,996
+1345,Adamant warhammer,125,0,4120,2472
+1347,Rune warhammer,70,0,41500,24900
+1349,Iron axe,40,0,56,33
+1351,Bronze axe,40,0,16,9
+1353,Steel axe,40,0,200,120
+1355,Mithril axe,40,0,520,312
+1357,Adamant axe,40,0,1280,768
+1359,Rune axe,40,0,12800,7680
+1361,Black axe,40,0,384,230
+1363,Iron battleaxe,125,0,182,109
+1365,Steel battleaxe,125,0,650,390
+1367,Black battleaxe,125,0,1248,748
+1369,Mithril battleaxe,125,0,1690,1014
+1371,Adamant battleaxe,125,0,4160,2496
+1373,Rune battleaxe,70,0,41600,24960
+1375,Bronze battleaxe,125,0,52,31
+1377,Dragon battleaxe,70,1,200000,120000
+1379,Staff,125,0,15,9
+1381,Staff of air,125,0,1500,900
+1383,Staff of water,125,0,1500,900
+1385,Staff of earth,125,0,1500,900
+1387,Staff of fire,125,0,1500,900
+1389,Magic staff,125,0,200,120
+1391,Battlestaff,11000,1,7000,4200
+1393,Fire battlestaff,18000,1,15500,9300
+1395,Water battlestaff,18000,1,15500,9300
+1397,Air battlestaff,18000,1,15500,9300
+1399,Earth battlestaff,18000,1,15500,9300
+1401,Mystic fire staff,18000,1,42500,25500
+1403,Mystic water staff,18000,1,42500,25500
+1405,Mystic air staff,18000,1,42500,25500
+1407,Mystic earth staff,18000,1,42500,25500
+1420,Iron mace,125,0,63,37
+1422,Bronze mace,125,0,18,10
+1424,Steel mace,125,0,225,135
+1426,Black mace,125,0,432,259
+1428,Mithril mace,125,0,585,351
+1430,Adamant mace,125,0,1440,864
+1432,Rune mace,70,0,14400,8640
+1434,Dragon mace,70,1,50000,30000
+1436,Rune essence,20000,0,4,2
+1438,Air talisman,11000,0,4,2
+1440,Earth talisman,11000,0,4,2
+1442,Fire talisman,11000,0,4,2
+1444,Water talisman,11000,0,4,2
+1446,Body talisman,11000,0,4,2
+1448,Mind talisman,11000,0,4,2
+1450,Blood talisman,,1,4,2
+1452,Chaos talisman,11000,1,4,2
+1454,Cosmic talisman,11000,1,4,2
+1456,Death talisman,11000,1,4,2
+1462,Nature talisman,11000,1,4,2
+1464,Archery ticket,18000,1,25,15
+1470,Red bead,11000,0,4,2
+1472,Yellow bead,11000,0,4,2
+1474,Black bead,11000,0,4,2
+1476,White bead,11000,0,4,2
+1478,Amulet of accuracy,5,0,100,60
+1511,Logs,15000,0,4,2
+1513,Magic logs,12000,1,320,192
+1515,Yew logs,12000,0,160,96
+1517,Maple logs,15000,0,80,48
+1519,Willow logs,15000,0,40,24
+1521,Oak logs,15000,0,20,12
+1523,Lockpick,250,1,20,12
+1539,Steel nails,13000,0,3,1
+1540,Anti-dragon shield,125,0,20,12
+1550,Garlic,11000,0,3,1
+1552,Seasoned sardine,15,1,10,6
+1573,Doogle leaves,15,1,2,1
+1592,Ring mould,40,0,5,3
+1595,Amulet mould,40,0,5,3
+1597,Necklace mould,40,0,5,3
+1599,Holy mould,40,0,5,3
+1601,Diamond,11000,0,2000,1200
+1603,Ruby,13000,0,1000,600
+1605,Emerald,13000,0,500,300
+1607,Sapphire,13000,0,250,150
+1609,Opal,13000,1,100,60
+1611,Jade,13000,1,150,90
+1613,Red topaz,11000,1,200,120
+1615,Dragonstone,11000,1,10000,6000
+1617,Uncut diamond,10000,0,200,120
+1619,Uncut ruby,10000,0,100,60
+1621,Uncut emerald,10000,0,50,30
+1623,Uncut sapphire,10000,0,25,15
+1625,Uncut opal,10000,1,20,12
+1627,Uncut jade,10000,1,30,18
+1629,Uncut red topaz,10000,1,40,24
+1631,Uncut dragonstone,10000,1,1000,600
+1635,Gold ring,18000,0,350,210
+1637,Sapphire ring,10000,0,900,540
+1639,Emerald ring,10000,0,1275,765
+1641,Ruby ring,10000,0,2025,1215
+1643,Diamond ring,10000,0,3525,2115
+1645,Dragonstone ring,10000,1,17625,10575
+1654,Gold necklace,18000,0,450,270
+1656,Sapphire necklace,18000,0,1050,630
+1658,Emerald necklace,18000,0,1425,855
+1660,Ruby necklace,18000,0,2175,1305
+1662,Diamond necklace,18000,0,3675,2205
+1664,Dragon necklace,10000,1,18375,11025
+1673,Gold amulet (u),18000,0,350,210
+1675,Sapphire amulet (u),10000,0,900,540
+1677,Emerald amulet (u),10000,0,1275,765
+1679,Ruby amulet (u),10000,0,2025,1215
+1681,Diamond amulet (u),10000,0,3525,2115
+1683,Dragonstone amulet (u),10000,1,17625,10575
+1692,Gold amulet,18000,0,350,210
+1694,Sapphire amulet,10000,0,900,540
+1696,Emerald amulet,10000,0,1275,765
+1698,Ruby amulet,10000,0,2025,1215
+1700,Diamond amulet,10000,0,3525,2115
+1702,Dragonstone amulet,10000,1,17625,10575
+1704,Amulet of glory,10000,1,17625,10575
+1712,Amulet of glory(4),10000,1,17625,10575
+1714,Unstrung symbol,10000,0,200,120
+1716,Unblessed symbol,10000,0,200,120
+1718,Holy symbol,125,0,300,180
+1720,Unstrung emblem,10000,1,200,120
+1722,Unpowered symbol,10000,1,200,120
+1724,Unholy symbol,125,1,200,120
+1725,Amulet of strength,125,0,2025,1215
+1727,Amulet of magic,125,0,900,540
+1729,Amulet of defence,125,0,1275,765
+1731,Amulet of power,125,0,3525,2115
+1733,Needle,40,0,1,1
+1734,Thread,18000,0,1,1
+1735,Shears,40,0,1,1
+1737,Wool,13000,0,1,1
+1739,Cowhide,13000,0,2,1
+1741,Leather,13000,0,1,1
+1743,Hard leather,13000,0,1,1
+1745,Green dragon leather,13000,1,50,30
+1747,Black dragonhide,11000,1,150,90
+1749,Red dragonhide,11000,1,145,87
+1751,Blue dragonhide,13000,1,140,84
+1753,Green dragonhide,13000,1,135,81
+1755,Chisel,40,0,1,1
+1757,Brown apron,40,0,2,1
+1759,Ball of wool,13000,0,2,1
+1761,Soft clay,13000,0,2,1
+1763,Red dye,150,0,5,3
+1765,Yellow dye,150,0,5,3
+1767,Blue dye,150,0,5,3
+1769,Orange dye,150,0,5,3
+1771,Green dye,150,0,5,3
+1773,Purple dye,150,0,5,3
+1775,Molten glass,13000,1,3,1
+1777,Bow string,13000,1,10,6
+1779,Flax,13000,1,5,3
+1781,Soda ash,13000,1,2,1
+1783,Bucket of sand,13000,1,2,1
+1785,Glassblowing pipe,40,1,2,1
+1787,Unfired pot,10000,0,1,1
+1789,Unfired pie dish,10000,0,3,1
+1791,Unfired bowl,10000,0,2,1
+1793,Woad leaf,11000,0,1,1
+1794,Bronze wire,15,1,20,12
+1823,Waterskin(4),2000,1,30,18
+1831,Waterskin(0),10000,1,15,9
+1833,Desert shirt,150,1,40,24
+1835,Desert robe,150,1,40,24
+1837,Desert boots,150,1,20,12
+1854,Shantay pass (item),18000,1,5,3
+1859,Raw ugthanki meat,11000,1,2,1
+1861,Ugthanki meat,11000,1,5,3
+1865,Pitta bread,11000,1,10,6
+1869,Chopped tomato,11000,1,3,1
+1871,Chopped onion,11000,1,3,1
+1873,Chopped ugthanki,11000,1,5,3
+1875,Onion & tomato,11000,1,5,3
+1877,Ugthanki & onion,11000,1,7,4
+1879,Ugthanki & tomato,11000,1,7,4
+1881,Kebab mix,11000,1,9,5
+1885,Ugthanki kebab,10000,1,20,12
+1887,Cake tin,40,0,10,6
+1891,Cake,6000,0,50,30
+1897,Chocolate cake,6000,0,70,42
+1905,Asgarnian ale,2000,0,2,1
+1907,Wizard's mind bomb,2000,0,2,1
+1909,Greenman's ale,2000,1,2,1
+1911,Dragon bitter,2000,1,2,1
+1913,Dwarven stout,2000,0,2,1
+1915,Grog,2000,1,3,1
+1917,Beer,2000,0,2,1
+1919,Beer glass,10000,0,2,1
+1921,Bowl of water,13000,0,4,2
+1923,Bowl,13000,0,4,2
+1925,Bucket,13000,0,2,1
+1927,Bucket of milk,13000,0,6,3
+1929,Bucket of water,13000,0,6,3
+1931,Pot,13000,0,1,1
+1933,Pot of flour,13000,0,10,6
+1935,Jug,13000,0,1,1
+1937,Jug of water,13000,0,1,1
+1939,Swamp tar,13000,1,1,1
+1941,Swamp paste,13000,1,30,18
+1942,Potato,13000,0,1,1
+1944,Egg,13000,0,4,2
+1947,Grain,13000,0,2,1
+1949,Chef's hat,150,0,2,1
+1951,Redberries,13000,0,3,1
+1953,Pastry dough,13000,0,1,1
+1955,Cooking apple,13000,0,1,1
+1957,Onion,13000,0,3,1
+1959,Pumpkin,50,0,30,18
+1961,Easter egg,50,0,10,6
+1963,Banana,13000,0,2,1
+1965,Cabbage,6000,0,1,1
+1969,Spinach roll,50,0,1,1
+1971,Kebab,6000,0,3,1
+1973,Chocolate bar,13000,0,10,6
+1975,Chocolate dust,13000,0,2,1
+1978,Cup of tea,2000,1,10,6
+1980,Empty cup,13000,1,2,1
+1982,Tomato,13000,0,4,2
+1985,Cheese,13000,0,4,2
+1987,Grapes,20000,0,1,1
+1989,Half full wine jug,50,0,1,1
+1993,Jug of wine,6000,0,1,1
+2003,Stew,10000,0,20,12
+2007,Spice,11000,1,230,138
+2011,Curry,10000,1,20,12
+2015,Vodka,13000,1,5,3
+2017,Whisky,13000,1,5,3
+2019,Gin,13000,1,5,3
+2021,Brandy,13000,1,5,3
+2023,Cocktail guide,15,1,2,1
+2025,Cocktail shaker,40,1,2,1
+2026,Cocktail glass,13000,1,1,1
+2028,Premade blurb' sp.,2000,1,30,18
+2030,Premade choc s'dy,2000,1,30,18
+2032,Premade dr' dragon,2000,1,30,18
+2034,Premade fr' blast,2000,1,30,18
+2036,Premade p' punch,2000,1,30,18
+2038,Premade sgg,2000,1,30,18
+2040,Premade wiz blz'd,2000,1,30,18
+2048,Pineapple punch,2000,1,30,18
+2054,Wizard blizzard,2000,1,30,18
+2064,Blurberry special,2000,1,30,18
+2074,Choc saturday,2000,1,30,18
+2080,Short green guy,2000,1,30,18
+2084,Fruit blast,2000,1,30,18
+2092,Drunk dragon,2000,1,30,18
+2102,Lemon,13000,1,2,1
+2104,Lemon chunks,13000,1,2,1
+2106,Lemon slices,13000,1,2,1
+2108,Orange,13000,1,2,1
+2110,Orange chunks,13000,1,2,1
+2112,Orange slices,13000,1,2,1
+2114,Pineapple,13000,1,2,1
+2116,Pineapple chunks,13000,1,1,1
+2118,Pineapple ring,13000,1,1,1
+2120,Lime,13000,1,2,1
+2122,Lime chunks,13000,1,1,1
+2124,Lime slices,13000,1,2,1
+2126,Dwellberries,13000,1,4,2
+2128,Equa leaves,13000,1,2,1
+2130,Pot of cream,13000,1,2,1
+2132,Raw beef,13000,0,1,1
+2134,Raw rat meat,13000,0,1,1
+2136,Raw bear meat,13000,0,1,1
+2138,Raw chicken,13000,0,1,1
+2140,Cooked chicken,6000,0,4,2
+2142,Cooked meat,6000,0,4,2
+2150,Swamp toad (item),13000,1,2,1
+2152,Toad's legs,13000,1,2,1
+2162,King worm,13000,1,2,1
+2164,Batta tin,40,1,10,6
+2165,Crunchy tray,40,1,10,6
+2166,Gnomebowl mould,40,1,10,6
+2167,Gianne's cook book,15,1,2,1
+2169,Gnome spice,13000,1,2,1
+2171,Gianne dough,13000,1,2,1
+2185,Chocolate bomb,6000,1,2,1
+2187,Tangled toad's legs,6000,1,2,1
+2191,Worm hole,6000,1,2,1
+2195,Veg ball,6000,1,2,1
+2203,Rock-climbing boots,0,1,1,1
+2205,Worm crunchies,6000,1,2,1
+2209,Chocchip crunchies,6000,1,2,1
+2213,Spicy crunchies,6000,1,2,1
+2217,Toad crunchies,6000,1,2,1
+2219,Premade w'm batta,6000,1,120,72
+2221,Premade t'd batta,6000,1,120,72
+2223,Premade c+t batta,6000,1,120,72
+2225,Premade fr't batta,6000,1,120,72
+2227,Premade veg batta,6000,1,120,72
+2229,Premade choc bomb,6000,1,160,96
+2231,Premade ttl,6000,1,160,96
+2233,Premade worm hole,6000,1,150,90
+2235,Premade veg ball,6000,1,150,90
+2237,Premade w'm crun',6000,1,85,51
+2239,Premade ch' crunch,6000,1,85,51
+2241,Premade s'y crunch,6000,1,85,51
+2243,Premade t'd crunch,6000,1,85,51
+2253,Worm batta,6000,1,1,1
+2255,Toad batta,6000,1,2,1
+2259,Cheese+tom batta,6000,1,2,1
+2277,Fruit batta,6000,1,2,1
+2281,Vegetable batta,6000,1,2,1
+2283,Pizza base,11000,0,4,2
+2289,Plain pizza,10000,0,40,24
+2293,Meat pizza,10000,0,50,30
+2297,Anchovy pizza,10000,0,60,36
+2301,Pineapple pizza,10000,1,100,60
+2307,Bread dough,13000,0,4,2
+2309,Bread,6000,0,12,7
+2313,Pie dish,500,0,3,1
+2315,Pie shell,13000,0,4,2
+2317,Uncooked apple pie,13000,0,16,9
+2319,Uncooked meat pie,13000,0,8,4
+2321,Uncooked berry pie,13000,0,6,3
+2323,Apple pie,10000,0,30,18
+2325,Redberry pie,15,0,12,7
+2327,Meat pie,10000,0,15,9
+2337,Raw oomlie,15,1,10,6
+2341,Wrapped oomlie,15,1,16,9
+2343,Cooked oomlie wrap,15,1,35,21
+2347,Hammer,40,0,1,1
+2349,Bronze bar,10000,0,8,4
+2351,Iron bar,10000,0,28,16
+2353,Steel bar,10000,0,100,60
+2355,Silver bar,10000,0,150,90
+2357,Gold bar,10000,0,300,180
+2359,Mithril bar,10000,0,300,180
+2361,Adamantite bar,10000,0,640,384
+2363,Runite bar,10000,0,5000,3000
+2366,Shield left half,50,1,110000,66000
+2368,Shield right half,50,1,500000,300000
+2370,Steel studs,13000,1,150,90
+2428,Attack potion(4),2000,1,15,9
+2430,Restore potion(4),2000,1,110,66
+2432,Defence potion(4),2000,1,150,90
+2434,Prayer potion(4),2000,1,190,114
+2436,Super attack(4),2000,1,225,135
+2438,Fishing potion(4),2000,1,250,150
+2440,Super strength(4),2000,1,275,165
+2442,Super defence(4),2000,1,330,198
+2444,Ranging potion(4),2000,1,360,216
+2446,Antipoison(4),2000,0,360,216
+2448,Superantipoison(4),2000,1,360,216
+2450,Zamorak brew(4),2000,1,200,120
+2452,Antifire potion(4),2000,1,330,198
+2454,Antifire potion(3),2000,1,264,158
+2456,Antifire potion(2),2000,1,198,118
+2458,Antifire potion(1),2000,1,132,79
+2460,Assorted flowers,150,1,100,60
+2462,Red flowers,150,1,100,60
+2464,Blue flowers,150,1,100,60
+2466,Yellow flowers,150,1,100,60
+2468,Purple flowers,150,1,100,60
+2470,Orange flowers,150,1,100,60
+2472,Mixed flowers,150,1,100,60
+2474,White flowers,150,1,100,60
+2476,Black flowers,150,1,100,60
+2481,Lantadyme,11000,1,68,40
+2483,Lantadyme potion (unf),10000,1,68,40
+2485,Grimy lantadyme,11000,1,23,13
+2487,Blue d'hide vambraces,125,1,3000,1800
+2489,Red d'hide vambraces,70,1,3600,2160
+2491,Black d'hide vambraces,70,1,4320,2592
+2493,Blue d'hide chaps,125,1,4320,2592
+2495,Red d'hide chaps,70,1,5180,3108
+2497,Black d'hide chaps,70,1,6220,3732
+2499,Blue d'hide body,125,1,9360,5616
+2501,Red d'hide body,70,1,11230,6738
+2503,Black d'hide body,70,1,13480,8088
+2505,Blue dragon leather,13000,1,70,42
+2507,Red dragon leather,11000,1,90,54
+2509,Black dragon leather,11000,1,110,66
+2520,Brown toy horsey,150,0,100,60
+2522,White toy horsey,150,0,100,60
+2524,Black toy horsey,150,0,100,60
+2526,Grey toy horsey,150,0,100,60
+2550,Ring of recoil,15000,1,900,540
+2552,Ring of dueling(8),15000,1,1275,765
+2568,Ring of forging,10000,0,2025,1215
+2570,Ring of life,10000,1,3525,2115
+2572,Ring of wealth,10000,1,17625,10575
+2577,Ranger boots,8,1,200,120
+2579,Wizard boots,8,1,200,120
+2581,Robin Hood hat,8,1,450,270
+2583,Black platebody (t),8,0,3840,2304
+2585,Black platelegs (t),8,0,1920,1152
+2587,Black full helm (t),8,0,1056,633
+2589,Black kiteshield (t),8,0,1632,979
+2591,Black platebody (g),8,0,3840,2304
+2593,Black platelegs (g),8,0,1920,1152
+2595,Black full helm (g),8,0,1056,633
+2597,Black kiteshield (g),8,0,1632,979
+2599,Adamant platebody (t),8,0,16640,9984
+2601,Adamant platelegs (t),8,0,6400,3840
+2603,Adamant kiteshield (t),8,0,5440,3264
+2605,Adamant full helm (t),8,0,3520,2112
+2607,Adamant platebody (g),8,0,16640,9984
+2609,Adamant platelegs (g),8,0,6400,3840
+2611,Adamant kiteshield (g),8,0,5440,3264
+2613,Adamant full helm (g),8,0,3520,2112
+2615,Rune platebody (g),8,0,65000,39000
+2617,Rune platelegs (g),8,0,64000,38400
+2619,Rune full helm (g),8,0,35200,21120
+2621,Rune kiteshield (g),8,0,54400,32640
+2623,Rune platebody (t),8,0,65000,39000
+2625,Rune platelegs (t),8,0,64000,38400
+2627,Rune full helm (t),8,0,35200,21120
+2629,Rune kiteshield (t),8,0,54400,32640
+2631,Highwayman mask,4,1,40,24
+2633,Blue beret,4,1,80,48
+2635,Black beret,4,1,80,48
+2637,White beret,4,1,80,48
+2639,Tan cavalier,4,1,200,120
+2641,Dark cavalier,4,1,200,120
+2643,Black cavalier,4,1,200,120
+2645,Red headband,4,1,40,24
+2647,Black headband,4,1,40,24
+2649,Brown headband,4,1,40,24
+2651,Pirate's hat,4,1,180,108
+2653,Zamorak platebody,8,0,65000,39000
+2655,Zamorak platelegs,8,0,64000,38400
+2657,Zamorak full helm,8,0,35200,21120
+2659,Zamorak kiteshield,8,0,54400,32640
+2661,Saradomin platebody,8,0,65000,39000
+2663,Saradomin platelegs,8,0,64000,38400
+2665,Saradomin full helm,8,0,35200,21120
+2667,Saradomin kiteshield,8,0,54400,32640
+2669,Guthix platebody,8,0,65000,39000
+2671,Guthix platelegs,8,0,64000,38400
+2673,Guthix full helm,8,0,35200,21120
+2675,Guthix kiteshield,8,0,54400,32640
+2859,Wolf bones,13000,1,1,1
+2861,Wolfbone arrowtips,7000,1,3,1
+2862,Achey tree logs,13000,1,4,2
+2864,Ogre arrow shaft,7000,1,1,1
+2865,Flighted ogre arrow,7000,1,1,1
+2866,Ogre arrow,7000,1,25,15
+2876,Raw chompy,13000,1,85,51
+2878,Cooked chompy,6000,1,130,78
+2890,Elemental shield,70,1,20,12
+2894,Grey boots,150,0,500,300
+2896,Grey robe top,150,1,500,300
+2898,Grey robe bottoms,150,1,500,300
+2900,Grey hat,150,1,500,300
+2902,Grey gloves,150,0,500,300
+2904,Red boots,150,0,500,300
+2906,Red robe top,150,1,500,300
+2908,Red robe bottoms,150,1,500,300
+2910,Red hat,150,1,500,300
+2912,Red gloves,150,0,500,300
+2914,Yellow boots,150,0,500,300
+2916,Yellow robe top,150,1,500,300
+2918,Yellow robe bottoms,150,1,500,300
+2920,Yellow hat,150,1,500,300
+2922,Yellow gloves,150,0,500,300
+2924,Teal boots,150,0,500,300
+2926,Teal robe top,150,1,500,300
+2928,Teal robe bottoms,150,1,500,300
+2930,Teal hat,150,1,500,300
+2932,Teal gloves,150,0,500,300
+2934,Purple boots,150,0,500,300
+2936,Purple robe top,150,1,500,300
+2938,Purple robe bottoms,150,1,500,300
+2940,Purple hat,150,1,500,300
+2942,Purple gloves,150,0,500,300
+2955,Moonlight mead,2000,1,5,3
+2961,Silver sickle,15,1,175,105
+2970,Mort myre fungus,13000,1,1,1
+2972,Mort myre stem,13000,1,1,1
+2974,Mort myre pear,13000,1,1,1
+2976,Sickle mould,40,1,10,6
+2997,Pirate's hook,4,1,89,53
+2998,Toadflax,13000,1,48,28
+3000,Snapdragon,11000,1,59,35
+3002,Toadflax potion (unf),10000,1,48,28
+3004,Snapdragon potion (unf),10000,1,59,35
+3008,Energy potion(4),2000,0,146,87
+3010,Energy potion(3),2000,0,110,66
+3012,Energy potion(2),2000,0,72,43
+3014,Energy potion(1),2000,0,36,21
+3016,Super energy(4),2000,1,300,180
+3018,Super energy(3),2000,1,230,138
+3020,Super energy(2),2000,1,160,96
+3022,Super energy(1),2000,1,90,54
+3024,Super restore(4),2000,1,300,180
+3026,Super restore(3),2000,1,240,144
+3028,Super restore(2),2000,1,180,108
+3030,Super restore(1),2000,1,120,72
+3032,Agility potion(4),2000,1,200,120
+3034,Agility potion(3),2000,1,150,90
+3036,Agility potion(2),2000,1,100,60
+3038,Agility potion(1),2000,1,50,30
+3040,Magic potion(4),2000,1,300,180
+3042,Magic potion(3),2000,1,250,150
+3044,Magic potion(2),2000,1,200,120
+3046,Magic potion(1),2000,1,150,90
+3049,Grimy toadflax,13000,1,19,11
+3051,Grimy snapdragon,11000,1,21,12
+3053,Lava battlestaff,8,1,17000,10200
+3054,Mystic lava staff,8,1,45000,27000
+3093,Black dart,7000,1,1,1
+3094,Black dart(p),7000,1,18,10
+3095,Bronze claws,125,1,15,9
+3096,Iron claws,125,1,50,30
+3097,Steel claws,125,1,175,105
+3098,Black claws,125,1,360,216
+3099,Mithril claws,125,1,475,285
+3100,Adamant claws,125,1,1200,720
+3101,Rune claws,70,1,12000,7200
+3105,Climbing boots,200,1,12,7
+3107,Spiked boots,15,1,30,18
+3122,Granite shield,70,1,56000,33600
+3123,Shaikahan bones,7500,1,1,1
+3125,Jogre bones,3000,1,1,1
+3138,Potato cactus,11000,1,1,1
+3140,Dragon chainbody,70,1,250000,150000
+3142,Raw karambwan,13000,1,200,120
+3144,Cooked karambwan,10000,1,250,150
+3157,Karambwan vessel,15,1,5,3
+3159,Karambwan vessel (baited),15,1,40,24
+3162,Sliced banana,15,0,2,1
+3183,Monkey bones,3000,0,1,1
+3188,Cleaning cloth,40,1,60,36
+3190,Bronze halberd,125,1,80,48
+3192,Iron halberd,125,1,280,168
+3194,Steel halberd,125,1,1000,600
+3196,Black halberd,125,1,1920,1152
+3198,Mithril halberd,125,1,2600,1560
+3200,Adamant halberd,125,1,6400,3840
+3202,Rune halberd,70,1,64000,38400
+3204,Dragon halberd,70,1,250000,150000
+3211,Limestone,13000,1,10,6
+3216,Barrel,15,1,1,1
+3226,Raw rabbit,13000,1,20,12
+3228,Cooked rabbit,6000,1,4,2
+3239,Bark,13000,1,1,1
+3325,Vampyre dust,11000,1,2,1
+3327,Myre snelm,150,1,300,180
+3329,Blood'n'tar snelm,150,1,300,180
+3331,Ochre snelm,150,1,300,180
+3333,Bruise blue snelm,150,1,300,180
+3335,Broken bark snelm,150,1,300,180
+3337,Pointed myre snelm,150,1,300,180
+3339,Pointed blood'n'tar snelm,150,1,300,180
+3341,Pointed ochre snelm,150,1,300,180
+3343,Pointed bruise blue snelm,150,1,300,180
+3345,Blamish myre shell (round),13000,1,150,90
+3347,Blamish red shell (round),13000,1,150,90
+3349,Blamish ochre shell (round),13000,1,150,90
+3351,Blamish blue shell (round),13000,1,150,90
+3353,Blamish bark shell,13000,1,150,90
+3355,Blamish myre shell (pointed),13000,1,150,90
+3357,Blamish red shell (pointed),13000,1,150,90
+3359,Blamish ochre shell (pointed),13000,1,150,90
+3361,Blamish blue shell (pointed),13000,1,150,90
+3363,Thin snail,13000,1,5,3
+3365,Lean snail,13000,1,10,6
+3367,Fat snail,13000,1,15,9
+3369,Thin snail meat,6000,1,10,6
+3371,Lean snail meat,6000,1,20,12
+3373,Fat snail meat,6000,1,30,18
+3379,Raw slimy eel,13000,1,1,1
+3381,Cooked slimy eel,6000,1,1,1
+3385,Splitbark helm,70,1,10000,6000
+3387,Splitbark body,70,1,45000,27000
+3389,Splitbark legs,70,1,40000,24000
+3391,Splitbark gauntlets,70,1,5000,3000
+3393,Splitbark boots,70,1,5000,3000
+3396,Loar remains,7500,1,1,1
+3398,Phrin remains,7500,1,1,1
+3400,Riyl remains,7500,1,1,1
+3402,Asyn remains,7500,1,1,1
+3404,Fiyr remains,7500,1,1,1
+3406,Unfinished potion,10000,1,11,6
+3408,Serum 207 (4),2000,1,14,8
+3410,Serum 207 (3),2000,1,13,7
+3412,Serum 207 (2),2000,1,13,7
+3414,Serum 207 (1),2000,1,11,6
+3420,Limestone brick,10000,1,20,12
+3422,Olive oil(4),10000,1,22,13
+3424,Olive oil(3),10000,1,20,12
+3426,Olive oil(2),10000,1,17,10
+3428,Olive oil(1),10000,1,14,8
+3430,Sacred oil(4),2000,1,100,60
+3432,Sacred oil(3),2000,1,90,54
+3434,Sacred oil(2),2000,1,75,45
+3436,Sacred oil(1),2000,1,60,36
+3438,Pyre logs,11000,1,8,4
+3440,Oak pyre logs,11000,1,40,24
+3442,Willow pyre logs,11000,1,80,48
+3444,Maple pyre logs,11000,1,160,96
+3446,Yew pyre logs,11000,1,320,192
+3448,Magic pyre logs,11000,1,640,384
+3470,Fine cloth,11000,1,500,300
+3472,Black plateskirt (t),8,0,1920,1152
+3473,Black plateskirt (g),8,0,1920,1152
+3474,Adamant plateskirt (t),8,0,6400,3840
+3475,Adamant plateskirt (g),8,0,6400,3840
+3476,Rune plateskirt (g),8,0,64000,38400
+3477,Rune plateskirt (t),8,0,64000,38400
+3478,Zamorak plateskirt,8,0,64000,38400
+3479,Saradomin plateskirt,8,0,64000,38400
+3480,Guthix plateskirt,8,0,64000,38400
+3481,Gilded platebody,8,0,65000,39000
+3483,Gilded platelegs,8,0,64000,38400
+3485,Gilded plateskirt,8,0,64000,38400
+3486,Gilded full helm,8,0,35200,21120
+3488,Gilded kiteshield,8,0,54400,32640
+3678,Flamtaer hammer,40,1,10000,6000
+3749,Archer helm,70,1,60000,36000
+3751,Berserker helm,70,1,60000,36000
+3753,Warrior helm,70,1,60000,36000
+3755,Farseer helm,70,1,60000,36000
+3759,Fremennik cyan cloak,150,1,250,150
+3761,Fremennik brown cloak,150,1,250,150
+3763,Fremennik blue cloak,150,1,250,150
+3765,Fremennik green cloak,150,1,250,150
+3767,Fremennik brown shirt,150,1,250,150
+3769,Fremennik grey shirt,150,1,250,150
+3771,Fremennik beige shirt,150,1,250,150
+3773,Fremennik red shirt,150,1,250,150
+3775,Fremennik blue shirt,150,1,250,150
+3777,Fremennik red cloak,150,1,250,150
+3779,Fremennik grey cloak,150,1,250,150
+3781,Fremennik yellow cloak,150,1,250,150
+3783,Fremennik teal cloak,150,1,250,150
+3785,Fremennik purple cloak,150,1,250,150
+3787,Fremennik pink cloak,150,1,250,150
+3789,Fremennik black cloak,150,1,250,150
+3791,Fremennik boots,150,1,500,300
+3793,Fremennik robe,150,1,500,300
+3795,Fremennik skirt,150,1,500,300
+3797,Fremennik hat,150,1,500,300
+3799,Fremennik gloves,150,1,500,300
+3801,Keg of beer,2000,1,250,150
+3803,Beer tankard,2000,1,20,12
+3827,Saradomin page 1,5,1,200,120
+3828,Saradomin page 2,5,1,200,120
+3829,Saradomin page 3,5,1,200,120
+3830,Saradomin page 4,5,1,200,120
+3831,Zamorak page 1,5,1,200,120
+3832,Zamorak page 2,5,1,200,120
+3833,Zamorak page 3,5,1,200,120
+3834,Zamorak page 4,5,1,200,120
+3835,Guthix page 1,5,1,200,120
+3836,Guthix page 2,5,1,200,120
+3837,Guthix page 3,5,1,200,120
+3838,Guthix page 4,5,1,200,120
+3853,Games necklace(8),10000,1,1050,630
+4012,Monkey nuts,6000,1,3,1
+4014,Monkey bar,6000,1,50,30
+4016,Banana stew,6000,1,300,180
+4087,Dragon platelegs,70,1,270000,162000
+4089,Mystic hat,125,1,15000,9000
+4091,Mystic robe top,125,1,120000,72000
+4093,Mystic robe bottom,125,1,80000,48000
+4095,Mystic gloves,125,1,10000,6000
+4097,Mystic boots,125,1,10000,6000
+4099,Mystic hat (dark),70,1,15000,9000
+4101,Mystic robe top (dark),70,1,120000,72000
+4103,Mystic robe bottom (dark),70,1,80000,48000
+4105,Mystic gloves (dark),70,1,10000,6000
+4107,Mystic boots (dark),70,1,10000,6000
+4109,Mystic hat (light),70,1,15000,9000
+4111,Mystic robe top (light),70,1,120000,72000
+4113,Mystic robe bottom (light),70,1,80000,48000
+4115,Mystic gloves (light),70,1,10000,6000
+4117,Mystic boots (light),70,1,10000,6000
+4119,Bronze boots,125,1,24,14
+4121,Iron boots,125,1,84,50
+4123,Steel boots,125,1,300,180
+4125,Black boots,125,1,576,345
+4127,Mithril boots,125,1,780,468
+4129,Adamant boots,125,1,1920,1152
+4131,Rune boots,70,1,12500,7500
+4151,Abyssal whip,70,1,120001,72000
+4153,Granite maul,70,1,50000,30000
+4156,Mirror shield,40,1,5000,3000
+4161,Bag of salt,8000,1,10,6
+4162,Rock hammer,40,1,500,300
+4164,Facemask,70,1,200,120
+4166,Earmuffs,70,1,200,120
+4168,Nose peg,70,1,200,120
+4170,Slayer's staff,70,1,21000,12600
+4207,Crystal weapon seed,70,1,1,1
+4298,Ham shirt,15,1,75,45
+4300,Ham robe,15,1,75,45
+4302,Ham hood,15,1,75,45
+4304,Ham cloak,15,1,75,45
+4306,Ham logo,15,1,75,45
+4308,Ham gloves,15,1,75,45
+4310,Ham boots,15,1,75,45
+4315,Team-1 cape,150,0,50,30
+4317,Team-2 cape,150,0,50,30
+4319,Team-3 cape,150,0,50,30
+4321,Team-4 cape,150,0,50,30
+4323,Team-5 cape,150,0,50,30
+4325,Team-6 cape,150,0,50,30
+4327,Team-7 cape,150,0,50,30
+4329,Team-8 cape,150,0,50,30
+4331,Team-9 cape,150,0,50,30
+4333,Team-10 cape,150,0,50,30
+4335,Team-11 cape,150,0,50,30
+4337,Team-12 cape,150,0,50,30
+4339,Team-13 cape,150,0,50,30
+4341,Team-14 cape,150,0,50,30
+4343,Team-15 cape,150,0,50,30
+4345,Team-16 cape,150,0,50,30
+4347,Team-17 cape,150,0,50,30
+4349,Team-18 cape,150,0,50,30
+4351,Team-19 cape,150,0,50,30
+4353,Team-20 cape,150,0,50,30
+4355,Team-21 cape,150,0,50,30
+4357,Team-22 cape,150,0,50,30
+4359,Team-23 cape,150,0,50,30
+4361,Team-24 cape,150,0,50,30
+4363,Team-25 cape,150,0,50,30
+4365,Team-26 cape,150,0,50,30
+4367,Team-27 cape,150,0,50,30
+4369,Team-28 cape,150,0,50,30
+4371,Team-29 cape,150,0,50,30
+4373,Team-30 cape,150,0,50,30
+4375,Team-31 cape,150,0,50,30
+4377,Team-32 cape,150,0,50,30
+4379,Team-33 cape,150,0,50,30
+4381,Team-34 cape,150,0,50,30
+4383,Team-35 cape,150,0,50,30
+4385,Team-36 cape,150,0,50,30
+4387,Team-37 cape,150,0,50,30
+4389,Team-38 cape,150,0,50,30
+4391,Team-39 cape,150,0,50,30
+4393,Team-40 cape,150,0,50,30
+4395,Team-41 cape,150,0,50,30
+4397,Team-42 cape,150,0,50,30
+4399,Team-43 cape,150,0,50,30
+4401,Team-44 cape,150,0,50,30
+4403,Team-45 cape,150,0,50,30
+4405,Team-46 cape,150,0,50,30
+4407,Team-47 cape,150,0,50,30
+4409,Team-48 cape,150,0,50,30
+4411,Team-49 cape,150,0,50,30
+4413,Team-50 cape,150,0,50,30
+4417,Guthix rest(4),2000,1,50,30
+4419,Guthix rest(3),2000,1,50,30
+4421,Guthix rest(2),2000,1,50,30
+4423,Guthix rest(1),2000,1,50,30
+4436,Airtight pot,15,1,10,6
+4438,Unfired pot lid,100,1,10,6
+4440,Pot lid,15,1,15,9
+4456,Bowl of hot water,13000,1,10,6
+4458,Cup of water,13000,1,10,6
+4460,Cup of hot water,13000,1,10,6
+4517,Giant frog legs,6000,1,100,60
+4522,Oil lamp,40,1,28,16
+4525,Empty oil lamp,10000,1,25,15
+4527,Empty candle lantern,10000,1,10,6
+4529,Candle lantern (white),40,1,15,9
+4532,Candle lantern (black),40,1,15,9
+4535,Empty oil lantern,10000,1,120,72
+4537,Oil lantern,40,1,125,75
+4540,Oil lantern frame,10000,1,90,54
+4542,Lantern lens,10000,1,70,42
+4544,Bullseye lantern (unf),10000,1,300,180
+4546,Bullseye lantern (empty),10000,1,400,240
+4548,Bullseye lantern,10000,1,420,252
+4551,Spiny helmet,125,1,650,390
+4580,Black spear,8,1,650,390
+4582,Black spear(p),8,1,750,450
+4585,Dragon plateskirt,70,1,270000,162000
+4587,Dragon scimitar,70,1,100000,60000
+4591,Kharidian headpiece,15,1,1,1
+4593,Fake beard,15,1,1,1
+4595,Karidian disguise,15,1,1,1
+4600,Willow blackjack,125,1,600,360
+4608,Super kebab,15,1,3,1
+4627,Bandit's brew,2000,1,500,300
+4668,Garlic powder,15,1,10,6
+4675,Ancient staff,70,1,100000,60000
+4684,Linen (Icthlarin's Little Helper),15,1,30,18
+4687,Bucket of sap,15,1,30,18
+4689,Pile of salt,15,1,20,12
+4694,Steam rune,18000,1,20,12
+4695,Mist rune,18000,1,20,12
+4696,Dust rune,18000,1,20,12
+4697,Smoke rune,18000,1,20,12
+4698,Mud rune,18000,1,20,12
+4699,Lava rune,18000,1,20,12
+4708,Ahrim's hood,15,1,13000,7800
+4710,Ahrim's staff,15,1,85000,51000
+4712,Ahrim's robetop,15,1,50000,30000
+4714,Ahrim's robeskirt,15,1,47000,28200
+4716,Dharok's helm,15,1,103000,61800
+4718,Dharok's greataxe,15,1,208000,124800
+4720,Dharok's platebody,15,1,280000,168000
+4722,Dharok's platelegs,15,1,275000,165000
+4724,Guthan's helm,15,1,103000,61800
+4726,Guthan's warspear,15,1,100000,60000
+4728,Guthan's platebody,15,1,280000,168000
+4730,Guthan's chainskirt,15,1,275000,165000
+4732,Karil's coif,15,1,13000,7800
+4734,Karil's crossbow,15,1,160000,96000
+4736,Karil's leathertop,15,1,50000,30000
+4738,Karil's leatherskirt,15,1,47000,28200
+4740,Bolt rack,11000,1,50,30
+4745,Torag's helm,15,1,103000,61800
+4747,Torag's hammers,15,1,160000,96000
+4749,Torag's platebody,15,1,280000,168000
+4751,Torag's platelegs,15,1,275000,165000
+4753,Verac's helm,15,1,103000,61800
+4755,Verac's flail,15,1,160000,96000
+4757,Verac's brassard,15,1,280000,168000
+4759,Verac's plateskirt,15,1,275000,165000
+4773,Bronze brutal,11000,1,5,3
+4778,Iron brutal,11000,1,10,6
+4783,Steel brutal,11000,1,20,12
+4788,Black brutal,11000,1,35,21
+4793,Mithril brutal,11000,1,50,30
+4798,Adamant brutal,11000,1,95,57
+4803,Rune brutal,11000,1,450,270
+4812,Zogre bones,3000,1,1,1
+4819,Bronze nails,13000,1,2,1
+4820,Iron nails,13000,1,4,2
+4821,Black nails,13000,1,12,7
+4822,Mithril nails,13000,1,18,10
+4823,Adamantite nails,13000,1,45,27
+4824,Rune nails,13000,1,220,132
+4825,Unstrung comp bow,10000,1,90,54
+4827,Comp ogre bow,70,1,180,108
+4830,Fayrg bones,7500,1,1,1
+4832,Raurg bones,7500,1,1,1
+4834,Ourg bones,7500,1,1,1
+4842,Relicym's balm(4),2000,1,225,135
+4844,Relicym's balm(3),2000,1,200,120
+4846,Relicym's balm(2),2000,1,150,90
+4848,Relicym's balm(1),2000,1,75,45
+4850,Ogre coffin key,3000,1,100,60
+4860,Ahrim's hood 0,15,1,13000,7800
+4866,Ahrim's staff 0,15,1,85000,51000
+4872,Ahrim's robetop 0,15,1,50000,30000
+4878,Ahrim's robeskirt 0,15,1,47000,28200
+4884,Dharok's helm 0,15,1,103000,61800
+4890,Dharok's greataxe 0,15,1,208000,124800
+4896,Dharok's platebody 0,15,1,280000,168000
+4902,Dharok's platelegs 0,15,1,275000,165000
+4908,Guthan's helm 0,15,1,103000,61800
+4914,Guthan's warspear 0,15,1,100000,60000
+4920,Guthan's platebody 0,15,1,280000,168000
+4926,Guthan's chainskirt 0,15,1,275000,165000
+4932,Karil's coif 0,15,1,13000,7800
+4938,Karil's crossbow 0,15,1,160000,96000
+4944,Karil's leathertop 0,15,1,50000,30000
+4950,Karil's leatherskirt 0,15,1,47000,28200
+4956,Torag's helm 0,15,1,103000,61800
+4962,Torag's hammers 0,15,1,160000,96000
+4968,Torag's platebody 0,15,1,280000,168000
+4974,Torag's platelegs 0,15,1,275000,165000
+4980,Verac's helm 0,15,1,103000,61800
+4986,Verac's flail 0,15,1,160000,96000
+4992,Verac's brassard 0,15,1,280000,168000
+4998,Verac's plateskirt 0,15,1,275000,165000
+5001,Raw cave eel,13000,1,15,9
+5003,Cave eel,10000,1,15,9
+5014,Mining helmet,4,1,600,360
+5016,Bone spear,4,1,600,360
+5018,Bone club,4,1,600,360
+5024,Woven top (brown),150,1,500,300
+5026,Woven top (yellow),150,1,625,375
+5028,Woven top (blue),150,1,650,390
+5030,Shirt (brown),150,1,450,270
+5032,Shirt (yellow),150,1,600,360
+5034,Shirt (lilac),150,1,625,375
+5036,Trousers (brown),150,1,550,330
+5038,Trousers (lilac),150,1,700,420
+5040,Trousers (blue),150,1,750,450
+5042,Shorts (brown),150,1,280,168
+5044,Shorts (yellow),150,1,360,216
+5046,Shorts (blue),150,1,390,234
+5048,Skirt (brown),150,1,350,210
+5050,Skirt (lilac),150,1,550,330
+5052,Skirt (blue),150,1,625,375
+5075,Bird nest (empty),11000,1,453,271
+5096,Marigold seed,600,1,2,1
+5097,Rosemary seed,600,1,4,2
+5098,Nasturtium seed,200,1,11,6
+5099,Woad seed,600,1,11,6
+5100,Limpwurt seed,600,1,12,7
+5101,Redberry seed,600,1,4,2
+5102,Cadavaberry seed,600,1,9,5
+5103,Dwellberry seed,600,1,25,15
+5104,Jangerberry seed,200,1,60,36
+5105,Whiteberry seed,200,1,133,79
+5106,Poison ivy seed,200,1,166,99
+5280,Cactus seed,200,1,99,59
+5281,Belladonna seed,200,1,177,106
+5282,Mushroom spore,200,1,86,51
+5283,Apple tree seed,200,1,13,7
+5284,Banana tree seed,200,1,20,12
+5285,Orange tree seed,200,1,31,18
+5286,Curry tree seed,200,1,39,23
+5287,Pineapple seed,200,1,74,44
+5288,Papaya tree seed,200,1,115,69
+5289,Palm tree seed,200,1,254,152
+5290,Calquat tree seed,200,1,340,204
+5291,Guam seed,600,1,1,1
+5292,Marrentill seed,600,1,2,1
+5293,Tarromin seed,600,1,3,1
+5294,Harralander seed,600,1,4,2
+5295,Ranarr seed,200,1,50,30
+5296,Toadflax seed,600,1,10,6
+5297,Irit seed,600,1,5,3
+5298,Avantoe seed,200,1,8,4
+5299,Kwuarm seed,200,1,11,6
+5300,Snapdragon seed,200,1,60,36
+5301,Cadantine seed,200,1,7,4
+5302,Lantadyme seed,200,1,9,5
+5303,Dwarf weed seed,200,1,6,3
+5304,Torstol seed,200,1,70,42
+5305,Barley seed,2000,1,2,1
+5306,Jute seed,2000,1,5,3
+5307,Hammerstone seed,2000,1,2,1
+5308,Asgarnian seed,2000,1,3,1
+5309,Yanillian seed,2000,1,6,3
+5310,Krandorian seed,2000,1,8,4
+5311,Wildblood seed,2000,1,14,8
+5312,Acorn,200,1,6,3
+5313,Willow seed,200,1,16,9
+5314,Maple seed,200,1,48,28
+5315,Yew seed,200,1,143,85
+5316,Magic seed,200,1,422,253
+5318,Potato seed,600,1,2,1
+5319,Onion seed,600,1,3,1
+5320,Sweetcorn seed,600,1,8,4
+5321,Watermelon seed,200,1,56,33
+5322,Tomato seed,600,1,4,2
+5323,Strawberry seed,600,1,18,10
+5324,Cabbage seed,600,1,3,1
+5325,Gardening trowel,40,1,12,7
+5329,Secateurs,40,1,5,3
+5331,Watering can,40,1,8,4
+5341,Rake,40,1,6,3
+5343,Seed dibber,40,1,6,3
+5345,Gardening boots,150,1,25,15
+5350,Empty plant pot,10000,1,1,1
+5352,Unfired plant pot,10000,1,1,1
+5354,Filled plant pot,2000,1,1,1
+5370,Oak sapling,200,1,1,1
+5371,Willow sapling,200,1,1,1
+5372,Maple sapling,200,1,1,1
+5373,Yew sapling,200,1,1,1
+5374,Magic sapling,200,1,1,1
+5376,Basket,10000,1,1,1
+5386,Apples(5),600,1,1,1
+5396,Oranges(5),600,1,1,1
+5406,Strawberries(5),200,1,1,1
+5416,Bananas(5),600,1,1,1
+5418,Empty sack,10000,1,1,1
+5438,Potatoes(10),600,1,1,1
+5458,Onions(10),600,1,1,1
+5478,Cabbages(10),600,1,1,1
+5496,Apple sapling,200,1,1,1
+5497,Banana sapling,200,1,1,1
+5498,Orange sapling,200,1,1,1
+5499,Curry sapling,200,1,1,1
+5500,Pineapple sapling,200,1,1,1
+5501,Papaya sapling,200,1,1,1
+5502,Palm sapling,200,1,1,1
+5503,Calquat sapling,200,1,1,1
+5504,Strawberry,11000,1,17,10
+5516,Elemental talisman,40,1,500,300
+5521,Binding necklace,10000,1,1425,855
+5523,Tiara mould,40,0,100,60
+5525,Tiara,10000,0,100,60
+5527,Air tiara,40,0,100,60
+5529,Mind tiara,40,0,100,60
+5531,Water tiara,40,0,100,60
+5533,Body tiara,40,0,100,60
+5535,Earth tiara,40,0,100,60
+5537,Fire tiara,40,0,100,60
+5539,Cosmic tiara,40,1,100,60
+5541,Nature tiara,40,1,100,60
+5543,Chaos tiara,40,1,100,60
+5547,Death tiara,40,1,100,60
+5549,Blood tiara,,1,500,300
+5574,Initiate sallet,125,1,6000,3600
+5575,Initiate hauberk,125,1,10000,6000
+5576,Initiate cuisse,125,1,8000,4800
+5616,Bronze arrow(p+),7000,1,1,1
+5617,Iron arrow(p+),7000,1,3,1
+5618,Steel arrow(p+),7000,1,12,7
+5619,Mithril arrow(p+),7000,1,32,19
+5620,Adamant arrow(p+),11000,1,80,48
+5621,Rune arrow(p+),11000,1,400,240
+5622,Bronze arrow(p++),7000,1,1,1
+5623,Iron arrow(p++),7000,1,3,1
+5624,Steel arrow(p++),7000,1,12,7
+5625,Mithril arrow(p++),7000,1,32,19
+5626,Adamant arrow(p++),11000,1,80,48
+5627,Rune arrow(p++),11000,1,400,240
+5628,Bronze dart(p+),7000,1,1,1
+5629,Iron dart(p+),7000,1,2,1
+5630,Steel dart(p+),7000,1,10,6
+5631,Black dart(p+),7000,1,18,10
+5632,Mithril dart(p+),7000,1,25,15
+5633,Adamant dart(p+),11000,1,65,39
+5634,Rune dart(p+),11000,1,350,210
+5635,Bronze dart(p++),7000,1,1,1
+5636,Iron dart(p++),7000,1,2,1
+5637,Steel dart(p++),7000,1,10,6
+5638,Black dart(p++),7000,1,18,10
+5639,Mithril dart(p++),7000,1,25,15
+5640,Adamant dart(p++),11000,1,65,39
+5641,Rune dart(p++),11000,1,350,210
+5642,Bronze javelin(p+),7000,1,4,2
+5643,Iron javelin(p+),7000,1,6,3
+5644,Steel javelin(p+),7000,1,24,14
+5645,Mithril javelin(p+),7000,1,64,38
+5646,Adamant javelin(p+),11000,1,160,96
+5647,Rune javelin(p+),11000,1,400,240
+5648,Bronze javelin(p++),7000,1,4,2
+5649,Iron javelin(p++),7000,1,6,3
+5650,Steel javelin(p++),7000,1,24,14
+5651,Mithril javelin(p++),7000,1,64,38
+5652,Adamant javelin(p++),11000,1,160,96
+5653,Rune javelin(p++),11000,1,400,240
+5654,Bronze knife(p+),7000,1,1,1
+5655,Iron knife(p+),7000,1,3,1
+5656,Steel knife(p+),7000,1,10,6
+5657,Mithril knife(p+),7000,1,27,16
+5658,Black knife(p+),7000,1,18,10
+5659,Adamant knife(p+),7000,1,66,39
+5660,Rune knife(p+),7000,1,166,99
+5661,Bronze knife(p++),7000,1,1,1
+5662,Iron knife(p++),7000,1,3,1
+5663,Steel knife(p++),7000,1,10,6
+5664,Mithril knife(p++),7000,1,27,16
+5665,Black knife(p++),7000,1,18,10
+5666,Adamant knife(p++),7000,1,66,39
+5667,Rune knife(p++),7000,1,166,99
+5668,Iron dagger(p+),125,1,35,21
+5670,Bronze dagger(p+),125,1,10,6
+5672,Steel dagger(p+),125,1,125,75
+5674,Mithril dagger(p+),125,1,325,195
+5676,Adamant dagger(p+),125,1,800,480
+5678,Rune dagger(p+),70,1,8000,4800
+5680,Dragon dagger(p+),70,1,24000,14400
+5682,Black dagger(p+),125,1,240,144
+5686,Iron dagger(p++),125,1,35,21
+5688,Bronze dagger(p++),125,1,10,6
+5690,Steel dagger(p++),125,1,125,75
+5692,Mithril dagger(p++),125,1,325,195
+5694,Adamant dagger(p++),125,1,800,480
+5696,Rune dagger(p++),70,1,8000,4800
+5698,Dragon dagger(p++),70,1,24000,14400
+5700,Black dagger(p++),125,1,240,144
+5704,Bronze spear(p+),125,1,26,15
+5706,Iron spear(p+),125,1,91,54
+5708,Steel spear(p+),125,1,325,195
+5710,Mithril spear(p+),125,1,845,507
+5712,Adamant spear(p+),125,1,2080,1248
+5714,Rune spear(p+),70,1,20800,12480
+5716,Dragon spear(p+),70,1,62400,37440
+5718,Bronze spear(p++),125,1,26,15
+5720,Iron spear(p++),125,1,91,54
+5722,Steel spear(p++),125,1,325,195
+5724,Mithril spear(p++),125,1,845,507
+5726,Adamant spear(p++),125,1,2080,1248
+5728,Rune spear(p++),70,1,20800,12480
+5730,Dragon spear(p++),70,1,62400,37440
+5734,Black spear(p+),8,1,750,450
+5736,Black spear(p++),8,1,750,450
+5739,Asgarnian ale(m),2000,1,2,1
+5741,Mature wmb,2000,1,2,1
+5743,Greenman's ale(m),2000,1,2,1
+5745,Dragon bitter(m),2000,1,2,1
+5747,Dwarven stout(m),2000,1,2,1
+5749,Moonlight mead(m),2000,1,5,3
+5751,Axeman's folly,2000,1,2,1
+5753,Axeman's folly(m),2000,1,2,1
+5755,Chef's delight,2000,1,2,1
+5757,Chef's delight(m),2000,1,2,1
+5759,Slayer's respite,2000,1,2,1
+5761,Slayer's respite(m),2000,1,2,1
+5763,Cider,2000,1,2,1
+5765,Mature cider,2000,1,2,1
+5767,Ale yeast,11000,1,1,1
+5769,Calquat keg,10000,1,1,1
+5777,Dwarven stout(4),2000,1,1,1
+5785,Asgarnian ale(4),2000,1,1,1
+5793,Greenmans ale(4),2000,1,1,1
+5801,Mind bomb(4),2000,1,1,1
+5809,Dragon bitter(4),2000,1,1,1
+5817,Moonlight mead(4),2000,1,1,1
+5825,Axeman's folly(4),2000,1,1,1
+5833,Chef's delight(4),2000,1,1,1
+5841,Slayer's respite(4),2000,1,1,1
+5849,Cider(4),2000,1,1,1
+5857,Dwarven stout(m4),2000,1,1,1
+5865,Asgarnian ale(m4),2000,1,1,1
+5873,Greenmans ale(m4),2000,1,1,1
+5881,Mind bomb(m4),2000,1,1,1
+5889,Dragon bitter(m4),2000,1,1,1
+5897,Moonlight mead(m4),2000,1,1,1
+5905,Axeman's folly(m4),2000,1,1,1
+5913,Chef's delight(m4),2000,1,1,1
+5921,Slayer's respite(m4),2000,1,1,1
+5929,Cider(m4),2000,1,1,1
+5931,Jute fibre,13000,1,6,3
+5933,Willow branch,11000,1,2,1
+5935,Coconut milk,11000,1,1,1
+5937,Weapon poison(+),2000,1,288,172
+5940,Weapon poison(++),2000,1,432,259
+5943,Antidote+(4),4000,1,360,216
+5945,Antidote+(3),4000,1,288,172
+5947,Antidote+(2),4000,1,216,129
+5949,Antidote+(1),4000,1,144,86
+5952,Antidote++(4),4000,1,360,216
+5954,Antidote++(3),4000,1,288,172
+5956,Antidote++(2),4000,1,216,129
+5958,Antidote++(1),4000,1,144,86
+5968,Tomatoes(5),600,1,1,1
+5970,Curry leaf,11000,1,19,11
+5972,Papaya fruit,11000,1,64,38
+5974,Coconut,11000,1,87,52
+5980,Calquat fruit,11000,1,54,32
+5982,Watermelon,11000,1,48,28
+5984,Watermelon slice,11000,1,16,9
+5986,Sweetcorn,11000,1,9,5
+5988,Cooked sweetcorn,11000,1,9,5
+5992,Apple mush,11000,1,13,7
+5994,Hammerstone hops,11000,1,4,2
+5996,Asgarnian hops,11000,1,5,3
+5998,Yanillian hops,11000,1,7,4
+6000,Krandorian hops,11000,1,10,6
+6002,Wildblood hops,11000,1,15,9
+6004,Mushroom,11000,1,38,22
+6006,Barley,11000,1,4,2
+6008,Barley malt,11000,1,4,2
+6010,Marigolds,600,1,1,1
+6012,Nasturtiums,600,1,4,2
+6014,Rosemary,600,1,2,1
+6016,Cactus spine,11000,1,1,1
+6018,Poison ivy berries,11000,1,65,39
+6020,Leaves,13000,1,1,1
+6022,Oak leaves,,1,1,1
+6024,Willow leaves,,1,1,1
+6026,Yew leaves,7500,1,1,1
+6028,Maple leaves,,1,1,1
+6030,Magic leaves,,1,1,1
+6032,Compost,2000,1,20,12
+6034,Supercompost,2000,1,85,51
+6036,Plant cure,2000,1,40,24
+6038,Magic string,11000,1,1,1
+6043,Oak roots,11000,1,1,1
+6045,Willow roots,11000,1,1,1
+6047,Maple roots,11000,1,1,1
+6049,Yew roots,11000,1,1,1
+6051,Magic roots,11000,1,1,1
+6055,Weeds,600,1,1,1
+6061,Bronze bolts (p+),11000,1,0,1
+6062,Bronze bolts (p++),11000,1,0,1
+6128,Rock-shell helm,70,1,35200,21120
+6129,Rock-shell plate,70,1,65000,39000
+6130,Rock-shell legs,70,1,64000,38400
+6131,Spined helm,70,1,60000,36000
+6133,Spined body,70,1,7800,4680
+6135,Spined chaps,70,1,3900,2340
+6137,Skeletal helm,70,1,10000,6000
+6139,Skeletal top,70,1,45000,27000
+6141,Skeletal bottoms,70,1,40000,24000
+6143,Spined boots,125,1,650,390
+6145,Rock-shell boots,125,1,650,390
+6147,Skeletal boots,125,1,650,390
+6149,Spined gloves,125,1,650,390
+6151,Rock-shell gloves,125,1,650,390
+6153,Skeletal gloves,125,1,650,390
+6155,Dagannoth hide,11000,1,60,36
+6157,Rock-shell chunk,11000,1,60,36
+6159,Rock-shell shard,11000,1,60,36
+6161,Rock-shell splinter,11000,1,60,36
+6163,Skull piece,11000,1,60,36
+6165,Ribcage piece,11000,1,60,36
+6167,Fibula piece,11000,1,60,36
+6169,Circular hide,11000,1,60,36
+6171,Flattened hide,11000,1,60,36
+6173,Stretched hide,11000,1,60,36
+6211,Teak pyre logs,11000,1,100,60
+6213,Mahogany pyre logs,11000,1,200,120
+6215,Broodoo shield (10) (poison),125,1,3000,1800
+6235,Broodoo shield (poison),125,1,3000,1800
+6237,Broodoo shield (10) (disease),125,1,3000,1800
+6257,Broodoo shield (disease),125,1,3000,1800
+6259,Broodoo shield (10) (combat),125,1,3000,1800
+6279,Broodoo shield (combat),125,1,3000,1800
+6281,Thatch spar light,100,1,10,6
+6283,Thatch spar med,100,1,15,9
+6285,Thatch spar dense,100,1,20,12
+6287,Snake hide,13000,1,35,21
+6289,Snakeskin,13000,1,50,30
+6291,Spider carcass,13000,1,15,9
+6297,Spider on stick,6000,1,50,30
+6299,Spider on shaft,6000,1,40,24
+6305,Skewer stick,13000,1,10,6
+6306,Trading sticks,18000,1,1,1
+6311,Gout tuber,5,1,200,120
+6313,Opal machete,15,1,500,300
+6315,Jade machete,15,1,1000,600
+6317,Red topaz machete,15,1,2000,1200
+6319,Proboscis,100,1,5,3
+6322,Snakeskin body,125,1,1250,750
+6324,Snakeskin chaps,125,1,1175,705
+6326,Snakeskin bandana,125,1,300,180
+6328,Snakeskin boots,125,1,250,150
+6330,Snakeskin vambraces,125,1,434,260
+6332,Mahogany logs,11000,1,50,30
+6333,Teak logs,13000,1,30,18
+6335,Tribal mask (poison),150,1,500,300
+6337,Tribal mask (disease),150,1,500,300
+6339,Tribal mask (combat),150,1,500,300
+6341,Tribal top (brown),150,1,300,180
+6343,Villager robe (brown),150,1,250,150
+6345,Villager hat (brown),150,1,200,120
+6347,Villager armband (brown),150,1,150,90
+6349,Villager sandals (brown),150,1,100,60
+6351,Tribal top (blue),150,1,300,180
+6353,Villager robe (blue),150,1,250,150
+6355,Villager hat (blue),150,1,200,120
+6357,Villager sandals (blue),150,1,100,60
+6359,Villager armband (blue),150,1,150,90
+6361,Tribal top (yellow),150,1,300,180
+6363,Villager robe (yellow),150,1,250,150
+6365,Villager hat (yellow),150,1,200,120
+6367,Villager sandals (yellow),150,1,100,60
+6369,Villager armband (yellow),150,1,150,90
+6371,Tribal top (pink),150,1,300,180
+6373,Villager robe (pink),150,1,250,150
+6375,Villager hat (pink),150,1,200,120
+6377,Villager sandals (pink),150,1,100,60
+6379,Villager armband (pink),150,1,150,90
+6382,Fez,150,1,20,12
+6384,Desert top,150,1,15,9
+6386,Desert robes,150,1,25,15
+6388,Desert top (overcoat),150,1,35,21
+6390,Desert legs,150,1,25,15
+6392,Menaphite purple hat,150,1,35,21
+6394,Menaphite purple top,150,1,20,12
+6396,Menaphite purple robe,150,1,40,24
+6398,Menaphite purple kilt,150,1,20,12
+6400,Menaphite red hat,150,1,35,21
+6402,Menaphite red top,150,1,20,12
+6404,Menaphite red robe,150,1,40,24
+6406,Menaphite red kilt,150,1,20,12
+6408,Oak blackjack(o),125,1,400,240
+6410,Oak blackjack(d),125,1,400,240
+6412,Willow blackjack(o),125,1,800,480
+6414,Willow blackjack(d),125,1,800,480
+6416,Maple blackjack,125,1,1200,720
+6418,Maple blackjack(o),125,1,1600,960
+6420,Maple blackjack(d),125,1,1600,960
+6470,Compost potion(4),50,1,120,72
+6472,Compost potion(3),50,1,90,54
+6474,Compost potion(2),50,1,60,36
+6476,Compost potion(1),50,1,30,18
+6522,Toktz-xil-ul,11000,1,250,150
+6523,Toktz-xil-ak,70,1,40000,24000
+6524,Toktz-ket-xil,70,1,45000,27000
+6525,Toktz-xil-ek,70,1,25000,15000
+6526,Toktz-mej-tal,70,1,35000,21000
+6527,Tzhaar-ket-em,70,1,30000,18000
+6528,Tzhaar-ket-om,70,1,50001,30000
+6562,Mud battlestaff,8,1,17000,10200
+6563,Mystic mud staff,8,1,45000,27000
+6568,Obsidian cape,70,1,60000,36000
+6571,Uncut onyx,11000,1,200000,120000
+6573,Onyx,11000,1,200000,120000
+6575,Onyx ring,10000,1,201000,120600
+6577,Onyx necklace,10000,1,201000,120600
+6579,Onyx amulet (u),10000,1,201000,120600
+6581,Onyx amulet,10000,1,201000,120600
+6583,Ring of stone,70,1,202000,121200
+6585,Amulet of fury,8,1,202000,121200
+6587,White claws,125,1,360,216
+6589,White battleaxe,125,1,1248,748
+6591,White dagger,125,1,240,144
+6593,White dagger(p),125,1,240,144
+6595,White dagger(p+),125,1,240,144
+6597,White dagger(p++),125,1,240,144
+6599,White halberd,125,1,1920,1152
+6601,White mace,125,1,432,259
+6603,White magic staff,125,1,200,120
+6605,White shortsword,125,1,624,374
+6607,White longsword,125,1,960,576
+6609,White 2h sword,125,1,1920,1152
+6611,White scimitar,125,1,768,460
+6613,White warhammer,125,1,980,588
+6615,White chainbody,125,1,1440,864
+6617,White platebody,125,1,3840,2304
+6619,White boots,125,1,576,345
+6621,White med helm,125,1,576,345
+6623,White full helm,125,1,1056,633
+6625,White platelegs,125,1,1920,1152
+6627,White plateskirt,125,1,1920,1152
+6629,White gloves,125,1,6,3
+6631,White sq shield,125,1,1152,691
+6633,White kiteshield,125,1,1632,979
+6667,Empty fishbowl,100,1,1,1
+6681,Ground guam,100,1,2,1
+6685,Saradomin brew(4),2000,1,200,120
+6687,Saradomin brew(3),2000,1,175,105
+6689,Saradomin brew(2),2000,1,150,90
+6691,Saradomin brew(1),2000,1,125,75
+6693,Crushed nest,11000,1,200,120
+6697,Pat of butter,11000,1,4,2
+6701,Baked potato,13000,1,4,2
+6703,Potato with butter,13000,1,8,4
+6705,Potato with cheese,13000,1,8,4
+6724,Seercull,8,1,8000,4800
+6729,Dagannoth bones,7500,1,150,90
+6731,Seers ring,8,1,10000,6000
+6733,Archers ring,8,1,10000,6000
+6735,Warrior ring,8,1,10000,6000
+6737,Berserker ring,8,1,10000,6000
+6739,Dragon axe,40,1,55000,33000
+6750,Black desert shirt,15,1,40,24
+6752,Black desert robe,15,1,30,18
+6760,Guthix mjolnir,8,1,625,375
+6762,Saradomin mjolnir,8,1,625,375
+6764,Zamorak mjolnir,8,1,625,375
+6794,Choc-ice,6000,1,30,18
+6809,Granite legs,70,1,66000,39600
+6812,Wyvern bones,7500,1,160,96
+6814,Fur,18000,0,10,6
+6889,Mage's book,15,1,500,300
+6891,Arena book,15,1,1,1
+6908,Beginner wand,125,1,1200,720
+6910,Apprentice wand,125,1,1500,900
+6912,Teacher wand,70,1,2000,1200
+6914,Master wand,70,1,100001,60000
+6916,Infinity top,125,1,140000,84000
+6918,Infinity hat,125,1,17000,10200
+6920,Infinity boots,125,1,12000,7200
+6922,Infinity gloves,125,1,12000,7200
+6924,Infinity bottoms,125,1,90000,54000
+6959,Pink cape,150,1,1,1
+6962,Triangle sandwich,6000,0,25,15
+6971,Sandstone (1kg),100,1,1,1
+6973,Sandstone (2kg),100,1,1,1
+6975,Sandstone (5kg),100,1,1,1
+6977,Sandstone (10kg),100,1,1,1
+6979,Granite (500g),100,1,1,1
+6981,Granite (2kg),100,1,1,1
+6983,Granite (5kg),100,1,1,1
+7051,Unlit bug lantern,40,1,130,78
+7054,Chilli potato,13000,1,13,7
+7056,Egg potato,13000,1,12,7
+7058,Mushroom potato,13000,1,45,27
+7060,Tuna potato,13000,1,113,67
+7062,Chilli con carne,13000,1,13,7
+7064,Egg and tomato,13000,1,12,7
+7066,Mushroom & onion,13000,1,45,27
+7068,Tuna and corn,13000,1,113,67
+7070,Minced meat,13000,1,8,4
+7072,Spicy sauce,13000,1,9,5
+7074,Chopped garlic,13000,1,7,4
+7076,Uncooked egg,13000,1,8,4
+7078,Scrambled egg,13000,1,8,4
+7080,Sliced mushrooms,13000,1,42,25
+7082,Fried mushrooms,13000,1,42,25
+7084,Fried onions,13000,1,7,4
+7086,Chopped tuna,13000,1,104,62
+7088,Sweetcorn (bowl),13000,1,13,7
+7110,Stripy pirate shirt (beige),150,1,300,180
+7112,Pirate bandana (white),150,1,100,60
+7114,Pirate boots,150,1,350,210
+7116,Pirate leggings (beige),150,1,350,210
+7122,Stripy pirate shirt (red),150,1,300,180
+7124,Pirate bandana (red),150,1,100,60
+7126,Pirate leggings (red),150,1,350,210
+7128,Stripy pirate shirt (blue),150,1,300,180
+7130,Pirate bandana (blue),150,1,100,60
+7132,Pirate leggings (blue),150,1,350,210
+7134,Stripy pirate shirt (brown),150,1,300,180
+7136,Pirate bandana (brown),150,1,100,60
+7138,Pirate leggings (brown),150,1,350,210
+7158,Dragon 2h sword,8,1,220000,132000
+7159,Insulated boots,70,1,200,120
+7162,Pie recipe book,15,1,5,3
+7168,Raw mud pie,13000,1,27,16
+7170,Mud pie,11000,1,54,32
+7176,Raw garden pie,13000,1,12,7
+7178,Garden pie,10000,1,24,14
+7186,Raw fish pie,13000,1,50,30
+7188,Fish pie,10000,1,100,60
+7196,Raw admiral pie,13000,1,155,93
+7198,Admiral pie,10000,1,310,186
+7206,Raw wild pie,13000,1,91,54
+7208,Wild pie,10000,1,182,109
+7216,Raw summer pie,13000,1,70,42
+7218,Summer pie,10000,1,140,84
+7223,Roast rabbit,6000,1,20,12
+7225,Iron spit,11000,1,64,38
+7228,Cooked chompy (roasted),100,1,85,51
+7319,Red boater,4,1,225,135
+7321,Orange boater,4,1,225,135
+7323,Green boater,4,1,225,135
+7325,Blue boater,4,1,225,135
+7327,Black boater,4,1,225,135
+7329,Red firelighter,250,1,15,9
+7330,Green firelighter,250,1,15,9
+7331,Blue firelighter,250,1,15,9
+7332,Black shield (h1),70,0,1632,979
+7334,Adamant shield (h1),70,0,5440,3264
+7336,Rune shield (h1),70,0,54400,32640
+7338,Black shield (h2),70,0,1632,979
+7340,Adamant shield (h2),70,0,5440,3264
+7342,Rune shield (h2),70,0,54400,32640
+7344,Black shield (h3),70,0,1632,979
+7346,Adamant shield (h3),70,0,5440,3264
+7348,Rune shield (h3),70,0,54400,32640
+7350,Black shield (h4),70,0,1632,979
+7352,Adamant shield (h4),70,0,5440,3264
+7354,Rune shield (h4),70,0,54400,32640
+7356,Black shield (h5),70,0,1632,979
+7358,Adamant shield (h5),70,0,5440,3264
+7360,Rune shield (h5),70,0,54400,32640
+7362,Studded body (g),8,0,850,510
+7364,Studded body (t),8,0,850,510
+7366,Studded chaps (g),8,0,750,450
+7368,Studded chaps (t),8,0,750,450
+7370,Green d'hide body (g),8,0,7800,4680
+7372,Green d'hide body (t),8,0,7800,4680
+7374,Blue d'hide body (g),8,1,9360,5616
+7376,Blue d'hide body (t),8,1,9360,5616
+7378,Green d'hide chaps (g),8,0,3900,2340
+7380,Green d'hide chaps (t),8,0,3900,2340
+7382,Blue d'hide chaps (g),8,1,4320,2592
+7384,Blue d'hide chaps (t),8,1,4320,2592
+7386,Blue skirt (g),4,0,2,1
+7388,Blue skirt (t),4,0,2,1
+7390,Blue wizard robe (g),4,0,15,9
+7392,Blue wizard robe (t),4,0,15,9
+7394,Blue wizard hat (g),4,0,2,1
+7396,Blue wizard hat (t),4,0,2,1
+7398,Enchanted robe,8,1,80000,48000
+7399,Enchanted top,8,1,120000,72000
+7400,Enchanted hat,8,1,15000,9000
+7416,Mole claw,50,1,600,360
+7418,Mole skin,50,1,400,240
+7433,Wooden spoon,50,1,35,21
+7435,Egg whisk,50,1,50,30
+7437,Spork,50,1,325,195
+7439,Spatula,50,1,1920,1152
+7441,Frying pan,50,1,1660,996
+7443,Skewer,50,1,3200,1920
+7445,Rolling pin,50,1,14400,8640
+7447,Kitchen knife,50,1,8000,4800
+7449,Meat tenderiser,50,1,41500,24900
+7451,Cleaver,50,1,25600,15360
+7466,Cornflour,15,0,1,1
+7468,Pot of cornflour,15,1,10,6
+7521,Cooked giant crab meat,6000,1,50,30
+7566,Raw jubbly,11000,1,100,60
+7568,Cooked jubbly,10000,1,150,90
+7650,Silver dust,13000,1,200,120
+7660,Guthix balance(4),2000,1,200,120
+7662,Guthix balance(3),2000,1,200,120
+7664,Guthix balance(2),2000,1,200,120
+7666,Guthix balance(1),2000,1,200,120
+7668,Gadderhammer,8,1,3000,1800
+7759,Toy soldier,150,1,10,6
+7761,Toy soldier (wound),150,1,10,6
+7763,Toy doll,150,1,10,6
+7765,Toy doll (wound),150,1,10,6
+7767,Toy mouse,150,1,10,6
+7769,Toy mouse (wound),150,1,10,6
+7771,Toy cat,150,1,10,6
+7801,Snake hide (swamp),11000,1,35,21
+7919,Bottle of wine,10000,1,500,300
+7936,Pure essence,30000,0,4,2
+7939,Tortoise shell,7500,1,1000,600
+7944,Raw monkfish,13000,1,230,138
+7946,Monkfish,13000,1,230,138
+8007,Varrock teleport (tablet),15000,1,1,1
+8008,Lumbridge teleport (tablet),10000,1,1,1
+8009,Falador teleport (tablet),15000,1,1,1
+8010,Camelot teleport (tablet),15000,1,1,1
+8011,Ardougne teleport (tablet),10000,1,1,1
+8012,Watchtower teleport (tablet),10000,1,1,1
+8013,Teleport to house (tablet),15000,1,1,1
+8014,Bones to bananas (tablet),10000,1,1,1
+8015,Bones to peaches (tablet),10000,1,1,1
+8016,Enchant sapphire or opal,10000,1,1,1
+8017,Enchant emerald or jade,10000,1,1,1
+8018,Enchant ruby or topaz,10000,1,1,1
+8019,Enchant diamond,10000,1,1,1
+8020,Enchant dragonstone,10000,1,1,1
+8021,Enchant onyx,10000,1,1,1
+8417,Bagged dead tree,10000,1,1000,600
+8419,Bagged nice tree,10000,1,2000,1200
+8421,Bagged oak tree,10000,1,5000,3000
+8423,Bagged willow tree,10000,1,10000,6000
+8425,Bagged maple tree,10000,1,15000,9000
+8427,Bagged yew tree,10000,1,20000,12000
+8429,Bagged magic tree,10000,1,50000,30000
+8431,Bagged plant 1,10000,1,1000,600
+8433,Bagged plant 2,10000,1,5000,3000
+8435,Bagged plant 3,10000,1,10000,6000
+8437,Thorny hedge (bagged),10000,1,5000,3000
+8439,Nice hedge (bagged),10000,1,10000,6000
+8441,Small box hedge (bagged),10000,1,15000,9000
+8443,Topiary hedge (bagged),10000,1,20000,12000
+8445,Fancy hedge (bagged),10000,1,25000,15000
+8447,Tall fancy hedge (bagged),10000,1,50000,30000
+8449,Tall box hedge (bagged),10000,1,100000,60000
+8451,Bagged flower,10000,1,5000,3000
+8453,Bagged daffodils,10000,1,10000,6000
+8455,Bagged bluebells,10000,1,15000,9000
+8457,Bagged sunflower,10000,1,5000,3000
+8459,Bagged marigolds,10000,1,10000,6000
+8461,Bagged roses,10000,1,15000,9000
+8496,Crude chair (flatpack),500,1,10,6
+8498,Wooden chair (flatpack),500,1,10,6
+8500,Rocking chair (flatpack),500,1,10,6
+8502,Oak chair (flatpack),500,1,10,6
+8504,Oak armchair (flatpack),500,1,10,6
+8506,Teak armchair (flatpack),500,1,10,6
+8508,Mahogany armchair (flatpack),500,1,10,6
+8510,Bookcase (flatpack),500,1,10,6
+8512,Oak bookcase (flatpack),500,1,10,6
+8514,Mahogany bookcase (flatpack),500,1,10,6
+8516,Beer barrel (flatpack),500,1,10,6
+8518,Cider barrel (flatpack),500,1,10,6
+8520,Asgarnian ale (flatpack),500,1,10,6
+8522,Greenman's ale (flatpack),500,1,10,6
+8524,Dragon bitter (flatpack),500,1,10,6
+8526,Chef's delight (flatpack),500,1,10,6
+8528,Kitchen table (flatpack),500,1,10,6
+8530,Oak kitchen table (flatpack),500,1,10,6
+8532,Teak kitchen table (flatpack),500,1,10,6
+8548,Wood dining table (flatpack),500,1,10,6
+8550,Oak dining table (flatpack),500,1,10,6
+8552,Carved oak table (flatpack),500,1,10,6
+8554,Teak table (flatpack),500,1,10,6
+8556,Carved teak table (flatpack),500,1,10,6
+8558,Mahogany table (flatpack),500,1,10,6
+8560,Opulent table (flatpack),500,1,10,6
+8562,Wooden bench (flatpack),500,1,10,6
+8564,Oak bench (flatpack),500,1,10,6
+8566,Carved oak bench (flatpack),500,1,10,6
+8568,Teak dining bench (flatpack),500,1,10,6
+8570,Carved teak bench (flatpack),500,1,10,6
+8572,Mahogany bench (flatpack),500,1,10,6
+8574,Gilded bench (flatpack),500,1,10,6
+8576,Wooden bed (flatpack),500,1,10,6
+8578,Oak bed (flatpack),500,1,10,6
+8580,Large oak bed (flatpack),500,1,10,6
+8582,Teak bed (flatpack),500,1,10,6
+8584,Large teak bed (flatpack),500,1,10,6
+8586,Four-poster bed (flatpack),500,1,10,6
+8588,Gilded four-poster (flatpack),500,1,10,6
+8590,Oak clock (flatpack),500,1,10,6
+8592,Teak clock (flatpack),500,1,10,6
+8594,Gilded clock (flatpack),500,1,10,6
+8596,Shaving stand (flatpack),500,1,10,6
+8598,Oak shaving stand (flatpack),500,1,10,6
+8600,Oak dresser (flatpack),500,1,10,6
+8602,Teak dresser (flatpack),500,1,10,6
+8604,Fancy teak dresser (flatpack),500,1,10,6
+8606,Mahogany dresser (flatpack),500,1,10,6
+8608,Gilded dresser (flatpack),500,1,10,6
+8610,Shoe box (flatpack),500,1,10,6
+8612,Oak drawers (flatpack),500,1,10,6
+8614,Oak wardrobe (flatpack),500,1,10,6
+8616,Teak drawers (flatpack),500,1,10,6
+8618,Teak wardrobe (flatpack),500,1,10,6
+8620,Mahogany wardrobe (flatpack),500,1,10,6
+8622,Gilded wardrobe (flatpack),500,1,10,6
+8624,Crystal ball (flatpack),500,1,10,6
+8626,Elemental sphere (flatpack),500,1,10,6
+8628,Crystal of power (flatpack),500,1,10,6
+8778,Oak plank,13000,1,250,150
+8780,Teak plank,13000,1,500,300
+8782,Mahogany plank,13000,1,1500,900
+8784,Gold leaf,11000,1,100000,60000
+8786,Marble block,11000,1,250000,150000
+8788,Magic stone,11000,1,750000,450000
+8790,Bolt of cloth,13000,1,500,300
+8792,Clockwork,11000,1,500,300
+8794,Saw,40,1,10,6
+8837,Timber beam,13000,1,1,1
+8872,Bone dagger,70,1,2000,1200
+8874,Bone dagger (p),70,1,2000,1200
+8876,Bone dagger (p+),70,1,2000,1200
+8878,Bone dagger (p++),70,1,2000,1200
+8880,Dorgeshuun crossbow,70,1,2000,1200
+8882,Bone bolts,11000,1,3,1
+8901,Black mask (10),70,1,3000,1800
+8921,Black mask,70,1,3000,1800
+8924,Bandana eyepatch (white),150,1,100,60
+8925,Bandana eyepatch (red),150,1,100,60
+8926,Bandana eyepatch (blue),150,1,100,60
+8927,Bandana eyepatch (brown),150,1,100,60
+8928,Hat eyepatch,150,1,100,60
+8940,Rum (red),,1,200,120
+8941,Rum (blue),,1,200,120
+9003,Security book,15,0,2,1
+9004,Stronghold notes,15,0,2,1
+9026,Ivory comb,13000,1,10,6
+9028,Golden scarab,13000,1,30,18
+9030,Stone scarab,13000,1,20,12
+9032,Pottery scarab,13000,1,10,6
+9034,Golden statuette,13000,1,30,18
+9036,Pottery statuette,13000,1,10,6
+9038,Stone statuette,13000,1,20,12
+9040,Gold seal,13000,1,30,18
+9042,Stone seal,13000,1,20,12
+9052,Locust meat,6000,1,1,1
+9075,Astral rune,25000,1,50,30
+9140,Iron bolts,7000,1,2,1
+9141,Steel bolts,7000,1,8,4
+9142,Mithril bolts,7000,1,20,12
+9143,Adamant bolts,11000,1,58,34
+9144,Runite bolts,11000,1,300,180
+9145,Silver bolts,11000,1,5,3
+9174,Bronze crossbow,125,1,73,43
+9177,Iron crossbow,125,1,157,94
+9179,Steel crossbow,125,1,360,216
+9181,Mithril crossbow,125,1,783,469
+9183,Adamant crossbow,70,1,1767,1060
+9185,Rune crossbow,70,1,16200,9720
+9187,Jade bolt tips,11000,1,10,6
+9188,Topaz bolt tips,11000,1,13,7
+9189,Sapphire bolt tips,11000,1,17,10
+9190,Emerald bolt tips,11000,1,33,19
+9191,Ruby bolt tips,11000,1,67,40
+9192,Diamond bolt tips,11000,1,133,79
+9193,Dragonstone bolt tips,11000,1,667,400
+9194,Onyx bolt tips,11000,1,1000,600
+9236,Opal bolts (e),11000,1,7,4
+9238,Pearl bolts (e),11000,1,15,9
+9239,Topaz bolts (e),11000,1,24,14
+9240,Sapphire bolts (e),11000,1,40,24
+9241,Emerald bolts (e),11000,1,59,35
+9242,Ruby bolts (e),11000,1,138,82
+9243,Diamond bolts (e),11000,1,211,126
+9244,Dragonstone bolts (e),11000,1,1063,637
+9245,Onyx bolts (e),11000,1,15000,9000
+9287,Iron bolts (p),11000,1,2,1
+9288,Steel bolts (p),11000,1,8,4
+9289,Mithril bolts (p),11000,1,20,12
+9290,Adamant bolts (p),11000,1,58,34
+9291,Runite bolts (p),11000,1,300,180
+9292,Silver bolts (p),11000,1,5,3
+9294,Iron bolts (p+),11000,1,2,1
+9295,Steel bolts (p+),11000,1,8,4
+9296,Mithril bolts (p+),11000,1,20,12
+9297,Adamant bolts (p+),11000,1,58,34
+9298,Runite bolts (p+),11000,1,300,180
+9299,Silver bolts (p+),11000,1,5,3
+9301,Iron bolts (p++),11000,1,2,1
+9302,Steel bolts (p++),11000,1,8,4
+9303,Mithril bolts (p++),11000,1,20,12
+9304,Adamant bolts (p++),11000,1,58,34
+9305,Runite bolts (p++),11000,1,300,180
+9306,Silver bolts (p++),11000,1,5,3
+9336,Topaz bolts,11000,1,22,13
+9337,Sapphire bolts,11000,1,37,22
+9338,Emerald bolts,11000,1,53,31
+9339,Ruby bolts,11000,1,125,75
+9340,Diamond bolts,11000,1,192,115
+9341,Dragonstone bolts,11000,1,967,580
+9342,Onyx bolts,11000,1,13633,8179
+9375,Bronze bolts (unf),13000,1,1,1
+9377,Iron bolts (unf),13000,1,1,1
+9378,Steel bolts (unf),13000,1,1,1
+9379,Mithril bolts (unf),13000,1,1,1
+9380,Adamant bolts(unf),13000,1,1,1
+9381,Runite bolts (unf),13000,1,1,1
+9382,Silver bolts (unf),13000,1,1,1
+9416,Mith grapple tip,11000,1,30,18
+9418,Mith grapple (unf),11000,1,48,28
+9419,Mith grapple,11000,1,1,1
+9420,Bronze limbs,10000,1,20,12
+9423,Iron limbs,10000,1,70,42
+9425,Steel limbs,10000,1,250,150
+9427,Mithril limbs,10000,1,650,390
+9429,Adamantite limbs,10000,1,1600,960
+9431,Runite limbs,10000,1,16000,9600
+9434,Bolt mould,40,1,25,15
+9436,Sinew,13000,1,2,1
+9438,Crossbow string,11000,1,1,1
+9440,Wooden stock,10000,1,20,12
+9442,Oak stock,10000,1,27,16
+9444,Willow stock,10000,1,53,31
+9446,Teak stock,10000,1,77,46
+9448,Maple stock,10000,1,100,60
+9450,Mahogany stock,10000,1,133,79
+9452,Yew stock,10000,1,167,100
+9454,Bronze crossbow (u),10000,1,40,24
+9457,Iron crossbow (u),10000,1,123,73
+9459,Steel crossbow (u),10000,1,327,196
+9461,Mithril crossbow (u),10000,1,750,450
+9463,Adamant crossbow (u),10000,1,1733,1039
+9465,Runite crossbow (u),10000,1,16167,9700
+9469,Grand seed pod,15,1,250,150
+9470,Gnome scarf,4,1,1000,600
+9472,Gnome goggles,4,1,1000,600
+9475,Mint cake,10000,1,250,150
+9629,Tyras helm,150,1,550,330
+9634,Vyrewatch top,150,1,500,300
+9636,Vyrewatch legs,150,1,500,300
+9638,Vyrewatch shoes,150,1,500,300
+9640,Citizen top,150,1,5,3
+9642,Citizen trousers,150,1,5,3
+9644,Citizen shoes,150,1,5,3
+9666,Proselyte harness m,70,1,25000,15000
+9668,Initiate harness m,70,1,20000,12000
+9670,Proselyte harness f,70,1,25000,15000
+9672,Proselyte sallet,70,1,8000,4800
+9674,Proselyte hauberk,70,1,12000,7200
+9676,Proselyte cuisse,70,1,10000,6000
+9678,Proselyte tasset,70,1,10000,6000
+9729,Elemental helmet,70,1,20,12
+9731,Mind shield,70,1,3000,1800
+9733,Mind helmet,70,1,3000,1800
+9735,Goat horn,13000,1,12,7
+9736,Goat horn dust,13000,1,12,7
+9739,Combat potion(4),2000,1,215,129
+9741,Combat potion(3),2000,1,160,96
+9743,Combat potion(2),2000,1,105,63
+9745,Combat potion(1),2000,1,52,31
+9843,Oak cape rack (flatpack),500,1,10,6
+9844,Teak cape rack (flatpack),500,1,10,6
+9845,Mahogany cape rack (flatpack),500,1,10,6
+9846,Gilded cape rack (flatpack),500,1,10,6
+9847,Marble cape rack (flatpack),500,1,10,6
+9848,Magic cape rack (flatpack),500,1,10,6
+9849,Oak toy box (flatpack),500,1,10,6
+9850,Teak toy box (flatpack),500,1,10,6
+9851,Mahogany toy box (flatpack),500,1,10,6
+9852,Oak magic wardrobe (flatpack),500,1,10,6
+9853,Carved oak magic wardrobe (flatpack),500,1,10,6
+9854,Teak magic wardrobe (flatpack),500,1,10,6
+9855,Carved teak magic wardrobe (flatpack),500,1,10,6
+9856,Mahogany magic wardrobe (flatpack),500,1,10,6
+9857,Gilded magic wardrobe (flatpack),500,1,10,6
+9858,Marble magic wardrobe (flatpack),500,1,10,6
+9859,Oak armour case (flatpack),500,1,10,6
+9860,Teak armour case (flatpack),500,1,10,6
+9861,Mahogany armour case (flatpack),500,1,10,6
+9862,Oak treasure chest (flatpack),500,1,10,6
+9863,Teak treasure chest (flatpack),500,1,10,6
+9864,M. treasure chest (flatpack),500,1,10,6
+9865,Oak fancy dress box (flatpack),500,1,10,6
+9866,Teak fancy dress box (flatpack),500,1,10,6
+9867,Mahogany fancy dress box (flatpack),500,1,10,6
+9978,Raw bird meat,11000,1,17,10
+9980,Roast bird meat,6000,1,17,10
+9986,Raw beast meat,11000,1,25,15
+9988,Roast beast meat,6000,1,25,15
+9994,Spicy tomato,8000,1,3,1
+9996,Spicy minced meat,8000,1,8,4
+9998,Hunter potion(4),2000,1,15,9
+10000,Hunter potion(3),2000,1,12,7
+10002,Hunter potion(2),2000,1,9,5
+10004,Hunter potion(1),2000,1,6,3
+10006,Bird snare,250,1,5,3
+10008,Box trap,250,1,32,19
+10010,Insect net,125,1,20,12
+10012,Butterfly jar,13000,1,1,1
+10014,Black warlock (item),125,1,70,42
+10016,Snowy knight (item),125,1,50,30
+10018,Sapphire glacialis (item),125,1,30,18
+10020,Ruby harvest (item),125,1,18,10
+10025,Magic box,250,1,600,360
+10029,Teasing stick,40,1,50,30
+10031,Rabbit snare,250,1,15,9
+10033,Chinchompa,7000,1,140,84
+10034,Red chinchompa,7000,1,160,96
+10035,Kyatt legs,150,1,200,120
+10037,Kyatt top,150,1,200,120
+10039,Kyatt hat,150,1,1000,600
+10041,Larupia legs,150,1,100,60
+10043,Larupia top,150,1,100,60
+10045,Larupia hat,150,1,500,300
+10047,Graahk legs,150,1,150,90
+10049,Graahk top,150,1,150,90
+10051,Graahk headdress,150,1,750,450
+10053,Wood camo top,,1,20,12
+10055,Wood camo legs,,1,20,12
+10057,Jungle camo top,,1,20,12
+10059,Jungle camo legs,,1,20,12
+10061,Desert camo top,,1,20,12
+10063,Desert camo legs,,1,20,12
+10065,Polar camo top,,1,20,12
+10067,Polar camo legs,,1,20,12
+10069,Spotted cape,125,1,400,240
+10071,Spottier cape,125,1,800,480
+10075,Gloves of silence,8000,1,600,360
+10077,Spiky vambraces,125,1,160,96
+10079,Green spiky vambraces,125,1,2500,1500
+10081,Blue spiky vambraces,125,1,3000,1800
+10083,Red spiky vambraces,125,1,3600,2160
+10085,Black spiky vambraces,125,1,4320,2592
+10087,Stripy feather,8000,1,20,12
+10088,Red feather,8000,1,10,6
+10089,Blue feather,8000,1,16,9
+10090,Yellow feather,8000,1,13,7
+10091,Orange feather,8000,1,15,9
+10093,Tatty larupia fur,10000,1,60,36
+10095,Larupia fur,10000,1,80,48
+10097,Tatty graahk fur,10000,1,90,54
+10099,Graahk fur,10000,1,120,72
+10101,Tatty kyatt fur,10000,1,120,72
+10103,Kyatt fur,10000,1,160,96
+10105,Kebbit spike,10000,1,90,54
+10107,Long kebbit spike,10000,1,150,90
+10109,Kebbit teeth,10000,1,160,96
+10111,Kebbit teeth dust,10000,1,160,96
+10113,Kebbit claws,10000,1,43,25
+10115,Dark kebbit fur,10000,1,210,126
+10117,Polar kebbit fur,100,1,10,6
+10119,Feldip weasel fur,10000,1,14,8
+10121,Common kebbit fur,10000,1,12,7
+10123,Desert devil fur,10000,1,17,10
+10125,Spotted kebbit fur,10000,1,150,90
+10127,Dashing kebbit fur,10000,1,270,162
+10129,Barb-tail harpoon,40,1,36,21
+10132,Strung rabbit foot,150,1,30,18
+10134,Rabbit foot,100,1,30,18
+10136,Rainbow fish,6000,1,120,72
+10138,Raw rainbow fish,13000,1,120,72
+10142,Guam tar,7000,1,3,1
+10143,Marrentill tar,7000,1,1,1
+10144,Tarromin tar,7000,1,1,1
+10145,Harralander tar,11000,1,1,1
+10146,Orange salamander,125,1,100,60
+10147,Red salamander,125,1,150,90
+10148,Black salamander,125,1,200,120
+10149,Swamp lizard,125,1,50,30
+10150,Noose wand,40,1,4,2
+10156,Hunters' crossbow,70,1,1300,780
+10158,Kebbit bolts,11000,1,18,10
+10159,Long kebbit bolts,11000,1,31,18
+10280,Willow comp bow,8,0,300,180
+10282,Yew comp bow,8,1,1800,1080
+10284,Magic comp bow,8,1,2500,1500
+10286,Rune helm (h1),70,0,35200,21120
+10288,Rune helm (h2),70,0,35200,21120
+10290,Rune helm (h3),70,0,35200,21120
+10292,Rune helm (h4),70,0,35200,21120
+10294,Rune helm (h5),70,0,35200,21120
+10296,Adamant helm (h1),70,0,3520,2112
+10298,Adamant helm (h2),70,0,3520,2112
+10300,Adamant helm (h3),70,0,3520,2112
+10302,Adamant helm (h4),70,0,3520,2112
+10304,Adamant helm (h5),70,0,3520,2112
+10306,Black helm (h1),70,0,1056,633
+10308,Black helm (h2),70,0,1056,633
+10310,Black helm (h3),70,0,1056,633
+10312,Black helm (h4),70,0,1056,633
+10314,Black helm (h5),70,0,1056,633
+10316,Bob's red shirt,4,1,3,1
+10318,Bob's blue shirt,4,1,3,1
+10320,Bob's green shirt,4,1,3,1
+10322,Bob's black shirt,4,1,3,1
+10324,Bob's purple shirt,4,1,3,1
+10326,Purple firelighter,250,1,15,9
+10327,White firelighter,250,1,15,9
+10330,3rd Age range top,8,1,50800,30480
+10332,3rd Age range legs,8,1,50600,30360
+10334,3rd Age range coif,8,1,50400,30240
+10336,3rd Age vambraces,8,1,50500,30300
+10338,3rd Age robe top,8,1,50800,30480
+10340,3rd Age robe,8,1,50600,30360
+10342,3rd Age mage hat,8,1,50400,30240
+10344,3rd Age amulet,8,1,50500,30300
+10346,3rd Age platelegs,8,1,200000,120000
+10348,3rd Age platebody,8,1,200000,120000
+10350,3rd Age full helmet,8,1,90000,54000
+10352,3rd Age kiteshield,8,1,180000,108000
+10354,Amulet of glory (t4),5,1,17625,10575
+10362,Amulet of glory (t),5,1,17625,10575
+10364,Strength amulet (t),5,0,2025,1215
+10366,Amulet of magic (t),5,0,900,540
+10368,Zamorak bracers,8,1,4000,2400
+10370,Zamorak d'hide body,8,1,13000,7800
+10372,Zamorak chaps,8,1,6000,3600
+10374,Zamorak coif,8,1,2000,1200
+10376,Guthix bracers,8,1,6000,3600
+10378,Guthix d'hide body,8,1,13000,7800
+10380,Guthix chaps,8,1,6000,3600
+10382,Guthix coif,8,1,2000,1200
+10384,Saradomin bracers,8,1,4000,2400
+10386,Saradomin d'hide body,8,1,13000,7800
+10388,Saradomin chaps,8,1,6000,3600
+10390,Saradomin coif,8,1,2000,1200
+10392,A powdered wig,4,1,2000,1200
+10394,Flared trousers,4,1,2000,1200
+10396,Pantaloons,4,1,2000,1200
+10398,Sleeping cap,4,1,2000,1200
+10400,Black elegant shirt,4,1,2000,1200
+10402,Black elegant legs,4,1,2000,1200
+10404,Red elegant shirt,4,1,2000,1200
+10406,Red elegant legs,4,1,2000,1200
+10408,Blue elegant shirt,4,1,2000,1200
+10410,Blue elegant legs,4,1,2000,1200
+10412,Green elegant shirt,4,1,2000,1200
+10414,Green elegant legs,4,1,2000,1200
+10416,Purple elegant shirt,4,1,2000,1200
+10418,Purple elegant legs,4,1,2000,1200
+10420,White elegant blouse,4,1,2000,1200
+10422,White elegant skirt,4,1,2000,1200
+10424,Red elegant blouse,4,1,2000,1200
+10426,Red elegant skirt,4,1,2000,1200
+10428,Blue elegant blouse,4,1,2000,1200
+10430,Blue elegant skirt,4,1,2000,1200
+10432,Green elegant blouse,4,1,2000,1200
+10434,Green elegant skirt,4,1,2000,1200
+10436,Purple elegant blouse,4,1,2000,1200
+10438,Purple elegant skirt,4,1,2000,1200
+10440,Saradomin crozier,8,1,5000,3000
+10442,Guthix crozier,8,1,5000,3000
+10444,Zamorak crozier,8,1,5000,3000
+10446,Saradomin cloak,8,1,2000,1200
+10448,Guthix cloak,8,1,2000,1200
+10450,Zamorak cloak,8,1,2000,1200
+10452,Saradomin mitre,8,1,5000,3000
+10454,Guthix mitre,8,1,5000,3000
+10456,Zamorak mitre,8,1,5000,3000
+10458,Saradomin robe top,8,1,7000,4200
+10460,Zamorak robe top,8,1,7000,4200
+10462,Guthix robe top,8,1,7000,4200
+10464,Saradomin robe legs,8,1,7000,4200
+10466,Guthix robe legs,8,1,7000,4200
+10468,Zamorak robe legs,8,1,7000,4200
+10470,Saradomin stole,8,1,2500,1500
+10472,Guthix stole,8,1,2500,1500
+10474,Zamorak stole,8,1,2500,1500
+10476,Purple sweets,10000,1,15,9
+10496,Polished buttons,15,1,1,1
+10564,Granite body,70,1,80000,48000
+10589,Granite helm,70,1,46000,27600
+10808,Arctic pyre logs,11000,1,200,120
+10810,Arctic pine logs,11000,1,35,21
+10812,Split log,11000,1,90,54
+10814,Hair,13000,1,2,1
+10816,Raw yak meat,11000,1,2,1
+10818,Yak-hide,13000,1,50,30
+10820,Cured yak-hide,13000,1,100,60
+10822,Yak-hide armour (top),70,1,500,300
+10824,Yak-hide armour (legs),70,1,500,300
+10826,Neitiznot shield,70,1,500,300
+10828,Helm of Neitiznot,70,1,50000,30000
+10891,Wooden cat,15,1,1,1
+10925,Sanfew serum(4),2000,1,300,180
+10927,Sanfew serum(3),2000,1,240,144
+10929,Sanfew serum(2),2000,1,180,108
+10931,Sanfew serum(1),2000,1,120,72
+10937,Nail beast nails,11000,1,300,180
+10952,Slayer bell,40,1,150,90
+10954,Frog-leather body,70,1,1000,600
+10956,Frog-leather chaps,70,1,900,540
+10958,Frog-leather boots,70,1,200,120
+10973,Light orb,10000,1,350,210
+10978,Swamp weed,13000,1,2,1
+10981,Cave goblin wire,11000,1,20,12
+10999,Goblin book,15,1,1,1
+11037,Brine sabre,8,1,26000,15600
+11061,Ancient mace,8,1,1000,600
+11065,Bracelet mould,40,1,5,3
+11069,Gold bracelet,18000,1,550,330
+11072,Sapphire bracelet,10000,1,1150,690
+11074,Bracelet of clay,10000,1,1265,759
+11076,Emerald bracelet,10000,1,1525,915
+11079,Castle wars bracelet(3),10000,0,1675,1005
+11085,Ruby bracelet,10000,1,2325,1395
+11088,Inoculation bracelet,10000,1,2560,1536
+11090,Phoenix necklace,10000,1,4050,2430
+11092,Diamond bracelet,10000,1,3825,2295
+11095,Abyssal bracelet(5),10000,1,4200,2520
+11105,Skills necklace(4),10000,1,20200,12120
+11113,Skills necklace,10000,1,20200,12120
+11115,Dragonstone bracelet,10000,1,19125,11475
+11118,Combat bracelet(4),10000,1,21040,12624
+11126,Combat bracelet,10000,1,21040,12624
+11128,Berserker necklace,70,1,202000,121200
+11130,Onyx bracelet,10000,1,201000,120600
+11133,Regen bracelet,70,1,202000,121200
+11200,Dwarven helmet,50,1,60000,36000
+11205,Shrunk ogleroot,15,1,2,1
+11212,Dragon arrow,11000,1,800,480
+11227,Dragon arrow(p),11000,1,800,480
+11228,Dragon arrow(p+),11000,1,800,480
+11229,Dragon arrow(p++),11000,1,800,480
+11230,Dragon dart,11000,1,500,300
+11231,Dragon dart(p),11000,1,500,300
+11232,Dragon dart tip,11000,1,250,150
+11233,Dragon dart(p+),11000,1,500,300
+11234,Dragon dart(p++),11000,1,500,300
+11235,Dark bow,8,1,120002,72001
+11237,Dragon arrowtips,10000,1,500,300
+11238,Baby impling jar,18000,1,50,30
+11240,Young impling jar,18000,1,50,30
+11242,Gourmet impling jar,18000,1,50,30
+11244,Earth impling jar,18000,1,50,30
+11246,Essence impling jar,18000,1,50,30
+11248,Eclectic impling jar,18000,1,50,30
+11250,Nature impling jar,18000,1,50,30
+11252,Magpie impling jar,18000,1,50,30
+11254,Ninja impling jar,18000,1,50,30
+11256,Dragon impling jar,18000,1,50,30
+11260,Impling jar,13000,1,1,1
+11280,Cavalier mask,150,1,200,120
+11284,Dragonfire shield,8,1,2000000,1200000
+11286,Draconic visage,5,1,750000,450000
+11324,Roe,13000,1,20,12
+11326,Caviar,13000,1,50,30
+11328,Leaping trout,13000,1,2,1
+11330,Leaping salmon,13000,1,3,1
+11332,Leaping sturgeon,13000,1,4,2
+11334,Fish offcuts,8000,1,1,1
+11335,Dragon full helm,8,1,150000,90000
+11367,Bronze hasta,125,1,26,15
+11369,Iron hasta,125,1,91,54
+11371,Steel hasta,125,1,325,195
+11373,Mithril hasta,125,1,845,507
+11375,Adamant hasta,125,1,2080,1248
+11377,Rune hasta,70,1,20800,12480
+11379,Bronze hasta(p),125,1,26,15
+11382,Bronze hasta(p+),125,1,26,15
+11384,Bronze hasta(p++),125,1,26,15
+11386,Iron hasta(p),125,1,91,54
+11389,Iron hasta(p+),125,1,91,54
+11391,Iron hasta(p++),125,1,91,54
+11393,Steel hasta(p),125,1,325,195
+11396,Steel hasta(p+),125,1,325,195
+11398,Steel hasta(p++),125,1,325,195
+11400,Mithril hasta(p),125,1,845,507
+11403,Mithril hasta(p+),125,1,845,507
+11405,Mithril hasta(p++),125,1,845,507
+11407,Adamant hasta(p),125,1,2080,1248
+11410,Adamant hasta(p+),125,1,2080,1248
+11412,Adamant hasta(p++),125,1,2080,1248
+11414,Rune hasta(p),70,1,20800,12480
+11417,Rune hasta(p+),70,1,20800,12480
+11419,Rune hasta(p++),70,1,20800,12480
+11429,Attack mix(2),2000,1,9,5
+11431,Attack mix(1),2000,1,6,3
+11433,Antipoison mix(2),2000,1,216,129
+11435,Antipoison mix(1),2000,1,144,86
+11437,Relicym's mix(2),2000,1,150,90
+11439,Relicym's mix(1),2000,1,75,45
+11441,Strength mix(1),2000,1,11,6
+11443,Strength mix(2),2000,1,13,7
+11445,Combat mix(2),2000,1,105,63
+11447,Combat mix(1),2000,1,52,31
+11449,Restore mix(2),2000,1,66,39
+11451,Restore mix(1),2000,1,44,26
+11453,Energy mix(2),2000,1,72,43
+11455,Energy mix(1),2000,1,36,21
+11457,Defence mix(2),2000,1,90,54
+11459,Defence mix(1),2000,1,60,36
+11461,Agility mix(2),2000,1,100,60
+11463,Agility mix(1),2000,1,50,30
+11465,Prayer mix(2),2000,1,114,68
+11467,Prayer mix(1),2000,1,76,45
+11469,Superattack mix(2),2000,1,135,81
+11471,Superattack mix(1),2000,1,90,54
+11473,Anti-poison supermix(2),2000,1,216,129
+11475,Anti-poison supermix(1),2000,1,144,86
+11477,Fishing mix(2),2000,1,150,90
+11479,Fishing mix(1),2000,1,100,60
+11481,Super energy mix(2),2000,1,160,96
+11483,Super energy mix(1),2000,1,90,54
+11485,Super str. mix(2),2000,1,165,99
+11487,Super str. mix(1),2000,1,110,66
+11489,Magic essence mix(2),2000,1,180,108
+11491,Magic essence mix(1),2000,1,130,78
+11493,Super restore mix(2),2000,1,180,108
+11495,Super restore mix(1),2000,1,120,72
+11497,Super def. mix(2),2000,1,198,118
+11499,Super def. mix(1),2000,1,132,79
+11501,Antidote+ mix(2),2000,1,216,129
+11503,Antidote+ mix(1),2000,1,144,86
+11505,Antifire mix(2),2000,1,198,118
+11507,Antifire mix(1),2000,1,132,79
+11509,Ranging mix(2),2000,1,216,129
+11511,Ranging mix(1),2000,1,144,86
+11513,Magic mix(2),2000,1,200,120
+11515,Magic mix(1),2000,1,150,90
+11517,Hunting mix(2),2000,1,9,5
+11519,Hunting mix(1),2000,1,6,3
+11521,Zamorak mix(2),2000,1,150,90
+11523,Zamorak mix(1),2000,1,125,75
+11785,Armadyl crossbow,8,1,990000,594000
+11787,Steam battlestaff,8,1,17000,10200
+11789,Mystic steam staff,8,1,45000,27000
+11791,Staff of the Dead,8,1,1000005,600003
+11798,Godsword blade,10000,1,750000,450000
+11802,Armadyl godsword,8,1,1250000,750000
+11804,Bandos godsword,8,1,1250000,750000
+11806,Saradomin godsword,8,1,1250000,750000
+11808,Zamorak godsword,8,1,1250000,750000
+11810,Armadyl hilt,10000,1,500000,300000
+11812,Bandos hilt,10000,1,500000,300000
+11814,Saradomin hilt,10000,1,500000,300000
+11816,Zamorak hilt,10000,1,500000,300000
+11818,Godsword shard 1,11000,1,250000,150000
+11820,Godsword shard 2,11000,1,250000,150000
+11822,Godsword shard 3,11000,1,250000,150000
+11824,Zamorakian spear,8,1,100005,60003
+11826,Armadyl helmet,8,1,289000,173400
+11828,Armadyl chestplate,8,1,290000,174000
+11830,Armadyl chainskirt,8,1,289900,173940
+11832,Bandos chestplate,8,1,290010,174006
+11834,Bandos tassets,8,1,289910,173946
+11836,Bandos boots,8,1,289010,173406
+11838,Saradomin sword,8,1,130000,78000
+11840,Dragon boots,70,1,20000,12000
+11874,Broad arrowheads,7000,1,55,33
+11875,Broad bolts,7000,1,55,33
+11876,Unfinished broad bolts,7000,1,55,33
+11889,Zamorakian hasta,8,1,300000,180000
+11902,Leaf-bladed sword,70,1,68000,40800
+11905,Trident of the Seas (full),8,1,69000,41400
+11908,Uncharged trident,8,1,68000,40800
+11920,Dragon pickaxe,40,1,97950,58770
+11924,Malediction ward,8,1,45000,27000
+11926,Odium ward,8,1,45000,27000
+11928,Odium shard 1,10000,1,31000,18600
+11929,Odium shard 2,10000,1,31000,18600
+11930,Odium shard 3,10000,1,31000,18600
+11931,Malediction shard 1,10000,1,31000,18600
+11932,Malediction shard 2,10000,1,31000,18600
+11933,Malediction shard 3,10000,1,31000,18600
+11934,Raw dark crab,15000,1,325,195
+11936,Dark crab,10000,1,320,192
+11940,Dark fishing bait,8000,1,3,1
+11943,Lava dragon bones,7500,1,150,90
+11951,Extended antifire(4),2000,1,440,264
+11953,Extended antifire(3),2000,1,330,198
+11955,Extended antifire(2),2000,1,220,132
+11957,Extended antifire(1),2000,1,110,66
+11959,Black chinchompa,11000,1,240,144
+11960,Extended antifire mix(2),2000,1,240,144
+11962,Extended antifire mix(1),2000,1,160,96
+11964,Amulet of glory (t6),5,1,17625,10575
+11968,Skills necklace(6),10000,1,20200,12120
+11972,Combat bracelet(6),10000,1,21040,12624
+11978,Amulet of glory(6),10000,1,17625,10575
+11980,Ring of wealth (5),10000,1,17625,10575
+11990,Fedora,4,1,300,180
+11992,Lava scale,11000,1,50,30
+11994,Lava scale shard,11000,1,20,12
+11998,Smoke battlestaff,8,1,15500,9300
+12000,Mystic smoke staff,8,1,42500,25500
+12002,Occult necklace,8,1,45000,27000
+12004,Kraken tentacle,70,1,83340,50004
+12007,Jar of Dirt,4,1,1,1
+12193,Ancient robe top,8,1,7000,4200
+12195,Ancient robe legs,8,1,7000,4200
+12197,Ancient cloak,8,1,2000,1200
+12199,Ancient crozier,8,1,5000,3000
+12201,Ancient stole,8,1,2500,1500
+12203,Ancient mitre,8,1,5000,3000
+12205,Bronze platebody (g),4,0,160,96
+12207,Bronze platelegs (g),4,0,80,48
+12209,Bronze plateskirt (g),4,0,80,48
+12211,Bronze full helm (g),4,0,48,28
+12213,Bronze kiteshield (g),4,0,64,38
+12215,Bronze platebody (t),4,0,160,96
+12217,Bronze platelegs (t),4,0,80,48
+12219,Bronze plateskirt (t),4,0,80,48
+12221,Bronze full helm (t),4,0,48,28
+12223,Bronze kiteshield (t),4,0,64,38
+12225,Iron platebody (t),4,0,560,336
+12227,Iron platelegs (t),4,0,280,168
+12229,Iron plateskirt (t),4,0,280,168
+12231,Iron full helm (t),4,0,160,96
+12233,Iron kiteshield (t),4,0,240,144
+12235,Iron platebody (g),4,0,560,336
+12237,Iron platelegs (g),4,0,280,168
+12239,Iron plateskirt (g),4,0,280,168
+12241,Iron full helm (g),4,0,160,96
+12243,Iron kiteshield (g),4,0,240,144
+12245,Beanie,4,1,600,360
+12247,Red beret,4,1,80,48
+12249,Imp mask,4,1,2000,1200
+12251,Goblin mask,4,1,2000,1200
+12253,Armadyl robe top,8,1,7000,4200
+12255,Armadyl robe legs,8,1,7000,4200
+12257,Armadyl stole,8,1,2500,1500
+12259,Armadyl mitre,8,1,5000,3000
+12261,Armadyl cloak,8,1,2000,1200
+12263,Armadyl crozier,8,1,5000,3000
+12265,Bandos robe top,8,1,7000,4200
+12267,Bandos robe legs,8,1,7000,4200
+12269,Bandos stole,8,1,2500,1500
+12271,Bandos mitre,8,1,5000,3000
+12273,Bandos cloak,8,1,2000,1200
+12275,Bandos crozier,8,1,5000,3000
+12277,Mithril platebody (g),8,0,5200,3120
+12279,Mithril platelegs (g),8,0,2600,1560
+12281,Mithril kiteshield (g),8,0,2210,1326
+12283,Mithril full helm (g),8,0,1430,858
+12285,Mithril plateskirt (g),8,0,2600,1560
+12287,Mithril platebody (t),8,0,5200,3120
+12289,Mithril platelegs (t),8,0,2600,1560
+12291,Mithril kiteshield (t),8,0,2210,1326
+12293,Mithril full helm (t),8,0,1430,858
+12295,Mithril plateskirt (t),8,0,2600,1560
+12297,Black pickaxe,4,0,145,87
+12299,White headband,4,1,40,24
+12301,Blue headband,4,1,40,24
+12303,Gold headband,4,1,40,24
+12305,Pink headband,4,1,40,24
+12307,Green headband,4,1,40,24
+12309,Pink boater,4,1,225,135
+12311,Purple boater,4,1,225,135
+12313,White boater,4,1,225,135
+12315,Pink elegant shirt,4,1,2000,1200
+12317,Pink elegant legs,4,1,2000,1200
+12319,Crier hat,4,1,5000,3000
+12321,White cavalier,4,1,200,120
+12323,Red cavalier,4,1,200,120
+12325,Navy cavalier,4,1,200,120
+12327,Red d'hide body (g),8,1,11230,6738
+12329,Red d'hide chaps (g),8,1,5180,3108
+12331,Red d'hide body (t),8,1,11230,6738
+12333,Red d'hide chaps (t),8,1,5180,3108
+12335,Briefcase,4,1,666,399
+12337,Sagacious spectacles,4,1,1400,840
+12339,Pink elegant blouse,4,1,2000,1200
+12341,Pink elegant skirt,4,1,2000,1200
+12343,Gold elegant blouse,4,1,2000,1200
+12345,Gold elegant skirt,4,1,2000,1200
+12347,Gold elegant shirt,4,1,2000,1200
+12349,Gold elegant legs,4,1,2000,1200
+12351,Musketeer hat,4,1,3500,2100
+12353,Monocle,4,1,1200,720
+12355,Big pirate hat,4,1,1500,900
+12357,Katana,8,1,24000,14400
+12359,Leprechaun hat,4,1,1000,600
+12361,Cat mask,4,1,2400,1440
+12363,Bronze dragon mask,4,1,10000,6000
+12365,Iron dragon mask,4,1,10000,6000
+12367,Steel dragon mask,4,1,10000,6000
+12369,Mithril dragon mask,4,1,10000,6000
+12371,Lava dragon mask,4,1,10000,6000
+12373,Dragon cane,4,1,30000,18000
+12375,Black cane,4,1,600,360
+12377,Adamant cane,4,1,1440,864
+12379,Rune cane,4,1,14400,8640
+12381,Black d'hide body (g),8,1,13480,8088
+12383,Black d'hide chaps (g),8,1,6220,3732
+12385,Black d'hide body (t),8,1,13480,8088
+12387,Black d'hide chaps (t),8,1,6220,3732
+12389,Gilded scimitar,8,0,25600,15360
+12391,Gilded boots,8,1,12500,7500
+12393,Royal gown top,4,1,5000,3000
+12395,Royal gown bottom,4,1,5000,3000
+12397,Royal crown,4,1,6000,3600
+12399,Partyhat & specs,4,1,1800,1080
+12402,Nardah teleport,10000,1,10,6
+12403,Digsite teleport,10000,1,10,6
+12404,Feldip hills teleport,10000,1,10,6
+12405,Lunar isle teleport,10000,1,10,6
+12406,Mort'ton teleport,10000,1,10,6
+12407,Pest control teleport,10000,1,10,6
+12408,Piscatoris teleport,10000,1,10,6
+12409,Tai bwo wannai teleport,10000,1,10,6
+12410,Iorwerth camp teleport,10000,1,10,6
+12411,Mos le'harmless teleport,10000,1,10,6
+12412,Pirate hat & patch,150,1,3000,1800
+12422,3rd Age wand,8,1,150000,90000
+12424,3rd Age bow,8,1,150000,90000
+12426,3rd Age longsword,8,1,150000,90000
+12428,Penguin mask,4,1,1200,720
+12430,Afro,4,1,684,410
+12432,Top hat,4,1,1800,1080
+12434,Top hat & monocle,4,1,4000,2400
+12437,3rd Age cloak,8,1,85000,51000
+12439,Royal sceptre,4,1,5000,3000
+12441,Musketeer tabard,4,1,1880,1128
+12443,Musketeer pants,4,1,1870,1122
+12445,Black skirt (g),4,0,2,1
+12447,Black skirt (t),4,0,2,1
+12449,Black wizard robe (g),4,0,15,9
+12451,Black wizard robe (t),4,0,15,9
+12453,Black wizard hat (g),4,0,2,1
+12455,Black wizard hat (t),4,0,2,1
+12460,Ancient platebody,8,0,65000,39000
+12462,Ancient platelegs,8,0,64000,38400
+12464,Ancient plateskirt,8,0,64000,38400
+12466,Ancient full helm,8,0,35200,21120
+12468,Ancient kiteshield,8,0,54400,32640
+12470,Armadyl platebody,8,0,65000,39000
+12472,Armadyl platelegs,8,0,64000,38400
+12474,Armadyl plateskirt,8,0,64000,38400
+12476,Armadyl full helm,8,0,35200,21120
+12478,Armadyl kiteshield,8,0,54400,32640
+12480,Bandos platebody,8,0,65000,39000
+12482,Bandos platelegs,8,0,64000,38400
+12484,Bandos plateskirt,8,0,64000,38400
+12486,Bandos full helm,8,0,35200,21120
+12488,Bandos kiteshield,8,0,54400,32640
+12490,Ancient bracers,8,1,4000,2400
+12492,Ancient d'hide body,8,1,13000,7800
+12494,Ancient chaps,8,1,6000,3600
+12496,Ancient coif,8,1,2000,1200
+12498,Bandos bracers,8,1,4000,2400
+12500,Bandos d'hide body,8,1,13000,7800
+12502,Bandos chaps,8,1,6000,3600
+12504,Bandos coif,8,1,2000,1200
+12506,Armadyl bracers,8,1,4000,2400
+12508,Armadyl d'hide body,8,1,13000,7800
+12510,Armadyl chaps,8,1,6000,3600
+12512,Armadyl coif,8,1,2000,1200
+12514,Explorer backpack,4,1,1550,930
+12516,Pith helmet,4,1,860,516
+12518,Green dragon mask,4,1,10000,6000
+12520,Blue dragon mask,4,1,10000,6000
+12522,Red dragon mask,4,1,10000,6000
+12524,Black dragon mask,4,1,10000,6000
+12526,Fury ornament kit,4,1,5000,3000
+12528,Dark infinity colour kit,4,1,5000,3000
+12530,Light infinity colour kit,4,1,5000,3000
+12532,Dragon sq shield ornament kit,4,1,5000,3000
+12534,Dragon chainbody ornament kit,4,1,5000,3000
+12536,Dragon legs/skirt ornament kit,4,1,5000,3000
+12538,Dragon full helm ornament kit,4,1,5000,3000
+12540,Deerstalker,4,1,2300,1380
+12596,Rangers' tunic,4,1,12000,7200
+12598,Holy sandals,4,1,2000,1200
+12601,Ring of the gods,8,1,50000,30000
+12603,Tyrannical ring,8,1,50000,30000
+12605,Treasonous ring,8,1,50000,30000
+12613,Bandos page 1,5,1,400,240
+12614,Bandos page 2,5,1,400,240
+12615,Bandos page 3,5,1,400,240
+12616,Bandos page 4,5,1,400,240
+12617,Armadyl page 1,5,1,400,240
+12618,Armadyl page 2,5,1,400,240
+12619,Armadyl page 3,5,1,400,240
+12620,Armadyl page 4,5,1,400,240
+12621,Ancient page 1,5,1,400,240
+12622,Ancient page 2,5,1,400,240
+12623,Ancient page 3,5,1,400,240
+12624,Ancient page 4,5,1,400,240
+12625,Stamina potion(4),2000,1,400,240
+12627,Stamina potion(3),2000,1,300,180
+12629,Stamina potion(2),2000,1,200,120
+12631,Stamina potion(1),2000,1,100,60
+12633,Stamina mix(2),2000,1,160,96
+12635,Stamina mix(1),2000,1,90,54
+12640,Amylase crystal,11000,1,20,12
+12642,Lumberyard teleport,15000,1,10,6
+12695,Super combat potion(4),2000,1,250,150
+12697,Super combat potion(3),2000,1,170,102
+12699,Super combat potion(2),2000,1,90,54
+12701,Super combat potion(1),2000,1,40,24
+12746,Archaic emblem (tier 1),,1,50000,
+12751,Archaic emblem (tier 5),,1,50004,
+12757,Blue dark bow paint,4,1,1,1
+12759,Green dark bow paint,4,1,1,1
+12761,Yellow dark bow paint,4,1,1,1
+12763,White dark bow paint,4,1,1,1
+12769,Frozen whip mix,4,1,1,1
+12771,Volcanic whip mix,4,1,1,1
+12775,Annakarl teleport (tablet),10000,1,1,1
+12776,Carrallanger teleport (tablet),10000,1,1,1
+12777,Dareeyak teleport (tablet),10000,1,1,1
+12778,Ghorrock teleport (tablet),10000,1,1,1
+12779,Kharyrll teleport (tablet),10000,1,1,1
+12780,Lassar teleport (tablet),10000,1,1,1
+12781,Paddewwa teleport (tablet),10000,1,1,1
+12782,Senntisten teleport (tablet),10000,1,1,1
+12783,Ring of wealth scroll,10000,1,5000,3000
+12786,Magic shortbow scroll,10000,1,5000,3000
+12789,Clue box,50,1,10,6
+12798,Steam staff upgrade kit,50,1,1500,900
+12800,Dragon pickaxe upgrade kit,50,1,1600,960
+12802,Ward upgrade kit,50,1,1500,900
+12804,Saradomin's tear,50,1,40000,24000
+12817,Elysian spirit shield,8,1,2000000,1200000
+12819,Elysian sigil,5,1,750000,450000
+12821,Spectral spirit shield,8,1,2000000,1200000
+12823,Spectral sigil,5,1,750000,450000
+12825,Arcane spirit shield,8,1,2000000,1200000
+12827,Arcane sigil,5,1,750000,450000
+12829,Spirit shield,8,1,70000,42000
+12831,Blessed spirit shield,8,1,1200000,720000
+12833,Holy elixir,5,1,750000,450000
+12846,Target teleport scroll,5,1,30000,18000
+12849,Granite clamp,50,1,5000,3000
+12851,Amulet of the Damned (full),8,1,58001,34800
+12863,Dwarf cannon set,40,1,600000,360000
+12865,Green dragonhide set,125,0,5000,3000
+12867,Blue dragonhide set,125,1,5000,3000
+12869,Red dragonhide set,70,1,5000,3000
+12871,Black dragonhide set,70,1,5000,3000
+12873,Guthan's armour set,8,1,400000,240000
+12875,Verac's armour set,8,1,400000,240000
+12877,Dharok's armour set,8,1,400000,240000
+12879,Torag's armour set,8,1,400000,240000
+12881,Ahrim's armour set,8,1,200000,120000
+12883,Karil's armour set,8,1,200000,120000
+12885,Jar of Sand,5,1,1,1
+12900,Uncharged toxic trident,8,1,78000,46800
+12902,Toxic staff (uncharged),8,1,1000006,600003
+12905,Anti-venom(4),2000,1,440,264
+12907,Anti-venom(3),2000,1,330,198
+12909,Anti-venom(2),2000,1,220,132
+12911,Anti-venom(1),2000,1,110,66
+12913,Anti-venom+(4),2000,1,444,266
+12915,Anti-venom+(3),2000,1,333,199
+12917,Anti-venom+(2),2000,1,222,133
+12919,Anti-venom+(1),2000,1,111,66
+12922,Tanzanite fang,5,1,110000,66000
+12924,Toxic blowpipe (empty),8,1,120000,72000
+12927,Serpentine visage,5,1,105000,63000
+12929,Serpentine helm (uncharged),8,1,110000,66000
+12932,Magic fang,5,1,102000,61200
+12934,Zulrah's scales,30000,1,20,12
+12936,Jar of Swamp,4,1,1,1
+12938,Zul-andra teleport,10000,1,10,6
+12960,Bronze set (lg),8,0,200,120
+12962,Bronze set (sk),8,0,200,120
+12964,Bronze trimmed set (lg),8,0,200,120
+12966,Bronze trimmed set (sk),8,0,200,120
+12968,Bronze gold-trimmed set (lg),8,0,200,120
+12970,Bronze gold-trimmed set (sk),8,0,200,120
+12972,Iron set (lg),8,0,900,540
+12974,Iron set (sk),8,0,900,540
+12976,Iron trimmed set (lg),8,0,900,540
+12978,Iron trimmed set (sk),8,0,900,540
+12980,Iron gold-trimmed set (lg),8,0,900,540
+12982,Iron gold-trimmed set (sk),8,0,900,540
+12984,Steel set (lg),8,0,1400,840
+12986,Steel set (sk),8,0,1400,840
+12988,Black set (lg),8,0,4500,2700
+12990,Black set (sk),8,0,4500,2700
+12992,Black trimmed set (lg),8,0,4500,2700
+12994,Black trimmed set (sk),8,0,4500,2700
+12996,Black gold-trimmed set (lg),8,0,4500,2700
+12998,Black gold-trimmed set (sk),8,0,4500,2700
+13000,Mithril set (lg),8,0,5000,3000
+13002,Mithril set (sk),8,0,5000,3000
+13004,Mithril trimmed set (lg),8,0,5000,3000
+13006,Mithril trimmed set (sk),8,0,5000,3000
+13008,Mithril gold-trimmed set (lg),8,0,5000,3000
+13010,Mithril gold-trimmed set (sk),8,0,5000,3000
+13012,Adamant set (lg),8,0,8000,4800
+13014,Adamant set (sk),8,0,8000,4800
+13016,Adamant trimmed set (lg),8,0,8000,4800
+13018,Adamant trimmed set (sk),8,0,8000,4800
+13020,Adamant gold-trimmed set (lg),8,0,8000,4800
+13022,Adamant gold-trimmed set (sk),8,0,8000,4800
+13024,Rune armour set (lg),8,0,75000,45000
+13026,Rune armour set (sk),8,0,75000,45000
+13028,Rune trimmed set (lg),8,0,80000,48000
+13030,Rune trimmed set (sk),8,0,80000,48000
+13032,Rune gold-trimmed set (lg),8,0,80000,48000
+13034,Rune gold-trimmed set (sk),8,0,80000,48000
+13036,Gilded armour set (lg),8,0,80000,48000
+13038,Gilded armour set (sk),8,0,80000,48000
+13040,Saradomin armour set (lg),8,0,80000,48000
+13042,Saradomin armour set (sk),8,0,80000,48000
+13044,Zamorak armour set (lg),8,0,80000,48000
+13046,Zamorak armour set (sk),8,0,80000,48000
+13048,Guthix armour set (lg),8,0,80000,48000
+13050,Guthix armour set (sk),8,0,80000,48000
+13052,Armadyl rune armour set (lg),8,0,80000,48000
+13054,Armadyl rune armour set (sk),8,0,80000,48000
+13056,Bandos rune armour set (lg),8,0,80000,48000
+13058,Bandos rune armour set (sk),8,0,80000,48000
+13060,Ancient rune armour set (lg),8,0,80000,48000
+13062,Ancient rune armour set (sk),8,0,80000,48000
+13064,Combat potion set,2000,1,70,42
+13066,Super potion set,2000,1,100,60
+13149,Holy book page set,5,1,7000,4200
+13151,Unholy book page set,5,1,7000,4200
+13153,Book of Balance page set,5,1,7000,4200
+13155,Book of War page set,5,1,7500,4500
+13157,Book of Law page set,5,1,7500,4500
+13159,Book of Darkness page set,5,1,7500,4500
+13161,Zamorak dragonhide set,8,1,9000,5400
+13163,Saradomin dragonhide set,8,1,9000,5400
+13165,Guthix dragonhide set,8,1,9000,5400
+13167,Bandos dragonhide set,8,1,9500,5700
+13169,Armadyl dragonhide set,8,1,9500,5700
+13171,Ancient dragonhide set,8,1,9500,5700
+13173,Partyhat set,5,0,10,6
+13175,Halloween mask set,5,0,8,4
+13190,Old school bond,100,0,2000000,
+13227,Eternal crystal,15,1,45000,27000
+13229,Pegasian crystal,15,1,45000,27000
+13231,Primordial crystal,15,1,45000,27000
+13233,Smouldering stone,5,1,45000,27000
+13235,Eternal boots,15,1,75000,45000
+13237,Pegasian boots,15,1,75000,45000
+13239,Primordial boots,15,1,75000,45000
+13245,Jar of Souls,4,1,1,1
+13249,Key master teleport,,1,10,6
+13256,Saradomin's light,5,1,34600,20760
+13263,Abyssal bludgeon,8,1,260000,156000
+13265,Abyssal dagger,8,1,115001,69000
+13267,Abyssal dagger (p),8,1,115002,69001
+13269,Abyssal dagger (p+),8,1,115003,69001
+13271,Abyssal dagger (p++),8,1,115004,69002
+13277,Jar of Miasma,4,1,1,1
+13383,Xerician fabric,13000,1,3,1
+13385,Xerician hat,125,1,60,36
+13387,Xerician top,125,1,80,48
+13389,Xerician robe,125,1,70,42
+13391,Lizardman fang,13000,1,60,36
+13421,Saltpetre,13000,1,5,3
+13431,Sandworms,8000,1,90,54
+13439,Raw anglerfish,15000,1,450,270
+13441,Anglerfish,10000,1,450,270
+13448,Ensouled goblin head,3000,1,52,31
+13451,Ensouled monkey head,3000,1,104,62
+13454,Ensouled imp head,3000,1,156,93
+13457,Ensouled minotaur head,3000,1,228,136
+13460,Ensouled scorpion head,3000,1,247,148
+13463,Ensouled bear head,3000,1,260,156
+13466,Ensouled unicorn head,3000,1,267,160
+13469,Ensouled dog head,3000,1,286,171
+13472,Ensouled chaos druid head,3000,1,299,179
+13475,Ensouled giant head,3000,1,319,191
+13478,Ensouled ogre head,3000,1,338,202
+13481,Ensouled elf head,7500,1,358,214
+13484,Ensouled troll head,7500,1,384,230
+13487,Ensouled horror head,7500,1,403,241
+13490,Ensouled kalphite head,7500,1,433,259
+13493,Ensouled dagannoth head,7500,1,455,273
+13496,Ensouled bloodveld head,3000,1,494,296
+13499,Ensouled tzhaar head,3000,1,507,304
+13502,Ensouled demon head,7500,1,527,316
+13505,Ensouled aviansie head,7500,1,553,331
+13508,Ensouled abyssal head,3000,1,585,351
+13511,Ensouled dragon head,7500,1,650,390
+13573,Dynamite,13000,1,50,30
+13576,Dragon warhammer,8,1,120000,72000
+13652,Dragon claws,8,1,205000,123000
+13657,Grape seed,200,1,74,44
+13658,Teleport card,500,0,100,
+19478,Light ballista,8,1,125000,75000
+19481,Heavy ballista,8,1,950000,570000
+19484,Dragon javelin,11000,1,450,270
+19486,Dragon javelin(p),11000,1,450,270
+19488,Dragon javelin(p+),11000,1,450,270
+19490,Dragon javelin(p++),11000,1,450,270
+19493,Zenyte,11000,1,75000,45000
+19496,Uncut zenyte,10000,1,75000,45000
+19501,Zenyte amulet (u),10000,1,75000,45000
+19529,Zenyte shard,11000,1,75000,45000
+19532,Zenyte bracelet,8,1,201000,120600
+19535,Zenyte necklace,8,1,202000,121200
+19538,Zenyte ring,8,1,201000,120600
+19541,Zenyte amulet,8,1,202000,121200
+19544,Tormented bracelet,8,1,201000,120600
+19547,Necklace of anguish,8,1,202000,121200
+19550,Ring of suffering,8,1,201000,120600
+19553,Amulet of torture,8,1,202000,121200
+19570,Bronze javelin tips,10000,1,25,15
+19572,Iron javelin tips,10000,1,35,21
+19574,Steel javelin tips,10000,1,90,54
+19576,Mithril javelin tips,10000,1,165,99
+19578,Adamant javelin tips,10000,1,440,264
+19580,Rune javelin tips,10000,1,1350,810
+19582,Dragon javelin tips,10000,1,1950,1170
+19584,Javelin shaft,7000,1,1,1
+19586,Light frame,8,1,50000,30000
+19589,Heavy frame,8,1,50000,30000
+19592,Ballista limbs,8,1,50000,30000
+19595,Incomplete light ballista,8,1,50000,30000
+19598,Incomplete heavy ballista,8,1,50000,30000
+19601,Ballista spring,8,1,50000,30000
+19604,Unstrung light ballista,8,1,50000,30000
+19607,Unstrung heavy ballista,8,1,50000,30000
+19610,Monkey tail,8,1,50000,30000
+19613,Arceuus library teleport (tablet),10000,1,1,1
+19615,Draynor manor teleport (tablet),10000,1,1,1
+19617,Mind altar teleport (tablet),10000,1,1,1
+19619,Salve graveyard teleport (tablet),10000,1,1,1
+19621,Fenkenstrain's castle teleport (tablet),15000,1,1,1
+19623,West ardougne teleport (tablet),10000,1,1,1
+19625,Harmony island teleport (tablet),10000,1,1,1
+19627,Cemetery teleport (tablet),10000,1,1,1
+19629,Barrows teleport (tablet),10000,1,1,1
+19631,Ape atoll teleport (tablet),10000,1,1,1
+19653,Golovanova fruit top,100,1,3,1
+19656,Uncooked botanical pie,13000,1,16,9
+19662,Botanical pie,10000,1,30,18
+19665,Damaged monkey tail,13000,1,2,1
+19669,Redwood logs,12000,1,450,270
+19672,Redwood pyre logs,11000,1,895,537
+19701,Jar of Darkness,4,1,1,1
+19707,Amulet of eternal glory,5,1,17625,10575
+19724,Left eye patch,4,1,2,1
+19727,Double eye patch,4,1,2,1
+19912,Zombie head (Treasure Trails),4,1,5000,3000
+19915,Cyclops head,4,1,5000,3000
+19918,Nunchaku,8,1,6000,3600
+19921,Ancient d'hide boots,8,1,9300,5580
+19924,Bandos d'hide boots,8,1,9300,5580
+19927,Guthix d'hide boots,8,1,9300,5580
+19930,Armadyl d'hide boots,8,1,9300,5580
+19933,Saradomin d'hide boots,8,1,9300,5580
+19936,Zamorak d'hide boots,8,1,9300,5580
+19943,Arceuus scarf,4,1,10000,6000
+19946,Hosidius scarf,4,1,10000,6000
+19949,Lovakengj scarf,4,1,10000,6000
+19952,Piscarilius scarf,4,1,10000,6000
+19955,Shayzien scarf,4,1,10000,6000
+19958,Dark tuxedo jacket,4,1,10000,6000
+19961,Dark tuxedo cuffs,4,1,3000,1800
+19964,Dark trousers,4,1,6000,3600
+19967,Dark tuxedo shoes,4,1,3000,1800
+19970,Dark bow tie,4,1,5000,3000
+19973,Light tuxedo jacket,4,1,10000,6000
+19976,Light tuxedo cuffs,4,1,3000,1800
+19979,Light trousers,4,1,6000,3600
+19982,Light tuxedo shoes,4,1,3000,1800
+19985,Light bow tie,4,1,5000,3000
+19988,Blacksmith's helm,125,1,3000,1800
+19991,Bucket helm,4,1,14000,8400
+19994,Ranger gloves,8,1,3400,2040
+19997,Holy wraps,4,1,9600,5760
+20002,Dragon scimitar ornament kit,4,1,5000,3000
+20005,Ring of nature,4,0,8000,4800
+20008,Fancy tiara,4,1,8000,4800
+20011,3rd Age axe,40,1,55000,33000
+20014,3rd Age pickaxe,40,1,97950,58770
+20017,Ring of coins,4,0,8000,4800
+20020,Lesser demon mask,4,1,4000,2400
+20023,Greater demon mask,4,1,4000,2400
+20026,Black demon mask,4,1,4000,2400
+20029,Old demon mask,4,1,4000,2400
+20032,Jungle demon mask,4,1,4000,2400
+20035,Samurai kasa,70,1,4000,2400
+20038,Samurai shirt,70,1,7000,4200
+20041,Samurai gloves,70,1,3200,1920
+20044,Samurai greaves,70,1,3200,1920
+20047,Samurai boots,70,1,4500,2700
+20050,Obsidian cape (r),70,1,60000,36000
+20053,Half moon spectacles,4,1,19450,11670
+20056,Ale of the gods,4,1,850,510
+20059,Bucket helm (g),4,1,14000,8400
+20062,Torture ornament kit,4,1,5000,3000
+20065,Occult ornament kit,4,1,5000,3000
+20068,Armadyl godsword ornament kit,4,1,5000,3000
+20071,Bandos godsword ornament kit,4,1,5000,3000
+20074,Saradomin godsword ornament kit,4,1,5000,3000
+20077,Zamorak godsword ornament kit,4,1,5000,3000
+20080,Mummy's head,4,1,1,1
+20083,Mummy's body,4,1,1,1
+20086,Mummy's hands,4,1,1,1
+20089,Mummy's legs,4,1,1,1
+20092,Mummy's feet,4,1,1,1
+20095,Ankou mask,4,1,1,1
+20098,Ankou top,4,1,1,1
+20101,Ankou gloves,4,1,1,1
+20104,Ankou's leggings,4,1,1,1
+20107,Ankou socks,4,1,1,1
+20110,Bowl wig,4,1,1,1
+20113,Arceuus hood,4,1,1,1
+20116,Hosidius hood,4,1,1,1
+20119,Lovakengj hood,4,1,1,1
+20122,Piscarilius hood,4,1,1,1
+20125,Shayzien hood,4,1,1,1
+20128,Hood of darkness,70,1,10000,6000
+20131,Robe top of darkness,70,1,120000,72000
+20134,Gloves of darkness,70,1,10000,6000
+20137,Robe bottom of darkness,70,1,80000,48000
+20140,Boots of darkness,70,1,10000,6000
+20143,Dragon defender ornament kit,4,1,5000,3000
+20146,Gilded med helm,70,0,19200,11520
+20149,Gilded chainbody,70,0,50000,30000
+20152,Gilded sq shield,70,0,38400,23040
+20155,Gilded 2h sword,70,0,64000,38400
+20158,Gilded spear,70,1,20800,12480
+20161,Gilded hasta,70,1,20800,12480
+20166,Wooden shield (g),125,0,20,12
+20169,Steel platebody (g),125,0,2000,1200
+20172,Steel platelegs (g),125,0,1000,600
+20175,Steel plateskirt (g),125,0,1000,600
+20178,Steel full helm (g),125,0,550,330
+20181,Steel kiteshield (g),125,0,850,510
+20184,Steel platebody (t),125,0,2000,1200
+20187,Steel platelegs (t),125,0,1000,600
+20190,Steel plateskirt (t),125,0,1000,600
+20193,Steel full helm (t),125,0,550,330
+20196,Steel kiteshield (t),125,0,850,510
+20199,Monk's robe top (g),4,0,50,30
+20202,Monk's robe (g),4,0,30,18
+20205,Golden chef's hat,4,0,2,1
+20208,Golden apron,4,0,2,1
+20211,Team cape zero,4,0,50,30
+20214,Team cape x,4,0,50,30
+20217,Team cape i,4,0,50,30
+20220,Holy blessing,5,1,80,48
+20223,Unholy blessing,5,1,80,48
+20226,Peaceful blessing,5,1,80,48
+20229,Honourable blessing,5,1,80,48
+20232,War blessing,5,1,80,48
+20235,Ancient blessing,5,1,80,48
+20238,Charge dragonstone jewellery scroll,10000,1,1,1
+20240,Crier coat,4,1,5000,3000
+20243,Crier bell,4,1,5000,3000
+20246,Black leprechaun hat,4,1,5000,3000
+20251,Arceuus banner,4,1,70,42
+20254,Hosidius banner,4,1,70,42
+20257,Lovakengj banner,4,1,70,42
+20260,Piscarilius banner,4,1,70,42
+20263,Shayzien banner,4,1,70,42
+20266,Black unicorn mask,4,1,1000,600
+20269,White unicorn mask,4,1,1000,600
+20272,Cabbage round shield,125,1,3000,1800
+20275,Gnomish firelighter,40,1,1000,600
+20376,Steel trimmed set (lg),8,0,900,540
+20379,Steel trimmed set (sk),8,0,900,540
+20382,Steel gold-trimmed set (lg),8,0,900,540
+20385,Steel gold-trimmed set (sk),8,0,900,540
+20433,Evil chicken feet,4,1,1,1
+20436,Evil chicken wings,4,1,1,1
+20439,Evil chicken head,4,1,1,1
+20442,Evil chicken legs,4,1,1,1
+20517,Elder chaos top,8,1,800,480
+20520,Elder chaos robe,8,1,700,420
+20590,Stale baguette,5,0,225,135
+20595,Elder chaos hood,8,1,500,300
+20716,Tome of Fire (empty),15,1,20000,12000
+20718,Burnt page,11000,1,200,120
+20724,Imbued heart,8,1,500000,300000
+20727,Leaf-bladed battleaxe,70,1,96000,57600
+20730,Mist battlestaff,8,1,15500,9300
+20733,Mystic mist staff,8,1,42500,25500
+20736,Dust battlestaff,8,1,15500,9300
+20739,Mystic dust staff,8,1,42500,25500
+20749,Zamorak's grapes,11000,1,50,30
+20756,Hill giant club,125,0,60000,36000
+20849,Dragon thrownaxe,11000,1,750,450
+20997,Twisted bow,8,1,4000000,2400000
+21000,Twisted buckler,8,1,90000,54000
+21003,Elder maul,8,1,500010,300006
+21006,Kodai wand,8,1,150000,90000
+21009,Dragon shortsword,70,1,72001,43200
+21012,Dragon hunter crossbow,8,1,80000,48000
+21015,Dinh's bulwark,8,1,560000,336000
+21018,Ancestral hat,8,1,45000,27000
+21021,Ancestral robe top,8,1,120000,72000
+21024,Ancestral robe bottom,8,1,80000,48000
+21028,Dragon harpoon,5,1,55000,33000
+21034,Dexterous prayer scroll,5,1,80000,48000
+21043,Kodai insignia,8,1,150000,90000
+21047,Torn prayer scroll,5,1,80000,48000
+21049,Ancestral robes set,5,1,145000,87000
+21079,Arcane prayer scroll,5,1,80000,48000
+21081,Opal ring,10000,1,1050,630
+21084,Jade ring,10000,1,1275,765
+21087,Topaz ring,10000,1,1425,855
+21090,Opal necklace,10000,1,1050,630
+21093,Jade necklace,10000,1,1275,765
+21096,Topaz necklace,10000,1,1425,855
+21099,Opal amulet (u),10000,1,900,540
+21102,Jade amulet (u),10000,1,1050,630
+21105,Topaz amulet (u),10000,1,1275,765
+21108,Opal amulet,10000,1,900,540
+21111,Jade amulet,10000,1,1050,630
+21114,Topaz amulet,10000,1,1250,750
+21117,Opal bracelet,10000,1,1150,690
+21120,Jade bracelet,10000,1,1300,780
+21123,Topaz bracelet,10000,1,1500,900
+21126,Ring of pursuit,100,1,1050,630
+21129,Ring of returning(5),10000,1,1275,765
+21140,Efaritay's aid,15000,1,1425,855
+21143,Dodgy necklace,10000,1,1050,630
+21146,Necklace of passage(5),10000,1,1275,765
+21157,Necklace of faith,10000,1,1425,855
+21160,Amulet of bounty,10000,1,900,540
+21163,Amulet of chemistry,15000,1,1050,630
+21166,Burning amulet(5),10000,1,1250,750
+21177,Expeditious bracelet,15000,1,1150,690
+21180,Flamtaer bracelet,10000,1,1300,780
+21183,Bracelet of slaughter,15000,1,2500,1500
+21202,Lava staff upgrade kit,50,1,1500,900
+21257,Slayer's enchantment,500,1,1200,720
+21270,Eternal gem,8,1,9500,5700
+21279,Obsidian armour set,5,1,126000,75600
+21298,Obsidian helmet,70,1,56320,33792
+21301,Obsidian platebody,70,1,84000,50400
+21304,Obsidian platelegs,70,1,67000,40200
+21316,Amethyst broad bolts,11000,1,240,144
+21318,Amethyst javelin,11000,1,420,252
+21320,Amethyst javelin(p),7000,1,420,252
+21322,Amethyst javelin(p+),7000,1,420,252
+21324,Amethyst javelin(p++),7000,1,420,252
+21326,Amethyst arrow,11000,1,490,294
+21332,Amethyst arrow(p),11000,1,490,294
+21334,Amethyst arrow(p+),11000,1,490,294
+21336,Amethyst arrow(p++),11000,1,490,294
+21338,Amethyst bolt tips,11000,1,160,96
+21347,Amethyst,13000,1,3900,2340
+21350,Amethyst arrowtips,10000,1,245,147
+21352,Amethyst javelin tips,10000,1,1520,912
+21387,Master scroll book (empty),100,1,5000,3000
+21477,Teak sapling,200,1,1,1
+21480,Mahogany sapling,200,1,1,1
+21483,Ultracompost,2000,1,85,51
+21486,Teak seed,200,1,48,28
+21488,Mahogany seed,200,1,48,28
+21490,Seaweed spore,600,1,20,12
+21504,Giant seaweed,11000,1,2,1
+21512,Bird house,250,1,5,3
+21515,Oak bird house,250,1,5,3
+21518,Willow bird house,250,1,5,3
+21521,Teak bird house,250,1,5,3
+21543,Calcite,13000,1,30,18
+21545,Pyrophosphite,13000,1,30,18
+21555,Numulite,30000,1,10,6
+21622,Volcanic ash,13000,1,200,120
+21626,Sulliuscep cap,100,1,3,1
+21634,Ancient wyvern shield,8,1,2000000,1200000
+21637,Wyvern visage,5,1,750000,450000
+21643,Granite boots,70,1,12500,7500
+21646,Granite longsword,70,1,32000,19200
+21649,Merfolk trident,125,1,400,240
+21652,Drift net,600,1,20,12
+21684,Uncooked mushroom pie,13000,1,16,9
+21690,Mushroom pie,10000,1,30,18
+21730,Black tourmaline core,5,1,41500,24900
+21733,Guardian boots,8,1,305000,183000
+21736,Granite gloves,8,1,34000,20400
+21739,Granite ring,70,1,15000,9000
+21742,Granite hammer,8,1,64000,38400
+21745,Jar of Stone,4,1,1,1
+21754,Rock thrownhammer,11000,1,200,120
+21802,Revenant cave teleport,15000,1,10,6
+21804,Ancient crystal,250,1,250000,150000
+21807,Ancient emblem,250,1,500000,300000
+21810,Ancient totem,250,1,1000000,600000
+21813,Ancient statuette,250,1,2000000,1200000
+21817,Bracelet of ethereum (uncharged),10000,1,72000,43200
+21820,Revenant ether,30000,1,250,150
+21838,Shaman mask,125,0,8000,4800
+21880,Wrath rune,25000,1,500,300
+21882,Dragon armour set (lg),8,1,500000,300000
+21885,Dragon armour set (sk),8,1,500000,300000
+21892,Dragon platebody,70,1,2000000,1200000
+21895,Dragon kiteshield,70,1,1600000,960000
+21902,Dragon crossbow,70,1,54000,32400
+21905,Dragon bolts,11000,1,425,255
+21918,Dragon limbs,10000,1,35000,21000
+21921,Dragon crossbow (u),10000,1,30000,18000
+21924,Dragon bolts (p),11000,1,430,258
+21926,Dragon bolts (p+),11000,1,435,261
+21928,Dragon bolts (p++),11000,1,440,264
+21930,Dragon bolts (unf),13000,1,141,84
+21932,Opal dragon bolts (e),11000,1,580,348
+21934,Jade dragon bolts (e),11000,1,630,378
+21936,Pearl dragon bolts (e),11000,1,680,408
+21938,Topaz dragon bolts (e),11000,1,730,438
+21940,Sapphire dragon bolts (e),11000,1,780,468
+21942,Emerald dragon bolts (e),11000,1,830,498
+21944,Ruby dragon bolts (e),11000,1,830,498
+21946,Diamond dragon bolts (e),11000,1,880,528
+21948,Dragonstone dragon bolts (e),11000,1,1150,690
+21950,Onyx dragon bolts (e),11000,1,15800,9480
+21952,Magic stock,10000,1,280,168
+21955,Opal dragon bolts,11000,1,550,330
+21957,Jade dragon bolts,11000,1,600,360
+21959,Pearl dragon bolts,11000,1,650,390
+21961,Topaz dragon bolts,11000,1,700,420
+21963,Sapphire dragon bolts,11000,1,750,450
+21965,Emerald dragon bolts,11000,1,800,480
+21967,Ruby dragon bolts,11000,1,800,480
+21969,Diamond dragon bolts,11000,1,850,510
+21971,Dragonstone dragon bolts,11000,1,995,597
+21973,Onyx dragon bolts,11000,1,13900,8340
+21975,Crushed superior dragon bones,11000,1,50,30
+21978,Super antifire potion(4),2000,1,800,480
+21981,Super antifire potion(3),2000,1,760,456
+21984,Super antifire potion(2),2000,1,720,432
+21987,Super antifire potion(1),2000,1,680,408
+21994,Super antifire mix(2),2000,1,198,118
+21997,Super antifire mix(1),2000,1,132,79
+22003,Dragonfire ward,8,1,2000000,1200000
+22006,Skeletal visage,5,1,1500000,900000
+22097,Dragon metal shard,50,1,1200000,720000
+22100,Dragon metal slice,50,1,100000,60000
+22103,Dragon metal lump,50,1,150000,90000
+22106,Jar of Decay,4,1,1,1
+22111,Dragonbone necklace,8,1,80000,48000
+22118,Wrath talisman,11000,1,4,2
+22121,Wrath tiara,40,1,500,300
+22124,Superior dragon bones,7500,1,160,96
+22192,Maple bird house,250,1,5,3
+22195,Mahogany bird house,250,1,5,3
+22198,Yew bird house,250,1,5,3
+22201,Magic bird house,250,1,5,3
+22204,Redwood bird house,250,1,5,3
+22209,Extended super antifire(4),2000,1,800,480
+22212,Extended super antifire(3),2000,1,760,456
+22215,Extended super antifire(2),2000,1,720,432
+22218,Extended super antifire(1),2000,1,680,408
+22221,Extended super antifire mix(2),2000,1,240,144
+22224,Extended super antifire mix(1),2000,1,160,96
+22231,Dragon boots ornament kit,4,1,5000,3000
+22236,Dragon platebody ornament kit,4,1,5000,3000
+22239,Dragon kiteshield ornament kit,4,1,5000,3000
+22246,Anguish ornament kit,4,1,5000,3000
+22251,Oak shield,18000,1,80,48
+22254,Willow shield,18000,1,160,96
+22257,Maple shield,18000,1,320,192
+22260,Yew shield,18000,1,640,384
+22263,Magic shield,18000,1,1280,768
+22266,Redwood shield,18000,1,1280,768
+22269,Hard leather shield,125,1,500,300
+22272,Snakeskin shield,125,1,920,552
+22275,Green d'hide shield,125,1,5500,3300
+22278,Blue d'hide shield,125,1,7500,4500
+22281,Red d'hide shield,125,1,11000,6600
+22284,Black d'hide shield,125,1,28334,17000
+22290,Uncharged trident (e),8,1,98000,58800
+22294,Uncharged toxic trident (e),8,1,108000,64800
+22296,Staff of Light,8,1,1000005,600003
+22299,Ancient medallion,250,1,4000000,2400000
+22302,Ancient effigy,250,1,8000000,4800000
+22305,Ancient relic,250,1,16000000,9600000
+22324,Ghrazi rapier,8,1,5000000,3000000
+22326,Justiciar faceguard,8,1,2000000,1200000
+22327,Justiciar chestguard,8,1,6000000,3600000
+22328,Justiciar legguards,8,1,4500000,2700000
+22368,Bryophyta's staff (uncharged),8,0,65000,39000
+22372,Bryophyta's essence,100,0,7000,4200
+22430,Bloody bracer,2000,1,10,6
+22438,Justiciar armour set,5,1,145000,87000
+22443,Cadantine blood potion (unf),10000,1,165,99
+22446,Vial of blood,13000,1,100,60
+22449,Battlemage potion(4),2000,1,360,216
+22452,Battlemage potion(3),2000,1,270,162
+22455,Battlemage potion(2),2000,1,180,108
+22458,Battlemage potion(1),2000,1,90,54
+22461,Bastion potion(4),2000,1,360,216
+22464,Bastion potion(3),2000,1,270,162
+22467,Bastion potion(2),2000,1,180,108
+22470,Bastion potion(1),2000,1,90,54
+22477,Avernic defender hilt,8,1,2500000,1500000
+22481,Sanguinesti staff (uncharged),8,1,5000000,3000000
+22486,Scythe of Vitur (uncharged),8,1,4000000,2400000
+22542,Viggora's chainmace (u),8,1,120000,72000
+22547,Craw's bow (u),8,1,120000,72000
+22552,Thammaron's sceptre (u),8,1,120000,72000
+22557,Amulet of avarice,8,1,45000,27000
+22593,Te salt,10000,1,10,6
+22595,Efh salt,10000,1,11,6
+22597,Urt salt,10000,1,10,6
+22599,Icy basalt,10000,1,90,54
+22601,Stony basalt,10000,1,90,54
+22603,Basalt,10000,1,30,18
+22610,Vesta's spear,10,1,300000,180000
+22613,Vesta's longsword,10,1,300000,180000
+22616,Vesta's chainbody,10,1,500000,300000
+22619,Vesta's plateskirt,10,1,500000,300000
+22622,Statius's warhammer,10,1,300000,180000
+22625,Statius's full helm,10,1,250000,150000
+22628,Statius's platebody,10,1,500000,300000
+22631,Statius's platelegs,10,1,500000,300000
+22634,Morrigan's throwing axe,100,1,4000,2400
+22636,Morrigan's javelin,100,1,4000,2400
+22638,Morrigan's coif,10,1,250000,150000
+22641,Morrigan's leather body,10,1,500000,300000
+22644,Morrigan's leather chaps,10,1,500000,300000
+22647,Zuriel's staff,10,1,300000,180000
+22650,Zuriel's hood,10,1,250000,150000
+22653,Zuriel's robe top,10,1,500000,300000
+22656,Zuriel's robe bottom,10,1,500000,300000
+22731,Dragon hasta,70,1,62400,37440
+22734,Dragon hasta(p),70,1,62400,37440
+22737,Dragon hasta(p+),70,1,62400,37440
+22740,Dragon hasta(p++),70,1,62400,37440
+22780,Wyrm bones,7500,1,160,96
+22783,Drake bones,7500,1,160,96
+22786,Hydra bones,7500,1,160,96
+22789,Uncooked dragonfruit pie,10000,1,40,24
+22795,Dragonfruit pie,10000,1,70,42
+22804,Dragon knife,11000,1,167,100
+22806,Dragon knife(p),7000,1,166,99
+22808,Dragon knife(p+),7000,1,166,99
+22810,Dragon knife(p++),7000,1,166,99
+22818,Fish chunks,13000,1,20,12
+22826,Bluegill,13000,1,3,1
+22829,Common tench,13000,1,3,1
+22832,Mottled eel,13000,1,3,1
+22835,Greater siren,13000,1,3,1
+22856,Celastrus sapling,100,1,1,1
+22859,Redwood sapling,100,1,1,1
+22866,Dragonfruit sapling,200,1,1,1
+22869,Celastrus seed,200,1,540,324
+22871,Redwood tree seed,200,1,650,390
+22873,Potato cactus seed,200,1,140,84
+22877,Dragonfruit tree seed,200,1,430,258
+22879,Snape grass seed,200,1,94,56
+22887,White lily seed,600,1,300,180
+22929,Dragonfruit,11000,1,95,57
+22932,White lily,600,1,5,3
+22935,Celastrus bark,12000,1,450,270
+22949,Battlefront teleport (tablet),10000,1,1,1
+22951,Boots of Brimstone,70,1,20000,12000
+22954,Devout boots,70,1,20000,12000
+22957,Drake's claw,15,1,100000,60000
+22960,Drake's tooth,70,1,100000,60000
+22963,Broken dragon hasta,70,1,62400,37440
+22966,Hydra's claw,15,1,150000,90000
+22975,Brimstone ring,8,1,10000,6000
+22978,Dragon hunter lance,8,1,300000,180000
+22983,Hydra leather,15,1,100000,60000
+22988,Hydra tail,15,1,100000,60000
+22994,Bottomless compost bucket,5,1,45000,27000
+22999,Bottled dragonbreath (unpowered),50,1,500,300
+23002,Bottled dragonbreath,50,1,500,300
+23037,Boots of stone,125,1,200,120
+23047,Mystic hat (dusk),70,1,15000,9000
+23050,Mystic robe top (dusk),70,1,120000,72000
+23053,Mystic robe bottom (dusk),70,1,80000,48000
+23056,Mystic gloves (dusk),70,1,10000,6000
+23059,Mystic boots (dusk),70,1,10000,6000
+23064,Jar of Chemicals,4,1,1,1
+23110,Mystic set (light),70,1,235000,141000
+23113,Mystic set (blue),70,1,235000,141000
+23116,Mystic set (dark),70,1,235000,141000
+23119,Mystic set (dusk),70,1,235000,141000
+23124,Gilded dragonhide set,8,0,12500,7500
+23185,Ring of 3rd Age,4,0,12000,7200
+23188,Guthix d'hide shield,8,1,28334,17000
+23191,Saradomin d'hide shield,8,1,28334,17000
+23194,Zamorak d'hide shield,8,1,28334,17000
+23197,Ancient d'hide shield,8,1,28334,17000
+23200,Armadyl d'hide shield,8,1,28334,17000
+23203,Bandos d'hide shield,8,1,28334,17000
+23206,Dual sai,8,1,6000,3600
+23209,Rune platebody (h1),8,0,65000,39000
+23212,Rune platebody (h2),8,0,65000,39000
+23215,Rune platebody (h3),8,0,65000,39000
+23218,Rune platebody (h4),8,0,65000,39000
+23221,Rune platebody (h5),8,0,65000,39000
+23224,Thieving bag,8,1,1000,600
+23227,Rune defender ornament kit,4,1,5000,3000
+23232,Tzhaar-ket-om ornament kit,4,1,5000,3000
+23237,Berserker necklace ornament kit,4,1,5000,3000
+23242,3rd Age plateskirt,8,1,200000,120000
+23246,Fremennik kilt,8,1,60000,36000
+23249,Rangers' tights,8,1,20000,12000
+23252,Giant boot,4,1,14000,8400
+23255,Uri's hat,4,1,1000,600
+23258,Gilded coif,8,1,2000,1200
+23261,Gilded d'hide vambraces,8,0,40000,24000
+23264,Gilded d'hide body,8,0,50000,30000
+23267,Gilded d'hide chaps,8,0,40000,24000
+23270,Adamant dragon mask,4,1,10000,6000
+23273,Rune dragon mask,4,1,10000,6000
+23276,Gilded pickaxe,4,0,50000,30000
+23279,Gilded axe,4,0,35000,21000
+23282,Gilded spade,4,0,1000,600
+23285,Mole slippers,4,0,1000,600
+23288,Frog slippers,4,0,1000,600
+23291,Bear feet,4,0,1000,600
+23294,Demon feet,4,0,1000,600
+23297,Jester cape,4,0,1000,600
+23300,Shoulder parrot,4,0,1000,600
+23303,Monk's robe top (t),4,0,500,300
+23306,Monk's robe (t),4,0,500,300
+23309,Amulet of defence (t),4,0,1275,765
+23312,Sandwich lady hat,4,0,200,120
+23315,Sandwich lady top,4,0,500,300
+23318,Sandwich lady bottom,4,0,300,180
+23321,Rune scimitar ornament kit (Guthix),4,0,5000,3000
+23324,Rune scimitar ornament kit (Saradomin),4,0,5000,3000
+23327,Rune scimitar ornament kit (Zamorak),4,0,5000,3000
+23336,3rd Age druidic robe top,4,1,200000,120000
+23339,3rd Age druidic robe bottoms,4,1,200000,120000
+23342,3rd Age druidic staff,8,1,200000,120000
+23345,3rd Age druidic cloak,8,1,200000,120000
+23348,Tormented ornament kit,4,1,5000,3000
+23351,Cape of skulls,8,1,5000,3000
+23354,Amulet of power (t),5,0,4025,2415
+23357,Rain bow,18000,1,500,300
+23360,Ham joint,100,0,1500,900
+23363,Staff of Bob the Cat,8,1,1500,900
+23366,Black platebody (h1),8,0,3840,2304
+23369,Black platebody (h2),8,0,3840,2304
+23372,Black platebody (h3),8,0,3840,2304
+23375,Black platebody (h4),8,0,3840,2304
+23378,Black platebody (h5),8,0,3840,2304
+23381,Leather body (g),8,0,850,510
+23384,Leather chaps (g),8,0,850,510
+23387,Watson teleport,10000,1,10,6
+23389,Spiked manacles,8,1,2500,1500
+23392,Adamant platebody (h1),8,0,16640,9984
+23395,Adamant platebody (h2),8,0,16640,9984
+23398,Adamant platebody (h3),8,0,16640,9984
+23401,Adamant platebody (h4),8,0,16640,9984
+23404,Adamant platebody (h5),8,0,16640,9984
+23407,Wolf mask,4,1,2400,1440
+23410,Wolf cloak,4,0,1000,600
+23413,Climbing boots (g),4,1,75000,45000
+23490,Larran's key,250,1,90,54
+23499,Grubby key,11000,1,32,19
+23517,Giant egg sac(full),100,1,10,6
+23522,Mask of Ranul,70,1,5000,3000
+23525,Jar of Eyes,4,1,1,1
+23528,Sarachnis cudgel,70,1,120001,72000
+23667,Dragonstone armour set,,1,80000,48000
+23685,Divine super combat potion(4),2000,1,250,150
+23688,Divine super combat potion(3),2000,1,170,102
+23691,Divine super combat potion(2),2000,1,90,54
+23694,Divine super combat potion(1),2000,1,40,24
+23697,Divine super attack potion(4),2000,1,250,150
+23700,Divine super attack potion(3),2000,1,170,102
+23703,Divine super attack potion(2),2000,1,90,54
+23706,Divine super attack potion(1),2000,1,40,24
+23709,Divine super strength potion(4),2000,1,250,150
+23712,Divine super strength potion(3),2000,1,170,102
+23715,Divine super strength potion(2),2000,1,90,54
+23718,Divine super strength potion(1),2000,1,40,24
+23721,Divine super defence potion(4),2000,1,250,150
+23724,Divine super defence potion(3),2000,1,170,102
+23727,Divine super defence potion(2),2000,1,90,54
+23730,Divine super defence potion(1),2000,1,40,24
+23733,Divine ranging potion(4),2000,1,250,150
+23736,Divine ranging potion(3),2000,1,170,102
+23739,Divine ranging potion(2),2000,1,90,54
+23742,Divine ranging potion(1),2000,1,40,24
+23745,Divine magic potion(4),2000,1,250,150
+23748,Divine magic potion(3),2000,1,170,102
+23751,Divine magic potion(2),2000,1,90,54
+23754,Divine magic potion(1),2000,1,40,24
+23908,Zalcano shard,50,1,1600,960
+23943,Elven signet,5,1,30000,18000
+23948,Elven dawn,,1,6,3
+23953,Crystal tool seed,100,1,500000,300000
+23956,Crystal armour seed,100,1,500000,300000
+23959,Enhanced crystal teleport seed,100,1,100000,60000
+23997,Blade of Saeldor (inactive),8,1,5000000,3000000
+24000,Crystal grail,250,1,30000,18000
+24003,Elven boots,125,1,10000,6000
+24006,Elven gloves,,1,10000,6000
+24009,Elven top (yellow),,0,5000,3000
+24012,Elven skirt (yellow),,0,5000,3000
+24015,Elven top (white),,0,5000,3000
+24018,Elven skirt (white),,0,5000,3000
+24021,Elven top (yellow vest),,0,5000,3000
+24024,Elven legwear,,0,5000,3000
+24027,Elven top (white vest),,0,5000,3000
+24034,Dragonstone full helm,,0,35200,21120
+24037,Dragonstone platebody,,0,65000,39000
+24040,Dragonstone platelegs,,0,64000,38400
+24043,Dragonstone boots,,1,12500,7500
+24046,Dragonstone gauntlets,,1,12500,7500
+24144,Staff of Balance,,1,1000004,600002
+24187,Trouver parchment,500,1,200,120
+24219,Swift blade,,0,1500,900
+24229,Ornate maul handle,50,1,5000,3000
+24251,Wilderness crabs teleport,,1,63,37
+24268,Basilisk jaw,,1,500000,300000
+24288,Dagon'hai hat,,1,17000,10200
+24291,Dagon'hai robe top,,1,140000,84000
+24294,Dagon'hai robe bottom,,1,90000,54000
+24333,Dagon'hai robes set,,1,217000,130200
+24336,Target teleport,,1,1,1
+24387,Twisted hat (t3),5,1,100000,60000
+24389,Twisted coat (t3),5,1,100000,60000
+24391,Twisted trousers (t3),5,1,100000,60000
+24393,Twisted boots (t3),5,1,100000,60000
+24395,Twisted cane,10,1,1000,600
+24397,Twisted hat (t2),5,1,10000,6000
+24399,Twisted coat (t2),5,1,10000,6000
+24401,Twisted trousers (t2),5,1,10000,6000
+24403,Twisted boots (t2),5,1,10000,6000
+24405,Twisted hat (t1),5,1,1000,600
+24407,Twisted coat (t1),5,1,1000,600
+24409,Twisted trousers (t1),5,1,1000,600
+24411,Twisted boots (t1),5,1,1000,600
+24413,Twisted banner,5,1,1000,600
+24417,Inquisitor's mace,8,1,5000000,3000000
+24419,Inquisitor's great helm,8,1,500000,300000
+24420,Inquisitor's hauberk,8,1,1000000,600000
+24421,Inquisitor's plateskirt,8,1,750000,450000
+24422,Nightmare staff,8,1,600000,360000
+24460,Twisted teleport scroll,5,1,25000,15000
+24463,Twisted blueprints,5,1,25000,15000
+24466,Twisted horns,5,1,100000,60000
+24469,Twisted relic hunter (t1) armour set,5,1,50000,30000
+24472,Twisted relic hunter (t2) armour set,5,1,50000,30000
+24475,Twisted relic hunter (t3) armour set,5,1,50000,30000
+24488,Inquisitor's armour set,,1,500000,300000
+24495,Jar of Dreams,4,1,1,1
+24511,Harmonised orb,8,1,4000000,2400000
+24514,Volatile orb,8,1,4000000,2400000
+24517,Eldritch orb,8,1,4000000,2400000
+24585,Looting bag note,40,1,90,54
+24587,Rune pouch note,40,1,210,126
+24589,Blighted manta ray,10000,1,50,30
+24592,Blighted anglerfish,10000,1,50,30
+24595,Blighted karambwan,10000,1,60,36
+24598,Blighted super restore(4),2000,1,40,24
+24607,Blighted ancient ice sack,15000,1,35,21
+24609,Blighted bind sack,10000,1,1,1
+24611,Blighted snare sack,10000,1,1,1
+24613,Blighted entangle sack,15000,1,30,18
+24615,Blighted teleport spell sack,10000,1,32,19
+24621,Blighted vengeance sack,10000,1,31,18
+24623,Divine battlemage potion(4),2000,1,720,432
+24626,Divine battlemage potion(3),2000,1,540,324
+24629,Divine battlemage potion(2),2000,1,360,216
+24632,Divine battlemage potion(1),2000,1,180,108
+24635,Divine bastion potion(4),2000,1,720,432
+24638,Divine bastion potion(3),2000,1,540,324
+24641,Divine bastion potion(2),2000,1,360,216
+24644,Divine bastion potion(1),2000,1,180,108
+24740,Strange old lockpick (full),50,1,32000,19200
+24774,Blood pint,2000,1,2,1
+24777,Blood shard,8,1,200000,120000
+24782,Raw mystery meat,,1,1,1
+24785,Cooked mystery meat,,1,4,2
+24844,Ring of endurance (uncharged),5,1,64000,38400
+24949,Moonclan teleport (tablet),10000,1,1,1
+24951,Ourania teleport (tablet),10000,1,1,1
+24953,Waterbirth teleport (tablet),10000,1,1,1
+24955,Barbarian teleport (tablet),10000,1,1,1
+24957,Khazard teleport (tablet),10000,1,1,1
+24959,Fishing guild teleport (tablet),10000,1,1,1
+24961,Catherby teleport (tablet),10000,1,1,1
+24963,Ice plateau teleport (tablet),10000,1,1,1
+25001,Trailblazer hood (t3),5,1,150000,90000
+25004,Trailblazer top (t3),5,1,150000,90000
+25007,Trailblazer trousers (t3),5,1,150000,90000
+25010,Trailblazer boots (t3),5,1,150000,90000
+25013,Trailblazer cane,5,1,150000,90000
+25016,Trailblazer hood (t2),5,1,15000,9000
+25019,Trailblazer top (t2),5,1,15000,9000
+25022,Trailblazer trousers (t2),5,1,15000,9000
+25025,Trailblazer boots (t2),5,1,15000,9000
+25028,Trailblazer hood (t1),5,1,15000,9000
+25031,Trailblazer top (t1),5,1,15000,9000
+25034,Trailblazer trousers (t1),5,1,15000,
+25037,Trailblazer boots (t1),5,1,15000,9000
+25056,Trailblazer banner,5,1,1000,600
+25087,Trailblazer teleport scroll,5,1,25000,15000
+25090,Trailblazer tool ornament kit,5,1,25000,15000
+25093,Trailblazer globe,5,1,40000,24000
+25096,Trailblazer rug,5,1,50000,30000
+25099,Trailblazer graceful ornament kit,6,1,25000,15000
+25139,Bone fragments,500,0,1,1
+25380,Trailblazer relic hunter (t1) armour set,,1,50000,30000
+25383,Trailblazer relic hunter (t2) armour set,,1,50000,30000
+25386,Trailblazer relic hunter (t3) armour set,,1,50000,30000
+25389,Swampbark body,,1,120000,72000
+25392,Swampbark gauntlets,,1,10000,6000
+25395,Swampbark boots,,1,10000,6000
+25398,Swampbark helm,,1,15000,9000
+25401,Swampbark legs,,1,80000,48000
+25404,Bloodbark body,70,1,120000,72000
+25407,Bloodbark gauntlets,70,1,10000,6000
+25410,Bloodbark boots,,1,10000,6000
+25413,Bloodbark helm,,1,15000,9000
+25416,Bloodbark legs,70,1,80000,48000
+25419,Urium remains,7500,1,1,1
+25442,Bronze locks,8,1,800,480
+25445,Steel locks,8,1,1600,960
+25448,Black locks,8,1,3200,1920
+25451,Silver locks,8,1,19200,11520
+25454,Gold locks,8,1,32000,19200
+25478,Runescroll of swampbark,50,1,400,240
+25481,Runescroll of bloodbark,50,1,600,360
+25521,Jar of Spirits,4,1,1,1
+25524,Jar of Smoke,4,1,1,1
+25576,Tome of Water (empty),15,1,19500,11700
+25578,Soaked page,11000,1,170,102
+25766,Fiendish ashes,3000,0,1,1
+25769,Vile ashes,3000,0,1,1
+25772,Malicious ashes,,1,1,1
+25775,Abyssal ashes,7500,1,1,1
+25778,Infernal ashes,7500,1,1,1
+25826,Lizardkicker,,1,6,3
+25833,Raw boar meat,,0,1,1
+25849,Amethyst dart,11000,1,400,240
+25851,Amethyst dart(p),11000,1,400,240
+25853,Amethyst dart tip,11000,1,200,120
+25855,Amethyst dart(p+),11000,1,400,240
+25857,Amethyst dart(p++),11000,1,400,240
+25859,Enhanced crystal weapon seed,70,1,500000,300000
+25862,Bow of Faerdhinen (inactive),,1,5000000,3000000
+25975,Lightbearer,8,1,1000000,600000
+25985,Elidinis' ward,8,1,5000000,3000000
+25991,Sigil of Resilience,10,1,10000,6000
+25994,Sigil of Consistency,10,1,10000,6000
+25997,Sigil of the Formidable Fighter,10,1,10000,6000
+26000,Sigil of the Rigorous Ranger,10,1,10000,6000
+26003,Sigil of the Meticulous Mage,10,1,10000,6000
+26006,Sigil of Fortification,10,1,10000,6000
+26009,Sigil of Barrows,10,1,10000,6000
+26012,Sigil of Deft Strikes,10,1,10000,6000
+26015,Sigil of Freedom,10,1,10000,6000
+26018,Sigil of Enhanced Harvest,10,1,10000,6000
+26021,Sigil of Storage,10,1,10000,6000
+26024,Sigil of the Smith,10,1,10000,6000
+26027,Sigil of the Alchemist,10,1,10000,6000
+26030,Sigil of the Fletcher,10,1,10000,6000
+26033,Sigil of the Chef,10,1,10000,6000
+26036,Sigil of the Craftsman,10,1,10000,6000
+26039,Sigil of the Abyss,10,1,10000,6000
+26042,Sigil of Stamina,10,1,10000,6000
+26045,Sigil of the Potion Master,10,1,10000,6000
+26048,Sigil of the Eternal Jeweller,10,1,10000,6000
+26051,Sigil of the Treasure Hunter,10,1,10000,6000
+26054,Sigil of Mobility,10,1,10000,6000
+26057,Sigil of Exaggeration,10,1,10000,6000
+26060,Sigil of Specialised Strikes,8,1,20000,12000
+26063,Sigil of the Porcupine,8,1,20000,12000
+26066,Sigil of Binding,8,1,20000,12000
+26069,Sigil of Escaping,8,1,20000,12000
+26072,Sigil of the Ruthless Ranger,8,1,20000,12000
+26075,Sigil of the Feral Fighter,8,1,20000,12000
+26078,Sigil of the Menacing Mage,8,1,20000,12000
+26081,Sigil of Prosperity,8,1,20000,12000
+26084,Sigil of the Dwarves,8,1,20000,12000
+26087,Sigil of the Elves,8,1,20000,12000
+26090,Sigil of the Barbarians,8,1,20000,12000
+26093,Sigil of the Gnomes,8,1,20000,12000
+26096,Sigil of Nature,8,1,20000,12000
+26099,Sigil of Devotion,8,1,20000,12000
+26102,Sigil of the Forager,8,1,20000,12000
+26105,Sigil of Garments,8,1,20000,12000
+26108,Sigil of Slaughter,8,1,20000,12000
+26111,Sigil of the Fortune Farmer,8,1,20000,12000
+26114,Sigil of Versatility,8,1,20000,12000
+26117,Sigil of the Serpent,8,1,20000,12000
+26120,Sigil of Supreme Stamina,8,1,20000,12000
+26123,Sigil of Preservation,8,1,20000,12000
+26126,Sigil of Finality,4,1,30000,18000
+26129,Sigil of Pious Protection,4,1,30000,18000
+26132,Sigil of Aggression,4,1,30000,18000
+26135,Sigil of Rampage,4,1,30000,18000
+26138,Sigil of the Skiller,4,1,30000,18000
+26141,Sigil of Remote Storage,4,1,30000,18000
+26144,Sigil of Last Recall,4,1,30000,18000
+26147,Sigil of the Guardian Angel,4,1,30000,18000
+26219,Osmumten's fang,8,1,1000000,600000
+26221,Ancient ceremonial top,8,1,100000,60000
+26223,Ancient ceremonial legs,8,1,80000,48000
+26225,Ancient ceremonial mask,8,1,50000,30000
+26227,Ancient ceremonial gloves,8,1,40000,24000
+26229,Ancient ceremonial boots,8,1,40000,24000
+26231,Nihil shard,30000,1,5000,3000
+26233,Ancient godsword,8,1,1250000,750000
+26235,Zaryte vambraces,7,1,200000,120000
+26241,Virtus mask,8,1,200000,120000
+26243,Virtus robe top,8,1,600000,360000
+26245,Virtus robe bottom,8,1,400000,240000
+26266,Condensed gold,,1,8000000,4800000
+26340,Ancient brew(4),2000,1,200,120
+26342,Ancient brew(3),2000,1,175,105
+26344,Ancient brew(2),2000,1,150,90
+26346,Ancient brew(1),2000,1,125,75
+26350,Ancient mix(2),,1,150,90
+26353,Ancient mix(1),,1,125,75
+26368,Nihil dust,11000,1,500,300
+26370,Ancient hilt,,1,500000,300000
+26372,Nihil horn,,1,2000000,1200000
+26374,Zaryte crossbow,8,1,990000,594000
+26376,Torva full helm (damaged),8,1,200000,120000
+26378,Torva platebody (damaged),8,1,600000,360000
+26380,Torva platelegs (damaged),8,1,400000,240000
+26382,Torva full helm,8,1,200000,120000
+26384,Torva platebody,8,1,600000,360000
+26386,Torva platelegs,8,1,400000,240000
+26390,Blood essence,500,1,100000,60000
+26394,Bandosian components,,1,100000,60000
+26421,Shattered relics variety ornament kit,5,1,25000,15000
+26424,Shattered banner,,1,1000,600
+26427,Shattered hood (t1),,1,15000,9000
+26430,Shattered top (t1),,1,15000,9000
+26433,Shattered trousers (t1),,1,15000,9000
+26436,Shattered boots (t1),,1,15000,9000
+26439,Shattered hood (t2),,1,15000,9000
+26442,Shattered top (t2),,1,15000,9000
+26445,Shattered trousers (t2),,1,15000,9000
+26448,Shattered boots (t2),,1,15000,
+26451,Shattered hood (t3),,1,15000,9000
+26454,Shattered top (t3),,1,15000,9000
+26457,Shattered trousers (t3),,1,15000,9000
+26460,Shattered boots (t3),,1,15000,9000
+26479,Shattered relics void ornament kit,5,1,25000,15000
+26500,Shattered teleport scroll,,1,25000,15000
+26517,Shattered cane,,1,1000,600
+26528,Shattered cannon ornament kit,5,1,25000,15000
+26541,Shattered relics mystic ornament kit,5,1,25000,15000
+26554,Shattered relic hunter (t1) armour set,,1,50000,30000
+26557,Shattered relic hunter (t2) armour set,,1,50000,30000
+26560,Shattered relic hunter (t3) armour set,,1,50000,30000
+26602,Osman's report,0,0,1,1
+26788,Gold tiara,10000,1,100,60
+26798,Catalytic talisman,40,1,2000,1200
+26801,Catalytic tiara,40,1,100,60
+26804,Elemental tiara,40,1,100,60
+26815,Ring of the elements,,1,2000,1200
+26945,Pharaoh's sceptre (uncharged),,1,83334,50000
+26997,Ensouled hellhound head,,1,536,321
+27014,Kovac's grog,,1,5,3
+27202,Menaphite remedy(4),2000,1,110,66
+27205,Menaphite remedy(3),,1,110,66
+27208,Menaphite remedy(2),,1,110,66
+27211,Menaphite remedy(1),,1,110,66
+27226,Masori mask,8,1,800000,480000
+27229,Masori body,8,1,1200000,720000
+27232,Masori chaps,8,1,1000000,600000
+27235,Masori mask (f),8,1,900000,540000
+27238,Masori body (f),8,1,1600000,960000
+27241,Masori chaps (f),8,1,1300000,780000
+27269,Armadylean plate,,1,100000,60000
+27272,Lily of the Sands,13000,1,200,120
+27277,Tumeken's shadow (uncharged),8,1,7000000,4200000
+27355,Masori armour set (f),5,1,145000,87000
+27612,Venator bow (uncharged),8,1,750000,450000
+27614,Venator shard,8,1,150000,90000
+27616,Ancient essence,300000,1,28,16
+27629,Forgotten brew(4),2000,1,200,120
+27632,Forgotten brew(3),,1,150,90
+27635,Forgotten brew(2),,1,100,60
+27638,Forgotten brew(1),,1,50,30
+27641,Saturated heart,8,1,600000,360000
+27652,Webweaver bow (u),,1,175000,105000
+27657,Ursine chainmace (u),8,1,175000,105000
+27662,Accursed sceptre (u),8,1,175000,105000
+27667,Claws of Callisto,,1,80000,48000
+27670,Fangs of Venenatis,8,1,80000,48000
+27673,Skull of Vet'ion,8,1,80000,48000
+27676,Accursed sceptre (au),8,1,120000,72000
+27681,Voidwaker hilt,8,1,800000,480000
+27684,Voidwaker blade,8,1,800000,480000
+27687,Voidwaker gem,8,1,800000,480000
+27690,Voidwaker,70,1,2000000,1200000
+27785,Thammaron's sceptre (au),8,1,120000,72000
+27897,Scaly blue dragonhide,,1,100,60
+28146,Log brace,40,1,3000,1800
+28149,Sturdy harness,,1,5000,3000
+28152,Nature offerings,,1,20,12
+28154,Ritual mulch,,1,100,60
+28157,Forester's ration,6000,1,4,2
+28159,Secateurs blade,,1,1000,600
+28161,Secateurs attachment,10000,1,100,60
+28163,Clothes pouch,,1,100,60
+28166,Clothes pouch blueprint,,1,100,60
+28177,Felling axe handle,,0,5000,3000
+28193,Unfired cup,,1,2,1
+28196,Bronze felling axe,,1,16,9
+28199,Iron felling axe,,1,56,33
+28202,Steel felling axe,,1,200,120
+28205,Black felling axe,,1,384,230
+28208,Mithril felling axe,,1,520,312
+28211,Adamant felling axe,,1,1280,768
+28214,Rune felling axe,,1,12800,7680
+28217,Dragon felling axe,,1,55000,33000
+28220,Crystal 2h axe,,1,520000,312000
+28223,Crystal 2h axe (inactive),,1,520000,312000
+28226,3rd Age felling axe,,1,55000,33000
+28276,Chromium ingot,8,1,50000,30000
+28295,Berserker icon,,1,8000,4800
+28298,Archer icon,,1,8000,4800
+28301,Warrior icon,,1,8000,4800
+28304,Seers icon,,1,8000,4800
+28307,Ultor ring,,1,140000,84000
+28310,Venator ring,,1,140000,84000
+28313,Magus ring,,1,140000,84000
+28316,Bellator ring,,1,140000,84000
+28334,Awakener's orb,50,1,75000,45000
+28338,Soulreaper axe,5,1,240000,144000
+28478,Sigil of Sustenance,,1,10000,
+28481,Sigil of Hoarding,,1,10000,
+28484,Sigil of the Alchemaniac,,1,10000,
+28487,Sigil of the Hunter,,1,20000,
+28490,Sigil of Resistance,,1,10000,
+28493,Sigil of Agile Fortune,,1,10000,
+28496,Sigil of the Food Master,,1,30000,
+28499,Sigil of the Well Fed,,1,10000,
+28502,Sigil of the Infernal Chef,,1,10000,
+28505,Sigil of the Infernal Smith,,1,10000,
+28508,Sigil of the Lightbearer,,1,10000,
+28511,Sigil of the Bloodhound,,1,10000,
+28514,Sigil of Precision,,1,10000,
+28517,Sigil of the Augmented Thrall,,1,10000,
+28520,Sigil of Faith,,1,10000,
+28523,Sigil of Titanium,,1,10000,
+28526,Sigil of the Ninja,,1,10000,
+28529,Sigil of Woodcraft,,1,10000,
+28531,Corrupted voidwaker,,1,250000,150000
+28534,Corrupted dragon claws,,1,250000,150000
+28537,Corrupted armadyl godsword,,1,250000,150000
+28540,Corrupted twisted bow,,1,250000,150000
+28545,Corrupted Scythe of Vitur (uncharged),,1,250000,150000
+28549,Corrupted tumeken's shadow (uncharged),,1,250000,150000
+28561,Trinket of vengeance,,1,100000,60000
+28564,Trinket of fairies,,1,100000,60000
+28567,Trinket of advanced weaponry,,1,100000,60000
+28570,Trinket of undead,,1,100000,60000
+28583,Warped sceptre (uncharged),,1,150000,90000
+28628,Sawmill voucher,10000,1,100,60
+28684,Trailblazer reloaded bulwark ornament kit,4,1,5000,3000
+28690,Trailblazer reloaded blowpipe ornament kit,,1,5000,3000
+28693,Trailblazer reloaded alchemy scroll,,1,25000,15000
+28696,Trailblazer reloaded vengeance scroll,,1,25000,15000
+28699,Trailblazer reloaded death scroll,5,1,25000,15000
+28702,Trailblazer reloaded banner,,1,1000,600
+28705,Trailblazer reloaded home teleport scroll,5,1,25000,15000
+28708,Trailblazer reloaded rejuvenation pool scroll,,1,25000,15000
+28712,Trailblazer reloaded headband (t1),,1,15000,9000
+28715,Trailblazer reloaded top (t1),,1,15000,9000
+28718,Trailblazer reloaded trousers (t1),,1,15000,9000
+28721,Trailblazer reloaded boots (t1),,1,15000,9000
+28724,Trailblazer reloaded headband (t2),,1,15000,9000
+28727,Trailblazer reloaded top (t2),,1,15000,9000
+28730,Trailblazer reloaded trousers (t2),,1,15000,9000
+28733,Trailblazer reloaded boots (t2),,1,15000,9000
+28736,Trailblazer reloaded headband (t3),,1,15000,9000
+28739,Trailblazer reloaded top (t3),,1,15000,9000
+28742,Trailblazer reloaded trousers (t3),,1,15000,
+28745,Trailblazer reloaded boots (t3),,1,15000,9000
+28748,Trailblazer reloaded torch,,1,15000,9000
+28777,Trailblazer reloaded relic hunter (t1) armour set,,1,50000,30000
+28780,Trailblazer reloaded relic hunter (t2) armour set,,1,50000,30000
+28783,Trailblazer reloaded relic hunter (t3) armour set,,1,50000,30000
+28790,Kourend castle teleport (tablet),,1,1,1
+28810,Zombie axe,,1,160000,96000
+28813,Broken zombie axe,,1,160000,96000
+28824,Civitas illa fortis teleport,,1,1,1
+28831,Immature tecu salamander,,1,200,120
+28834,Tecu salamander,125,1,200,120
+28837,Irit tar,11000,1,1,1
+28839,Wood camo top (equipped),,1,20,12
+28842,Wood camo legs (equipped),,1,20,12
+28845,Jungle camo top (equipped),,1,20,12
+28848,Jungle camo legs (equipped),,1,20,12
+28851,Desert camo top (equipped),,1,20,12
+28854,Desert camo legs (equipped),,1,20,12
+28857,Polar camo top (equipped),,1,20,12
+28860,Polar camo legs (equipped),,1,20,12
+28869,Hunters' sunlight crossbow,70,1,1300,780
+28872,Sunlight antler bolts,11000,1,31,18
+28878,Moonlight antler bolts,11000,1,31,18
+28890,Sunlight moth (item),,1,1,1
+28893,Moonlight moth (item),125,1,1,1
+28896,Rum,,1,5,3
+28899,Wyrmling bones,3000,1,1,1
+28919,Tonalztics of Ralos (uncharged),,1,600000,360000
+28924,Sunfire splinters,30000,1,100,60
+28929,Sunfire rune,18000,1,20,12
+28931,Searing page,11000,1,200,120
+28933,Sunfire fanatic helm,,1,375000,225000
+28936,Sunfire fanatic cuirass,,1,500000,300000
+28939,Sunfire fanatic chausses,,1,500000,300000
+28942,Echo crystal,8,1,150000,90000
+28988,Blue Moon spear,15,1,100000,60000
+28991,Atlatl dart,11000,1,490,294
+28997,Dual macuahuitl,15,1,290010,174006
+29000,Eclipse atlatl,15,1,160000,96000
+29004,Eclipse Moon chestplate,15,1,290010,174006
+29007,Eclipse Moon tassets,15,1,289910,173946
+29010,Eclipse Moon helm,15,1,103000,61800
+29013,Blue Moon chestplate,15,1,290010,174006
+29016,Blue Moon tassets,15,1,289910,173946
+29019,Blue Moon helm,15,1,103000,61800
+29022,Blood Moon chestplate,15,1,290010,174006
+29025,Blood Moon tassets,15,1,289910,173946
+29028,Blood Moon helm,15,1,103000,61800
+29049,Eclipse Moon chestplate (broken),15,1,290010,174006
+29052,Eclipse Moon tassets (broken),15,1,289910,173946
+29055,Eclipse Moon helm (broken),15,1,103000,61800
+29058,Blue Moon chestplate (broken),15,1,290010,174006
+29061,Blue Moon tassets (broken),15,1,289910,173946
+29064,Blue Moon helm (broken),15,1,103000,61800
+29067,Blood Moon chestplate (broken),15,1,290010,174006
+29070,Blood Moon tassets (broken),15,1,289910,173946
+29073,Blood Moon helm (broken),15,1,103000,61800
+29084,Sulphur blades,15,1,30000,18000
+29090,Calcified moth,100,1,10000,
+29098,Not meat,,1,1,1
+29101,Raw barb-tailed kebbit,13000,1,1,1
+29104,Raw wild kebbit,13000,1,1,1
+29107,Raw dashing kebbit,13000,1,1,1
+29110,Raw pyre fox,13000,1,1,1
+29113,Raw moonlight antelope,13000,1,1,1
+29116,Raw sunlight antelope,13000,1,1,1
+29119,Raw graahk,13000,1,1,1
+29122,Raw larupia,13000,1,1,1
+29125,Raw kyatt,13000,1,1,1
+29128,Cooked wild kebbit,10000,1,4,2
+29131,Cooked barb-tailed kebbit,10000,1,4,2
+29134,Cooked dashing kebbit,6000,1,4,2
+29137,Cooked pyre fox,10000,1,4,2
+29140,Cooked sunlight antelope,10000,1,4,2
+29143,Cooked moonlight antelope,6000,1,4,2
+29146,Cooked larupia,10000,1,4,2
+29149,Cooked graahk,10000,1,4,2
+29152,Cooked kyatt,10000,1,4,2
+29163,Fox fur,,1,10,6
+29166,Jerboa tail,18000,1,1,1
+29168,Sunlight antelope antler,,1,1,1
+29171,Moonlight antelope antler,18000,1,1,1
+29174,Moonlight antelope fur,18000,1,10,6
+29177,Sunlight antelope fur,,1,10,6
+29180,Sapphire glacialis mix (2),,1,30,18
+29183,Snowy knight mix (2),,1,50,30
+29186,Ruby harvest mix (2),,1,18,10
+29189,Black warlock mix (2),,1,70,42
+29192,Sunlight moth mix (2),125,1,30,18
+29195,Moonlight moth mix (2),125,1,30,18
+29198,Sapphire glacialis mix (1),,1,30,18
+29201,Snowy knight mix (1),,1,50,30
+29204,Ruby harvest mix (1),,1,18,10
+29207,Black warlock mix (1),,1,70,42
+29210,Sunlight moth mix (1),,1,30,18
+29213,Moonlight moth mix (1),,1,30,18
+29218,Jaguar fur,10000,1,80,48
+29253,Enhanced quetzal whistle blueprint,,1,5000,3000
+29256,Perfected quetzal whistle blueprint,50,1,7500,4500
+29277,Trapper's tipple,,1,2,1
+29280,Mixed hide top,100,1,4000,2400
+29283,Mixed hide legs,100,1,4000,2400
+29286,Mixed hide boots,100,1,4000,2400
+29289,Mixed hide cape,100,1,4000,2400
+29292,Mixed hide base,13000,1,9000,5400
+29305,Hunter's spear,,1,350,210
+29307,Quetzal feed,100,1,50,30
+29311,Hunter spear tips,10000,1,6,3
+29409,Sunbeam ale,,1,8,4
+29412,Steamforge brew,,1,8,4
+29415,Eclipse red,2000,1,1000,600
+29418,Moon-lite,,1,15,9
+29421,Sun-shine,,1,100,60
+29424,Sunfire fanatic armour set,,1,55000,33000
+29449,Zombie pirate key,250,1,90,54
+29455,Teleport anchoring scroll,5,1,50000,30000
+29458,Adamant seeds,18000,1,300,180
+29486,Cursed amulet of magic,125,0,900,540
+29574,Burning claw,8,1,400000,240000
+29577,Burning claws,8,1,800000,480000
+29580,Tormented synapse,5,1,800000,480000
+29599,Corrupted dark bow,,1,250000,150000
+29602,Corrupted Volatile Nightmare staff,,1,250000,150000
+29619,Armageddon rug,5,1,25000,15000
+29622,Armageddon teleport scroll,5,1,25000,15000
+29625,Armageddon weapon scroll,5,1,25000,15000
+29628,Armageddon cape fabric,5,1,25000,15000
+29631,Blighted overload (4),50,1,50,30
+29634,Blighted overload (3),50,1,50,30
+29637,Blighted overload (2),50,1,50,30
+29640,Blighted overload (1),50,1,50,30
+29643,Chitin,,1,1,1
+29649,Sigil of Meticulousness,,1,30000,18000
+29652,Sigil of Revoked Limitation,,1,30000,18000
+29655,Sigil of the Rampart,,1,10000,6000
+29658,Sigil of Deception,,1,10000,6000
+29661,Sigil of Litheness,,1,10000,6000
+29664,Sigil of the Adroit,,1,10000,6000
+29667,Sigil of Onslaught,,1,10000,6000
+29670,Sigil of Restoration,,1,10000,6000
+29673,Sigil of the Swashbuckler,,1,10000,6000
+29676,Sigil of the Gunslinger,,1,10000,6000
+29679,Sigil of Arcane Swiftness,,1,10000,6000
+29684,Guthixian temple teleport,15000,1,10,6
+29782,Spider cave teleport,,1,10,6
+29784,Araxyte venom sac,11000,1,500,300
+29796,Noxious halberd,8,1,500000,300000
+29801,Amulet of rancour,8,1,400000,240000
+29806,Aranea boots,8,1,150000,90000
+29824,Extended anti-venom+(4),2000,1,444,266
+29827,Extended anti-venom+(3),2000,1,333,199
+29830,Extended anti-venom+(2),2000,1,222,133
+29833,Extended anti-venom+(1),2000,1,111,66
+29889,Glacial temotli,15,1,83000,49800
+29895,Frozen tear,13000,1,500,300
+29900,Varlamorian kebab,,1,3,1
+29944,Blackbird red,,1,300,180
+29947,Chilhuac red,,1,400,240
+29952,Ixcoztic white,,1,100,60
+29955,Metztonalli white,60,1,500,300
+29958,Tonameyo white,,1,600,360
+29963,Chichilihui rosé,,1,100,60
+29966,Imperial rosé,,1,400,240
+29993,Aldarium,13000,1,100,60
+30002,Chugging barrel (disassembled),5,1,1000,600
+30040,Colossal wyrm teleport scroll,,1,10,6
+30066,Tome of Earth (empty),15,1,20000,12000
+30068,Soiled page,11000,1,200,120
+30070,Dragon hunter wand,8,1,300000,180000
+30073,Hueycoatl hide coif,,1,2000,1200
+30076,Hueycoatl hide body,,1,13480,8088
+30079,Hueycoatl hide chaps,,1,6220,3732
+30082,Hueycoatl hide vambraces,,1,4320,2592
+30085,Hueycoatl hide,,1,110,66
+30088,Huasca seed,200,1,70,42
+30094,Grimy huasca,,1,25,15
+30097,Huasca,,1,75,45
+30100,Huasca potion (unf),10000,1,25,15
+30125,Prayer regeneration potion(4),2000,1,300,180
+30128,Prayer regeneration potion(3),2000,1,250,150
+30131,Prayer regeneration potion(2),2000,1,200,120
+30134,Prayer regeneration potion(1),2000,1,150,90
+30137,Goading potion(4),2000,1,300,180
+30140,Goading potion(3),,1,250,150
+30143,Goading potion(2),,1,200,120
+30146,Goading potion(1),,1,150,90
+30321,Zombie helmet,50,1,160000,96000
+30324,Broken zombie helmet,70,1,160000,96000
+30328,Dust,250,0,2,1
+30331,Raging echoes relic hunter (t1) armour set,,1,50000,30000
+30334,Raging echoes relic hunter (t2) armour set,,1,50000,30000
+30337,Raging echoes relic hunter (t3) armour set,,1,50000,30000
+30404,Raging echoes hat (t1),,1,100000,
+30406,Raging echoes top (t1),,1,100000,
+30408,Raging echoes robeskirt (t1),,1,100000,
+30410,Raging echoes boots (t1),,1,100000,
+30412,Raging echoes hat (t2),,1,100000,60000
+30414,Raging echoes top (t2),,1,100000,60000
+30416,Raging echoes robeskirt (t2),,1,100000,60000
+30418,Raging echoes boots (t2),,1,100000,60000
+30420,Raging echoes hat (t3),,1,100000,60000
+30422,Raging echoes top (t3),,1,100000,60000
+30424,Raging echoes robeskirt (t3),,1,100000,60000
+30426,Raging echoes boots (t3),,1,100000,60000
+30428,Raging echoes cane,,1,1000,600
+30430,Raging echoes banner,,1,1000,600
+30432,Echo venator bow ornament kit,,1,5000,3000
+30443,Echo virtus ornament kit,,1,5000,3000
+30451,Echo ahrim's ornament kit,,1,5000,3000
+30453,Echo home teleport scroll,,1,25000,15000
+30455,Raging echoes death scroll,,1,25000,15000
+30457,Raging echoes astral contact scroll,,1,25000,15000
+30459,Raging echoes nexus scroll,,1,25000,15000
+30461,Raging echoes portal scroll,,1,25000,15000
+30554,Raging echoes rug,,1,500,300
+30557,Raging echoes curtains,5,1,500,300
+30560,Raging echoes scrying pool scroll,,1,25000,15000
+30563,Raging echoes spirit tree scroll,,1,25000,15000
+30576,Bounty supply crate,,1,10000,6000
+30616,Bounty supply crate (manta ray),100,1,10000,
+30619,Bounty supply crate (anglerfish),100,1,10000,
+30628,Ice element staff crown,8,1,10000,6000
+30631,Fire element staff crown,8,1,10000,6000
+30634,Twinflame staff,8,1,50000,30000
+30676,Nimbleness charm,,1,100000,60000
+30679,Stockpiling charm,,1,100000,60000
+30682,Accumulation charm,,1,100000,60000
+30685,Vulnerability charm,,1,100000,60000
+30744,Oathplate armour set,5,1,145000,87000
+30750,Oathplate helm,,1,200000,120000
+30753,Oathplate chest,,1,600000,360000
+30756,Oathplate legs,,1,400000,240000
+30759,Soulflame horn,5,1,220000,132000
+30765,Oathplate shards,,1,1000,600
+30771,Aether catalyst,25000,1,200,120
+30773,Diabolic worms,8000,1,90,54
+30775,Chasm teleport scroll,,1,10,6
+30795,Barrel of demonic tallow (full),,1,500,300
+30800,Demonic tallow,11000,1,500,300
+30810,Contract of Glyphic Attenuation,50,1,75000,
+30813,Contract of Sensory Clouding,50,1,75000,
+30816,Contract of Bloodied Blows,50,1,75000,
+30819,Contract of Divine Severance,50,1,75000,
+30822,Contract of Forfeit Breath,50,1,75000,
+30825,Contract of Oathplate Acquisition,50,1,75000,
+30828,Contract of Shard Acquisition,50,1,75000,
+30831,Contract of Catalyst Acquisition,50,1,75000,
+30834,Contract of Worm Acquisition,50,1,75000,
+30837,Contract of Harmony Acquisition,50,1,75000,
+30840,Contract of Familiar Acquisition,50,1,75000,
+30843,Aether rune,25000,1,300,180
+30848,Crushed infernal shale,25000,1,80,48
+30864,Infernal plate,,1,20,12
+30895,Steel ring,,1,15000,9000
+30900,Shark lure,10000,1,10,6
+30957,Earthbound tecpatl,,1,30000,18000
+30998,Atlatl dart tips,10000,1,245,147
+31004,Atlatl dart shaft,11000,1,220,132
+31010,Headless atlatl dart,11000,1,245,147
+31024,Greenman carving,,1,9245,5547
+31027,Greenman statue,,1,9245,5547
+31032,Ent branch,,1,220,132
+31034,Greenman mask,4,1,1,1
+31045,Bale of flax,13000,1,125,75
+31049,Redwood hiking staff,,1,400,240
+31081,Antler guard,,1,100000,60000
+31086,Broken antler,,1,52,31
+31088,Avernic treads,8,1,192000,115200
+31099,Mokhaiotl waystone,100,1,10000,6000
+31106,Confliction gauntlets,,1,400000,240000
+31111,Demon tear,13000,1,500,300
+31115,Eye of Ayak (uncharged),8,1,6000000,3600000
+31136,Blood Moon armour set,2,1,145000,87000
+31139,Blue Moon armour set,2,1,145000,87000
+31142,Eclipse Moon armour set,2,1,145000,87000
+31145,Torva armour set,2,1,145000,87000
+31148,Virtus armour set,2,1,145000,87000
+31151,Rock-shell armour set,,1,145000,87000
+31154,Skeletal armour set,2,1,145000,87000
+31157,Spined armour set,,1,145000,87000
+31160,Swampbark armour set,2,1,145000,87000
+31163,Bloodbark armour set,2,1,145000,87000
+31166,Mixed hide armour set,,1,145000,87000
+31169,Hueycoatl hide armour set,,1,145000,87000
+31181,Grid master tabard,,1,100000,
+31184,Grid master tabard (b),,1,100000,
+31187,Grid master tabard (p),,1,100000,
+31190,Grid master tabard (g),,1,100000,
+31193,Swords and emblem,,1,100000,
+31196,Swords and emblem (b),,1,100000,
+31199,Swords and emblem (p),,1,100000,
+31202,Swords and emblem (g),,1,100000,
+31205,Grid master altar icon scroll,,1,2500000,
+31208,Grid master torch scroll,,1,2500000,
+31235,Gryphon feather,11000,1,15,9
+31243,Horn of Plenty (empty),15,1,20000,12000
+31245,Belle's folly (tarnished),,1,45000,27000
+31248,Belle's folly,15,1,45000,27000
+31255,Barnacle blaster,,1,20,12
+31258,Kraken colada,,1,20,12
+31261,Sailor's mirage,,1,20,12
+31383,Camphor pyre logs,,1,440,264
+31386,Ironwood pyre logs,,1,720,432
+31389,Rosewood pyre logs,,1,960,576
+31406,Dragon nails,13000,1,350,210
+31432,Camphor plank,13000,1,1500,900
+31435,Ironwood plank,13000,1,1500,900
+31438,Rosewood plank,,1,1500,900
+31441,Summon boat,,1,1,1
+31443,Teleport to boat,,1,1,1
+31454,Ball of cotton,,0,2,1
+31457,Hemp,13000,1,30,18
+31460,Cotton boll,,1,100,60
+31463,Linen yarn,13000,1,6,3
+31466,Hemp yarn,13000,1,35,21
+31469,Cotton yarn,11000,1,120,72
+31472,Bolt of linen,13000,1,20,12
+31475,Bolt of canvas,13000,1,100,60
+31478,Bolt of cotton,13000,1,400,240
+31481,Elkhorn coral,13000,1,52,31
+31484,Pillar coral,13000,1,104,62
+31487,Umbral coral,11000,1,156,93
+31502,Camphor sapling,,1,1,1
+31505,Ironwood sapling,,1,1,1
+31508,Rosewood sapling,,1,1,1
+31511,Elkhorn frag,600,1,26,15
+31513,Pillar frag,600,1,52,31
+31515,Umbral frag,200,1,78,46
+31541,Flax seed,2000,1,5,3
+31543,Hemp seed,2000,1,5,3
+31545,Cotton seed,2000,1,5,3
+31547,Camphor seed,200,1,60,36
+31549,Ironwood seed,200,1,72,43
+31551,Rosewood seed,200,1,80,48
+31553,Raw swordtip squid,,1,100,60
+31556,Swordtip squid,,1,100,60
+31561,Raw jumbo squid,,1,160,96
+31564,Jumbo squid,,1,160,96
+31569,Squid paste,13000,1,100,60
+31572,Squid beak,,1,5000,3000
+31577,Camphor blowpipe (empty),8,1,2200,1320
+31581,Ironwood blowpipe (empty),8,1,3600,2160
+31585,Rosewood blowpipe (empty),8,1,4800,2880
+31587,Haemostatic poultice,2000,1,170,102
+31590,Haemostatic dressing (4),2000,1,250,150
+31593,Haemostatic dressing (3),,1,250,150
+31596,Haemostatic dressing (2),,1,250,150
+31599,Haemostatic dressing (1),,1,250,150
+31602,Super fishing potion(4),,1,250,150
+31605,Super fishing potion(3),,1,170,102
+31608,Super fishing potion(2),,1,90,54
+31611,Super fishing potion(1),,1,40,24
+31614,Extreme energy potion(4),,1,250,150
+31617,Extreme energy potion(3),,1,170,102
+31620,Extreme energy potion(2),,1,90,54
+31623,Extreme energy potion(1),,1,40,24
+31626,Super hunter potion(4),,1,250,150
+31629,Super hunter potion(3),,1,170,102
+31632,Super hunter potion(2),,1,90,54
+31635,Super hunter potion(1),,1,40,24
+31638,Extended stamina potion(4),,1,250,150
+31641,Extended stamina potion(3),,1,170,102
+31644,Extended stamina potion(2),,1,90,54
+31647,Extended stamina potion(1),,1,40,24
+31650,Armadyl brew(4),2000,1,250,150
+31653,Armadyl brew(3),2000,1,170,102
+31656,Armadyl brew(2),2000,1,90,54
+31659,Armadyl brew(1),2000,1,40,24
+31662,Elkhorn potion (unf),10000,1,25,15
+31665,Pillar potion (unf),,1,25,15
+31668,Umbral potion (unf),,1,25,15
+31671,Red crab,,1,100,60
+31674,Blue crab,,1,125,75
+31677,Rainbow crab (1),,1,300,180
+31680,Rainbow crab (2),,1,300,180
+31683,Rainbow crab (3),,1,300,180
+31686,Raw red crab meat,,1,100,60
+31689,Red crab meat,,1,100,60
+31692,Raw blue crab meat,,1,150,90
+31695,Blue crab meat,,1,150,90
+31700,Raw rainbow crab meat,,1,300,180
+31703,Rainbow crab meat,,1,300,180
+31708,Crab paste,13000,1,300,180
+31710,Rainbow crab paste,13000,1,300,180
+31712,Anti-odour salt,,1,11,6
+31716,Lead ore,,1,35,21
+31719,Nickel ore,,1,400,240
+31722,Rubium splinters,30000,1,15,9
+31726,Strykewyrm bones,,1,160,96
+31729,Frost dragon bones,7500,1,160,96
+31906,Bronze cannonball,11000,1,2,1
+31908,Iron cannonball,11000,1,4,2
+31910,Mithril cannonball,11000,1,60,36
+31912,Adamant cannonball,11000,1,180,108
+31914,Rune cannonball,11000,1,1400,840
+31916,Dragon cannonball,11000,1,1800,1080
+31918,Bronze chainshot cannonball,,1,4,2
+31920,Iron chainshot cannonball,,1,8,4
+31922,Steel chainshot cannonball,,1,10,6
+31924,Mithril chainshot cannonball,,1,120,72
+31926,Adamant chainshot cannonball,,1,360,216
+31928,Rune chainshot cannonball,,1,2800,1680
+31930,Dragon chainshot cannonball,,1,3600,2160
+31932,Bronze incendiary cannonball,,1,4,2
+31934,Iron incendiary cannonball,,1,8,4
+31936,Steel incendiary cannonball,,1,10,6
+31938,Mithril incendiary cannonball,,1,120,72
+31940,Adamant incendiary cannonball,,1,360,216
+31942,Rune incendiary cannonball,11000,1,2800,1680
+31944,Dragon incendiary cannonball,,1,3600,2160
+31946,Echo pearl,,1,8000,4800
+31949,Bottled storm,15,1,8000,4800
+31952,Swift albatross feather,5,1,8000,4800
+31954,Narwhal horn,15,1,8000,4800
+31959,Ray barbs,15,1,8000,4800
+31961,Broken dragon hook,,1,8000,4800
+31964,Repair kit,13000,1,150,90
+31967,Oak repair kit,13000,1,400,240
+31970,Teak repair kit,13000,1,1000,600
+31973,Mahogany repair kit,13000,1,2500,1500
+31976,Camphor repair kit,13000,1,3500,2100
+31979,Ironwood repair kit,13000,1,4000,2400
+31982,Rosewood repair kit,13000,1,5000,3000
+31989,Boat bottle (empty),100,1,500,300
+31996,Dragon metal sheet,64,1,50000,30000
+31999,Bronze keel parts,100,1,35,21
+32002,Iron keel parts,100,1,125,75
+32005,Steel keel parts,100,1,500,300
+32008,Mithril keel parts,100,1,1250,750
+32011,Adamant keel parts,100,1,3125,1875
+32014,Rune keel parts,100,1,20000,12000
+32017,Dragon keel parts,100,1,37500,22500
+32020,Large bronze keel parts,100,1,175,105
+32023,Large iron keel parts,100,1,625,375
+32026,Large steel keel parts,100,1,2500,1500
+32029,Large mithril keel parts,100,1,6250,3750
+32032,Large adamant keel parts,100,1,15625,9375
+32035,Large rune keel parts,100,1,100000,60000
+32038,Large dragon keel parts,100,1,187500,112500
+32041,Wooden hull parts,100,1,250,150
+32044,Oak hull parts,100,1,625,375
+32047,Teak hull parts,100,1,1250,750
+32050,Mahogany hull parts,100,1,3750,2250
+32053,Camphor hull parts,100,1,6250,3750
+32056,Ironwood hull parts,100,1,12500,7500
+32059,Rosewood hull parts,100,1,18750,11250
+32062,Large wooden hull parts,100,1,1250,750
+32065,Large oak hull parts,,1,3125,1875
+32068,Large teak hull parts,100,1,6250,3750
+32071,Large mahogany hull parts,100,1,18750,11250
+32074,Large camphor hull parts,100,1,31250,18750
+32077,Large ironwood hull parts,100,1,62500,37500
+32080,Large rosewood hull parts,100,1,93750,56250
+32087,Barracuda paint,,1,1,1
+32090,Shark paint,5,1,1,1
+32093,Inky paint,5,1,1,1
+32096,Angler's paint,,1,1,1
+32099,Salvor's paint,,1,1,1
+32110,Merchant's paint,,1,1,1
+32115,Dragon cannon barrel,100,1,50000,30000
+32307,Fine fish offcuts,8000,1,1,1
+32309,Raw giant krill,15000,1,170,102
+32312,Giant krill,,1,170,102
+32317,Raw haddock,15000,1,170,102
+32320,Haddock,,1,170,102
+32325,Raw yellowfin,15000,1,170,102
+32328,Yellowfin,,1,170,102
+32333,Raw halibut,15000,1,170,102
+32336,Halibut,10000,1,170,102
+32341,Raw bluefin,15000,1,170,102
+32344,Bluefin,,1,170,102
+32349,Raw marlin,15000,1,170,102
+32352,Marlin,10000,1,170,102
+32357,Haddock eye,,1,3,1
+32360,Yellow fin,11000,1,500,300
+32362,Marlin scales,11000,1,50,30
+32364,Camphor crate,250,1,5,3
+32366,Fish crate (empty),250,1,5,3
+32368,Fish crate (giant krill),250,1,5,3
+32371,Fish crate (haddock),250,1,5,3
+32374,Fish crate (yellowfin),250,1,5,3
+32377,Fish crate (halibut),250,1,5,3
+32380,Fish crate (bluefin),250,1,5,3
+32383,Fish crate (marlin),250,1,5,3
+32876,Aquanite tendon,,1,5000,3000
+32879,Aquanite hopper,,1,8000,4800
+32886,Chain,,1,150,90
+32889,Lead bar,10000,1,28,16
+32892,Cupronickel bar,10000,1,28,16
+32904,Camphor logs,,1,220,132
+32907,Ironwood logs,12000,1,360,216
+32910,Rosewood logs,12000,1,480,288
+33012,Annihilation weapon scroll,5,1,25000,
+33015,Annihilation blueprints,5,1,25000,
+33018,Annihilation teleport scroll,5,1,25000,
+33038,The dogsword,,1,,
+33041,Thunder khopesh,,1,1000000,600000
+33044,Trinket of avarice,,1,,
+33047,Trinket of fortuity (inactive),,1,,
+33050,Trinket of fortuity (active),,1,,
+33074,Facility bottle (empty),100,1,57693,34615
+33093,Cow slippers,4,1,1000,600
+33106,Raw t-bone steak,13000,0,10,6
+33109,Cooked t-bone steak,6000,0,10,6
+33260,Demonic hood (t1),4,1,100000,
+33263,Demonic robe top (t1),4,1,100000,
+33266,Demonic robe bottom (t1),4,1,100000,
+33269,Demonic boots (t1),4,1,100000,
+33272,Demonic hood (t2),4,1,100000,
+33275,Demonic robe top (t2),4,1,100000,
+33278,Demonic robe bottom (t2),4,1,100000,
+33281,Demonic boots (t2),4,1,100000,
+33284,Demonic hood (t3),4,1,100000,
+33287,Demonic robe top (t3),4,1,100000,
+33290,Demonic robe bottom (t3),4,1,100000,
+33293,Demonic boots (t3),4,1,100000,
+33296,Demonic sceptre,,1,1000,600
+33299,Demonic pacts banner,,1,1000,
+33302,Demonic skin contract,,1,100000,
+33305,Demonic axe ornament kit,,1,1,
+33308,Demonic staff ornament kit,,1,1,
+33311,Demonic trident ornament kit,,1,1,
+33342,Demonic quill,,1,100000,
+33359,Impish ritual scroll,,1,25000,
+33362,Demonic pacts throne scroll,,1,25000,
+33365,Impish whistle,,1,25000,
+33368,Demonic pacts demon butler scroll,,1,25000,
+33428,Trinket of vengeance (2),,1,,
+33431,Trinket of vengeance (1),,1,,
+33451,Demonic pacts relic hunter (t1) armour set,,1,50000,
+33454,Demonic pacts relic hunter (t2) armour set,,1,50000,
+33457,Demonic pacts relic hunter (t3) armour set,,1,50000,
+33534,Etched araxyte fang,,1,200000,120000
+33553,Seeking bronze arrow,,1,1,1
+33559,Seeking iron arrow,,1,3,1
+33565,Seeking steel arrow,,1,12,7
+33571,Seeking mithril arrow,,1,32,19
+33577,Seeking adamant arrow,,1,80,48
+33583,Seeking rune arrow,,1,400,240
+33589,Seeking amethyst arrow,,1,490,294
+33595,Seeking dragon arrow,11000,1,800,480
+33625,Letvek,,1,240,144
+33631,Crimson kisten,5,1,240000,144000
+33636,Etched elder venator fang,,1,200000,120000
+33639,Necklace of rupture,8,1,242000,145200
+33644,Dummy stymphike feather,,0,,
+33651,Stymphike feather,,1,12,7
+33657,Orikalkum gravel,4500,1,170000,102000
+33661,Venator fang,10000,1,500,300
+33663,Venator tooth,10000,1,250,150
+33821,Raw impaler meat,,0,1,1
+33836,Noble robe top (green),,1,50000,30000
+33839,Noble robe top (blue),,1,50000,30000
+33842,Noble robe top (red),,1,50000,30000
+33845,Noble robe top (yellow),,1,50000,30000
+33848,Noble robe top (white),,1,50000,30000
+33851,Noble robe top (black),,1,50000,30000
+33854,Noble robe top (pink),,1,50000,30000
+33857,Wyrmscraig noble skirt (green),,1,40000,24000
+33860,Wyrmscraig noble skirt (blue),,1,40000,24000
+33863,Wyrmscraig noble skirt (red),,1,40000,24000
+33866,Wyrmscraig noble skirt (yellow),,1,40000,24000
+33869,Wyrmscraig noble skirt (white),,1,40000,24000
+33872,Wyrmscraig noble skirt (black),,1,40000,24000
+33875,Wyrmscraig noble skirt (pink),,1,40000,24000
+33878,Wyrmscraig shoes,,1,10000,6000
+33881,Wyrmscraig boots,,1,10000,6000
+33884,"Wyrmscraig villager robe top (A, green)",,1,500,300
+33887,"Wyrmscraig villager robe top (A, blue)",,1,500,300
+33890,"Wyrmscraig villager robe top (A, red)",,1,500,300
+33893,"Wyrmscraig villager robe top (A, yellow)",,1,500,300
+33896,"Wyrmscraig villager robe top (A, white)",,1,500,300
+33899,"Wyrmscraig villager robe top (A, black)",,1,500,300
+33902,"Wyrmscraig villager robe top (A, pink)",,1,500,300
+33905,"Wyrmscraig villager robe top (A, beige)",,1,500,300
+33908,"Wyrmscraig villager robe bottom (A, green)",,1,400,240
+33911,"Wyrmscraig villager robe bottom (A, blue)",,1,400,240
+33914,"Wyrmscraig villager robe bottom (A, red)",,1,400,240
+33917,"Wyrmscraig villager robe bottom (A, yellow)",,1,400,240
+33920,"Wyrmscraig villager robe bottom (A, white)",,1,400,240
+33923,"Wyrmscraig villager robe bottom (A, black)",,1,400,240
+33926,"Wyrmscraig villager robe bottom (A, pink)",,1,400,240
+33929,"Wyrmscraig villager robe bottom (B, green)",,1,400,240
+33932,"Wyrmscraig villager robe bottom (B, blue)",,1,400,240
+33935,"Wyrmscraig villager robe bottom (B, red)",,1,400,240
+33938,"Wyrmscraig villager robe bottom (B, yellow)",,1,400,240
+33941,"Wyrmscraig villager robe bottom (B, white)",,1,400,240
+33944,"Wyrmscraig villager robe bottom (B, black)",,1,400,240
+33947,"Wyrmscraig villager robe bottom (B, pink)",,1,400,240
+33950,"Wyrmscraig villager robe top (B, green)",,1,500,300
+33953,"Wyrmscraig villager robe top (B, blue)",,1,500,300
+33956,"Wyrmscraig villager robe top (B, red)",,1,500,300
+33959,"Wyrmscraig villager robe top (B, yellow)",,1,500,300
+33962,"Wyrmscraig villager robe top (B, white)",,1,500,300
+33965,"Wyrmscraig villager robe top (B, black)",,1,500,300
+33968,"Wyrmscraig villager robe top (B, pink)",,1,500,300
+33971,Wyrmscraig villager skirt (green),,1,400,240
+33974,Wyrmscraig villager skirt (blue),,1,400,240
+33977,Wyrmscraig villager skirt (red),,1,400,240
+33980,Wyrmscraig villager skirt (yellow),,1,400,240
+33983,Wyrmscraig villager skirt (white),,1,400,240
+33986,Wyrmscraig villager skirt (black),,1,400,240
+33989,Wyrmscraig villager skirt (pink),,1,400,240
+33992,Wyrmscraig villager work skirt (green),,1,400,240
+33995,Wyrmscraig villager work skirt (blue),,1,400,240
+33998,Wyrmscraig villager work skirt (red),,1,400,240
+34001,Wyrmscraig villager work skirt (yellow),,1,400,240
+34004,Wyrmscraig villager work skirt (white),,1,400,240
+34007,Wyrmscraig villager work skirt (black),,1,400,240
+34010,Wyrmscraig villager work skirt (pink),,1,400,240
+34013,Wyrmscraig villager work skirt (beige),,1,400,240
+34017,Wyrmscraig goat fur,,0,10,6
+34027,Hallowfell,100,1,1250000,750000
+34033,Ardeaglais teleport,,1,10,6
+34035,Placeholder,,1,,
+34401,Necklace of Fangs,,1,50000,30000
+34404,Air diamond,,1,20000,12000
+34407,Amulet of air,,1,21000,12600
+34410,Water sapphire,,1,20000,12000
+34413,Amulet of water,,1,21000,12600
+34416,Earth emerald,,1,20000,12000
+34419,Amulet of earth,,1,21000,12600
+34422,Fire ruby,,1,20000,12000
+34425,Amulet of fire,,1,21000,12600
+34428,Elemental amulet,,1,84000,50400
+34631,Net trap,,1,,
+34669,Ascension shards,30000,1,,
+34679,Horn of Bran,,1,3000000,1800000
+34681,Ascension crossbows,,1,4000000,2400000
+34684,Ascension bolts,11000,1,575,345
+34690,Diamond ascension bolts,11000,1,1000,600
+34696,Diamond ascension bolts (e),11000,1,1030,618
+34702,Onyx ascension bolts,,1,14050,8430
+34708,Onyx ascension bolts (e),11000,1,15950,9570
+34717,Obligator (uncharged),8,1,4000000,2400000
+34719,Rondache,8,1,4000000,2400000
+34727,Zorya's tome (uncharged),8,1,4000000,2400000
+34762,Amulet of sight,,1,,
+34766,Painted shortsword,,0,,
+34769,Painted kiteshield,,0,,
+34772,Painted shortbow,,0,,
+34783,Brown feather,,1,,
+34785,Black feather,,1,15,9
+34801,Pink snelm,,1,300,180
+34813,Seed of growth,,1,250,150
